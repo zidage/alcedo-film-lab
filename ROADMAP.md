@@ -97,6 +97,16 @@ replace them.
    reference evaluator, and resource schema 11. The product still renders the grain (point 1); the lab makes its data and its
    expected values. Old projects of Alcedo Studio must open. Result: [P15 report](docs/exploration/p15_film_grain.md).
 
+13. **Perceptual coherence (2026-11-08).** The user reports an excessive red tendency in Ektar 100 with default Negative Scan controls
+   and asks for a hue sweep. The goal is perceptually reasonable colour within one common framework; fidelity to published film data
+   or spectral behaviour is subordinate to that goal. [P16](docs/exploration/p16_hue_response.md) records the diagnosis. It does not
+   change the viewer defaults or select a new look.
+
+14. **Shared optical scan model (2026-11-08).** The user asks for an optical method that can add a common model where the film data
+   is incomplete, and asks what more per-stock data could supply. AP1 remains the colour coordinate system. P17 implements optical
+   dye separation and a shared positive spectral decoder, with a data-availability audit. This is a prototype for review; the user
+   has not selected it as the product rendering. See [P17](docs/exploration/p17_optical_scan.md).
+
 The target source license is GPL-3.0-only. Third-party code, measurements, profiles, and derived
 tables retain their applicable license terms.
 

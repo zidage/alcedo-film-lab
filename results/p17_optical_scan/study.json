@@ -1,0 +1,1549 @@
+{
+  "tolerances": {
+    "scanner_inverse_density": 1e-08,
+    "scanner_inverse_amount": 1e-06,
+    "grey_ap1": 1e-09,
+    "black_ap1": 1e-12,
+    "exposure_homogeneity_relative": 1e-08,
+    "spectral_moment_relative": 2e-07,
+    "batch_code_difference": 1e-06,
+    "spectral_nonnegative": 0.0
+  },
+  "sources": {
+    "model_sha256": "8bed9fad71d86b3748489be9821c824eb342a64f957da5a51e3e47df95b0ea5c",
+    "study_sha256": "6308e44095409aa90609035568300629aec3806494d75c4c862255ed780abe29"
+  },
+  "machine": {
+    "platform": "Windows-11-10.0.22635-SP0",
+    "python": "3.14.2",
+    "numpy": "2.5.4",
+    "threads": 1,
+    "gpu": false
+  },
+  "checks": {
+    "kodak_ektar_100": {
+      "grey_ap1_max_error": 8.326672684688674e-17,
+      "black_ap1_max_error": 0.0,
+      "scanner_inverse_max_density_error": 8.149037000748649e-14,
+      "scanner_inverse_max_amount_error": 8.060219158778636e-14,
+      "homogeneity_relative_error": 0.0,
+      "batch_code_max_difference": 0.0,
+      "optical_scale": [
+        0.8298272958017815,
+        0.8017724416448877,
+        1.1177320830914237
+      ],
+      "grey_moment_info": {
+        "moment_relative_error": 2.2204460492503126e-16,
+        "max_iterations": 1,
+        "sensor_domain_compressed": 0,
+        "largest_relative_response_change": 1.1102230246251565e-16,
+        "pixels": 1,
+        "minimum_spectral_shape": 1.0,
+        "ap1_below_zero": 0
+      },
+      "settings": {
+        "negative": "kodak_ektar_100",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "kodak_portra_400": {
+      "grey_ap1_max_error": 1.3877787807814457e-16,
+      "black_ap1_max_error": 0.0,
+      "scanner_inverse_max_density_error": 7.360778653264788e-14,
+      "scanner_inverse_max_amount_error": 9.803269307440132e-14,
+      "homogeneity_relative_error": 0.0,
+      "batch_code_max_difference": 0.0,
+      "optical_scale": [
+        0.7967670958403084,
+        0.8086909371386236,
+        0.9677874905542274
+      ],
+      "grey_moment_info": {
+        "moment_relative_error": 3.3306690738754706e-16,
+        "max_iterations": 1,
+        "sensor_domain_compressed": 0,
+        "largest_relative_response_change": 2.2204460492503136e-16,
+        "pixels": 1,
+        "minimum_spectral_shape": 1.0,
+        "ap1_below_zero": 0
+      },
+      "settings": {
+        "negative": "kodak_portra_400",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "kodak_gold_200": {
+      "grey_ap1_max_error": 1.3877787807814457e-16,
+      "black_ap1_max_error": 0.0,
+      "scanner_inverse_max_density_error": 1.1857181902996672e-13,
+      "scanner_inverse_max_amount_error": 1.6631140908884845e-13,
+      "homogeneity_relative_error": 0.0,
+      "batch_code_max_difference": 0.0,
+      "optical_scale": [
+        0.6842033921606828,
+        0.7060424936853796,
+        0.757839319901395
+      ],
+      "grey_moment_info": {
+        "moment_relative_error": 3.3306690738754706e-16,
+        "max_iterations": 1,
+        "sensor_domain_compressed": 0,
+        "largest_relative_response_change": 2.2204460492503136e-16,
+        "pixels": 1,
+        "minimum_spectral_shape": 1.0,
+        "ap1_below_zero": 0
+      },
+      "settings": {
+        "negative": "kodak_gold_200",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "kodak_5207": {
+      "grey_ap1_max_error": 1.3877787807814457e-16,
+      "black_ap1_max_error": 0.0,
+      "scanner_inverse_max_density_error": 4.192202140984591e-13,
+      "scanner_inverse_max_amount_error": 4.647532358958983e-13,
+      "homogeneity_relative_error": 0.0,
+      "batch_code_max_difference": 0.0,
+      "optical_scale": [
+        0.8644949739732181,
+        0.8600508305052637,
+        0.8971851219288964
+      ],
+      "grey_moment_info": {
+        "moment_relative_error": 5.551115123125785e-16,
+        "max_iterations": 1,
+        "sensor_domain_compressed": 0,
+        "largest_relative_response_change": 1.1102230246251568e-16,
+        "pixels": 1,
+        "minimum_spectral_shape": 1.0,
+        "ap1_below_zero": 0
+      },
+      "settings": {
+        "negative": "kodak_5207",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    }
+  },
+  "sweeps": {
+    "kodak_ektar_100": {
+      "run": {
+        "moved_by_rule": 0,
+        "y_not_positive": 0,
+        "negative_above_curve_end": 0,
+        "pixels": 3249,
+        "auto": "not applied to a ramp",
+        "film_base_positive": [
+          0.00901,
+          0.00907,
+          0.00582
+        ],
+        "positive_below_0": 0,
+        "shared_matrix_ap1_below_zero": 0,
+        "separated_linear_ap1_below_zero": 0,
+        "optical": {
+          "moment_relative_error": 1.996252447763764e-07,
+          "max_iterations": 7,
+          "sensor_domain_compressed": 7,
+          "largest_relative_response_change": 0.00022324733281952635,
+          "pixels": 3249,
+          "minimum_spectral_shape": 0.06081691028921696,
+          "ap1_below_zero": 0
+        }
+      },
+      "methods": {
+        "current": {
+          "orange_yellow": [
+            -11.799608923413222,
+            -10.357878843127846,
+            -17.16737221340998
+          ],
+          "blue_violet": [
+            -14.809271546234497,
+            -15.678725051899107,
+            -1.6668020932777277
+          ],
+          "neutral_oklab": [
+            [
+              0.2879261626336471,
+              -0.007134435117050042,
+              -0.001586975847239549
+            ],
+            [
+              0.2879261626336471,
+              -0.007134435117050042,
+              -0.001586975847239549
+            ],
+            [
+              0.2879261626336471,
+              -0.007134435117050042,
+              -0.001586975847239549
+            ],
+            [
+              0.7717607280883246,
+              -0.000981119515774087,
+              -0.0036927674094224283
+            ],
+            [
+              0.7717607280883246,
+              -0.000981119515774087,
+              -0.0036927674094224283
+            ],
+            [
+              0.7717607280883246,
+              -0.000981119515774087,
+              -0.0036927674094224283
+            ],
+            [
+              0.9568569050805865,
+              0.000550447201058318,
+              -0.0024962435217248434
+            ],
+            [
+              0.9568569050805865,
+              0.000550447201058318,
+              -0.0024962435217248434
+            ],
+            [
+              0.9568569050805865,
+              0.000550447201058318,
+              -0.0024962435217248434
+            ]
+          ]
+        },
+        "shared_matrix": {
+          "orange_yellow": [
+            0.7541835501842215,
+            2.4034021418940683,
+            -7.72122709921673
+          ],
+          "blue_violet": [
+            -3.1863422454912023,
+            1.2953022327192767,
+            13.764271616493257
+          ],
+          "neutral_oklab": [
+            [
+              0.28890252337021327,
+              -0.004365809888352676,
+              -0.0014882545203087473
+            ],
+            [
+              0.28890252337021327,
+              -0.004365809888352676,
+              -0.0014882545203087473
+            ],
+            [
+              0.28890252337021327,
+              -0.004365809888352676,
+              -0.0014882545203087473
+            ],
+            [
+              0.7716875929854672,
+              0.00016305825520928895,
+              -0.0037913430543913746
+            ],
+            [
+              0.7716875929854672,
+              0.00016305825520928895,
+              -0.0037913430543913746
+            ],
+            [
+              0.7716875929854672,
+              0.00016305825520928895,
+              -0.0037913430543913746
+            ],
+            [
+              0.9564831133372999,
+              0.0007737052916691982,
+              -0.0025934922021242797
+            ],
+            [
+              0.9564831133372999,
+              0.0007737052916691982,
+              -0.0025934922021242797
+            ],
+            [
+              0.9564831133372999,
+              0.0007737052916691982,
+              -0.0025934922021242797
+            ]
+          ]
+        },
+        "separated_linear": {
+          "orange_yellow": [
+            2.774376865910617,
+            -0.6513995464525522,
+            -15.852842375870868
+          ],
+          "blue_violet": [
+            -5.213283849233997,
+            2.392967773947631,
+            16.226793442983197
+          ],
+          "neutral_oklab": [
+            [
+              0.2908639382541484,
+              -0.00694355665285299,
+              0.0007171699907196264
+            ],
+            [
+              0.2908639382541484,
+              -0.00694355665285299,
+              0.0007171699907196264
+            ],
+            [
+              0.2908639382541484,
+              -0.00694355665285299,
+              0.0007171699907196264
+            ],
+            [
+              0.7715537283546242,
+              0.002847478147874614,
+              -0.006513979794672518
+            ],
+            [
+              0.7715537283546242,
+              0.002847478147874614,
+              -0.006513979794672518
+            ],
+            [
+              0.7715537283546242,
+              0.002847478147874614,
+              -0.006513979794672518
+            ],
+            [
+              0.9587166867629744,
+              0.0018628346173979933,
+              -0.003460403242826944
+            ],
+            [
+              0.9587166867629744,
+              0.0018628346173979933,
+              -0.003460403242826944
+            ],
+            [
+              0.9587166867629744,
+              0.0018628346173979933,
+              -0.003460403242826944
+            ]
+          ]
+        },
+        "optical_spectral": {
+          "orange_yellow": [
+            1.966309507441518,
+            -1.870051666339541,
+            -17.25385830007413
+          ],
+          "blue_violet": [
+            -5.351539172151155,
+            2.080899942743145,
+            16.38360679527705
+          ],
+          "neutral_oklab": [
+            [
+              0.29084120814199554,
+              -0.006965592395479722,
+              0.0007660582995295345
+            ],
+            [
+              0.29084120814199554,
+              -0.006965592395479722,
+              0.0007660582995295345
+            ],
+            [
+              0.29084120814199554,
+              -0.006965592395479722,
+              0.0007660582995295345
+            ],
+            [
+              0.7714910725113988,
+              0.002857177876752811,
+              -0.006250043593515981
+            ],
+            [
+              0.7714910725113988,
+              0.002857177876752811,
+              -0.006250043593515981
+            ],
+            [
+              0.7714910725113988,
+              0.002857177876752811,
+              -0.006250043593515981
+            ],
+            [
+              0.9586627150863252,
+              0.0019426048828013736,
+              -0.0034153224304941127
+            ],
+            [
+              0.9586627150863252,
+              0.0019426048828013736,
+              -0.0034153224304941127
+            ],
+            [
+              0.9586627150863252,
+              0.0019426048828013736,
+              -0.0034153224304941127
+            ]
+          ]
+        }
+      }
+    },
+    "kodak_portra_400": {
+      "run": {
+        "moved_by_rule": 0,
+        "y_not_positive": 0,
+        "negative_above_curve_end": 0,
+        "pixels": 3249,
+        "auto": "not applied to a ramp",
+        "film_base_positive": [
+          0.01109,
+          0.01005,
+          0.0066
+        ],
+        "positive_below_0": 0,
+        "shared_matrix_ap1_below_zero": 0,
+        "separated_linear_ap1_below_zero": 0,
+        "optical": {
+          "moment_relative_error": 1.9895927640538057e-07,
+          "max_iterations": 6,
+          "sensor_domain_compressed": 0,
+          "largest_relative_response_change": 1.0287249754262032e-15,
+          "pixels": 3249,
+          "minimum_spectral_shape": 0.14773452946720766,
+          "ap1_below_zero": 0
+        }
+      },
+      "methods": {
+        "current": {
+          "orange_yellow": [
+            -9.567314376105644,
+            -9.709647420883849,
+            -14.421612578690077
+          ],
+          "blue_violet": [
+            -11.75127769538892,
+            -11.133515070869462,
+            0.8671584382306394
+          ],
+          "neutral_oklab": [
+            [
+              0.3013291817869469,
+              0.0012991617882397158,
+              0.003113849074882141
+            ],
+            [
+              0.3013291817869469,
+              0.0012991617882397158,
+              0.003113849074882141
+            ],
+            [
+              0.3013291817869469,
+              0.0012991617882397158,
+              0.003113849074882141
+            ],
+            [
+              0.76361705498344,
+              0.003333060855512907,
+              -0.00219280800358914
+            ],
+            [
+              0.76361705498344,
+              0.003333060855512907,
+              -0.00219280800358914
+            ],
+            [
+              0.76361705498344,
+              0.003333060855512907,
+              -0.00219280800358914
+            ],
+            [
+              0.9612009736326707,
+              0.0021750481916339172,
+              -0.0015755101266276682
+            ],
+            [
+              0.9612009736326707,
+              0.0021750481916339172,
+              -0.0015755101266276682
+            ],
+            [
+              0.9612009736326707,
+              0.0021750481916339172,
+              -0.0015755101266276682
+            ]
+          ]
+        },
+        "shared_matrix": {
+          "orange_yellow": [
+            4.1297435906719455,
+            3.349081964307872,
+            -4.448855096192138
+          ],
+          "blue_violet": [
+            1.6963979585798141,
+            6.0428629445895625,
+            16.28910337621269
+          ],
+          "neutral_oklab": [
+            [
+              0.30151154610154113,
+              0.00022247007507303698,
+              0.003104493596219127
+            ],
+            [
+              0.30151154610154113,
+              0.00022247007507303698,
+              0.003104493596219127
+            ],
+            [
+              0.30151154610154113,
+              0.00022247007507303698,
+              0.003104493596219127
+            ],
+            [
+              0.7629415673608709,
+              0.0024682713644395772,
+              -0.0021915010325875063
+            ],
+            [
+              0.7629415673608709,
+              0.0024682713644395772,
+              -0.0021915010325875063
+            ],
+            [
+              0.7629415673608709,
+              0.0024682713644395772,
+              -0.0021915010325875063
+            ],
+            [
+              0.96057271505706,
+              0.001755532824935942,
+              -0.0017107396844124225
+            ],
+            [
+              0.96057271505706,
+              0.001755532824935942,
+              -0.0017107396844124225
+            ],
+            [
+              0.96057271505706,
+              0.001755532824935942,
+              -0.0017107396844124225
+            ]
+          ]
+        },
+        "separated_linear": {
+          "orange_yellow": [
+            4.053099803143579,
+            1.8886619151163273,
+            -4.806622416484696
+          ],
+          "blue_violet": [
+            0.916904119963457,
+            3.71539650622147,
+            12.13864604588521
+          ],
+          "neutral_oklab": [
+            [
+              0.3011493052085129,
+              0.00016869682747936755,
+              0.003421628021664048
+            ],
+            [
+              0.3011493052085129,
+              0.00016869682747936755,
+              0.003421628021664048
+            ],
+            [
+              0.3011493052085129,
+              0.00016869682747936755,
+              0.003421628021664048
+            ],
+            [
+              0.7659132294837817,
+              0.002759306971331449,
+              -0.001938470997754832
+            ],
+            [
+              0.7659132294837817,
+              0.002759306971331449,
+              -0.001938470997754832
+            ],
+            [
+              0.7659132294837817,
+              0.002759306971331449,
+              -0.001938470997754832
+            ],
+            [
+              0.9639900609122933,
+              0.001808955431389992,
+              -0.0012107886847003164
+            ],
+            [
+              0.9639900609122933,
+              0.001808955431389992,
+              -0.0012107886847003164
+            ],
+            [
+              0.9639900609122933,
+              0.001808955431389992,
+              -0.0012107886847003164
+            ]
+          ]
+        },
+        "optical_spectral": {
+          "orange_yellow": [
+            3.35241849041051,
+            0.8551677650691998,
+            -6.159122008784983
+          ],
+          "blue_violet": [
+            0.7488067876478982,
+            3.6665000323950774,
+            12.003113221931736
+          ],
+          "neutral_oklab": [
+            [
+              0.301187642067366,
+              0.00014295405175448464,
+              0.0033129806646268163
+            ],
+            [
+              0.301187642067366,
+              0.00014295405175448464,
+              0.0033129806646268163
+            ],
+            [
+              0.301187642067366,
+              0.00014295405175448464,
+              0.0033129806646268163
+            ],
+            [
+              0.7659016997808836,
+              0.002771948158657332,
+              -0.0019286176333422138
+            ],
+            [
+              0.7659016997808836,
+              0.002771948158657332,
+              -0.0019286176333422138
+            ],
+            [
+              0.7659016997808836,
+              0.002771948158657332,
+              -0.0019286176333422138
+            ],
+            [
+              0.9639729447394106,
+              0.0018207346653832898,
+              -0.0012077463068507633
+            ],
+            [
+              0.9639729447394106,
+              0.0018207346653832898,
+              -0.0012077463068507633
+            ],
+            [
+              0.9639729447394106,
+              0.0018207346653832898,
+              -0.0012077463068507633
+            ]
+          ]
+        }
+      }
+    },
+    "kodak_gold_200": {
+      "run": {
+        "moved_by_rule": 0,
+        "y_not_positive": 0,
+        "negative_above_curve_end": 0,
+        "pixels": 3249,
+        "auto": "not applied to a ramp",
+        "film_base_positive": [
+          0.01122,
+          0.00961,
+          0.0113
+        ],
+        "positive_below_0": 0,
+        "shared_matrix_ap1_below_zero": 0,
+        "separated_linear_ap1_below_zero": 0,
+        "optical": {
+          "moment_relative_error": 1.9979887053212683e-07,
+          "max_iterations": 6,
+          "sensor_domain_compressed": 0,
+          "largest_relative_response_change": 1.0765781677862289e-15,
+          "pixels": 3249,
+          "minimum_spectral_shape": 0.14173015708706865,
+          "ap1_below_zero": 0
+        }
+      },
+      "methods": {
+        "current": {
+          "orange_yellow": [
+            -6.704107307674765,
+            -6.026024221753351,
+            -9.222342660111721
+          ],
+          "blue_violet": [
+            -13.481412634487665,
+            -15.448778676638476,
+            -4.882472614209384
+          ],
+          "neutral_oklab": [
+            [
+              0.2943300367660344,
+              0.0006612501393231756,
+              0.01002817325876425
+            ],
+            [
+              0.2943300367660344,
+              0.0006612501393231756,
+              0.01002817325876425
+            ],
+            [
+              0.2943300367660344,
+              0.0006612501393231756,
+              0.01002817325876425
+            ],
+            [
+              0.7637195855994209,
+              -0.0003971924564064279,
+              0.006236804477277854
+            ],
+            [
+              0.7637195855994209,
+              -0.0003971924564064279,
+              0.006236804477277854
+            ],
+            [
+              0.7637195855994209,
+              -0.0003971924564064279,
+              0.006236804477277854
+            ],
+            [
+              0.9444958353629024,
+              0.001183000551472709,
+              0.0004189620083677656
+            ],
+            [
+              0.9444958353629024,
+              0.001183000551472709,
+              0.0004189620083677656
+            ],
+            [
+              0.9444958353629024,
+              0.001183000551472709,
+              0.0004189620083677656
+            ]
+          ]
+        },
+        "shared_matrix": {
+          "orange_yellow": [
+            7.48696905325398,
+            7.596061548663525,
+            2.9689605459962216
+          ],
+          "blue_violet": [
+            0.9053596916984822,
+            1.4363697248257865,
+            11.657805509563492
+          ],
+          "neutral_oklab": [
+            [
+              0.2952741351103949,
+              -0.0018145527318264756,
+              0.010126530777536393
+            ],
+            [
+              0.2952741351103949,
+              -0.0018145527318264756,
+              0.010126530777536393
+            ],
+            [
+              0.2952741351103949,
+              -0.0018145527318264756,
+              0.010126530777536393
+            ],
+            [
+              0.7639852783803581,
+              -0.001468716882148873,
+              0.006187632110633764
+            ],
+            [
+              0.7639852783803581,
+              -0.001468716882148873,
+              0.006187632110633764
+            ],
+            [
+              0.7639852783803581,
+              -0.001468716882148873,
+              0.006187632110633764
+            ],
+            [
+              0.9441787709927585,
+              0.0006919838457074536,
+              0.0003471680609037072
+            ],
+            [
+              0.9441787709927585,
+              0.0006919838457074536,
+              0.0003471680609037072
+            ],
+            [
+              0.9441787709927585,
+              0.0006919838457074536,
+              0.0003471680609037072
+            ]
+          ]
+        },
+        "separated_linear": {
+          "orange_yellow": [
+            6.651625197250586,
+            8.094466958249486,
+            12.926808407426966
+          ],
+          "blue_violet": [
+            0.6294846662343268,
+            -6.925720302649781,
+            -23.561180750381563
+          ],
+          "neutral_oklab": [
+            [
+              0.2943600165485601,
+              -0.001415730941614968,
+              0.009868623902117277
+            ],
+            [
+              0.2943600165485601,
+              -0.001415730941614968,
+              0.009868623902117277
+            ],
+            [
+              0.2943600165485601,
+              -0.001415730941614968,
+              0.009868623902117277
+            ],
+            [
+              0.7691464812856273,
+              -0.0047256978435212755,
+              0.010728879025015748
+            ],
+            [
+              0.7691464812856273,
+              -0.0047256978435212755,
+              0.010728879025015748
+            ],
+            [
+              0.7691464812856273,
+              -0.0047256978435212755,
+              0.010728879025015748
+            ],
+            [
+              0.9493866438792135,
+              -0.0011680392442788366,
+              0.002984093269866436
+            ],
+            [
+              0.9493866438792135,
+              -0.0011680392442788366,
+              0.002984093269866436
+            ],
+            [
+              0.9493866438792135,
+              -0.0011680392442788366,
+              0.002984093269866436
+            ]
+          ]
+        },
+        "optical_spectral": {
+          "orange_yellow": [
+            6.0299176766053435,
+            7.3480505276595744,
+            12.759205231172748
+          ],
+          "blue_violet": [
+            0.3929725983137425,
+            -7.2295639701903,
+            -23.973001279945844
+          ],
+          "neutral_oklab": [
+            [
+              0.2944905838619128,
+              -0.001533500955814932,
+              0.009625058722282762
+            ],
+            [
+              0.2944905838619128,
+              -0.001533500955814932,
+              0.009625058722282762
+            ],
+            [
+              0.2944905838619128,
+              -0.001533500955814932,
+              0.009625058722282762
+            ],
+            [
+              0.7691882962020059,
+              -0.004707302121796007,
+              0.010472389980495265
+            ],
+            [
+              0.7691882962020059,
+              -0.004707302121796007,
+              0.010472389980495265
+            ],
+            [
+              0.7691882962020059,
+              -0.004707302121796007,
+              0.010472389980495265
+            ],
+            [
+              0.9494187481719921,
+              -0.0011541852849108888,
+              0.002882137156896128
+            ],
+            [
+              0.9494187481719921,
+              -0.0011541852849108888,
+              0.002882137156896128
+            ],
+            [
+              0.9494187481719921,
+              -0.0011541852849108888,
+              0.002882137156896128
+            ]
+          ]
+        }
+      }
+    },
+    "kodak_5207": {
+      "run": {
+        "moved_by_rule": 0,
+        "y_not_positive": 0,
+        "negative_above_curve_end": 0,
+        "pixels": 3249,
+        "auto": "not applied to a ramp",
+        "film_base_positive": [
+          0.0056,
+          0.00585,
+          0.00564
+        ],
+        "positive_below_0": 0,
+        "shared_matrix_ap1_below_zero": 0,
+        "separated_linear_ap1_below_zero": 0,
+        "optical": {
+          "moment_relative_error": 1.9999304778426634e-07,
+          "max_iterations": 6,
+          "sensor_domain_compressed": 0,
+          "largest_relative_response_change": 9.623166291336176e-16,
+          "pixels": 3249,
+          "minimum_spectral_shape": 0.14555371720424343,
+          "ap1_below_zero": 0
+        }
+      },
+      "methods": {
+        "current": {
+          "orange_yellow": [
+            -7.203475673064161,
+            -5.95976324636411,
+            -4.52878024387051
+          ],
+          "blue_violet": [
+            -7.872410003575851,
+            -9.815202365647645,
+            -6.81904953630136
+          ],
+          "neutral_oklab": [
+            [
+              0.3021698955493748,
+              0.001492205588683177,
+              0.0020134734419585405
+            ],
+            [
+              0.3021698955493748,
+              0.001492205588683177,
+              0.0020134734419585405
+            ],
+            [
+              0.3021698955493748,
+              0.001492205588683177,
+              0.0020134734419585405
+            ],
+            [
+              0.7656037122084152,
+              0.0007982892009046825,
+              0.0008481714011521592
+            ],
+            [
+              0.7656037122084152,
+              0.0007982892009046825,
+              0.0008481714011521592
+            ],
+            [
+              0.7656037122084152,
+              0.0007982892009046825,
+              0.0008481714011521592
+            ],
+            [
+              0.9574480609753641,
+              -0.0001560833439999677,
+              -0.0003898224481749003
+            ],
+            [
+              0.9574480609753641,
+              -0.0001560833439999677,
+              -0.0003898224481749003
+            ],
+            [
+              0.9574480609753641,
+              -0.0001560833439999677,
+              -0.0003898224481749003
+            ]
+          ]
+        },
+        "shared_matrix": {
+          "orange_yellow": [
+            8.059640090046054,
+            8.105765345728654,
+            7.393502786770148
+          ],
+          "blue_violet": [
+            6.668603479037793,
+            7.249837908839014,
+            11.121957758894192
+          ],
+          "neutral_oklab": [
+            [
+              0.30193094366001416,
+              0.0004724495935638831,
+              0.0018924361087061365
+            ],
+            [
+              0.30193094366001416,
+              0.0004724495935638831,
+              0.0018924361087061365
+            ],
+            [
+              0.30193094366001416,
+              0.0004724495935638831,
+              0.0018924361087061365
+            ],
+            [
+              0.7652969892375472,
+              0.0003038055864009503,
+              0.0007111254003376138
+            ],
+            [
+              0.7652969892375472,
+              0.0003038055864009503,
+              0.0007111254003376138
+            ],
+            [
+              0.7652969892375472,
+              0.0003038055864009503,
+              0.0007111254003376138
+            ],
+            [
+              0.9575442054591425,
+              -5.2152511884620416e-05,
+              -0.0003934829319418351
+            ],
+            [
+              0.9575442054591425,
+              -5.2152511884620416e-05,
+              -0.0003934829319418351
+            ],
+            [
+              0.9575442054591425,
+              -5.2152511884620416e-05,
+              -0.0003934829319418351
+            ]
+          ]
+        },
+        "separated_linear": {
+          "orange_yellow": [
+            6.0039710206997015,
+            9.297110249216917,
+            17.834524866278443
+          ],
+          "blue_violet": [
+            6.576767236343062,
+            2.1032498887931887,
+            -5.566085310214112
+          ],
+          "neutral_oklab": [
+            [
+              0.30071413818655696,
+              0.0021055149834487406,
+              0.0015833931933792347
+            ],
+            [
+              0.30071413818655696,
+              0.0021055149834487406,
+              0.0015833931933792347
+            ],
+            [
+              0.30071413818655696,
+              0.0021055149834487406,
+              0.0015833931933792347
+            ],
+            [
+              0.7688092063522548,
+              -0.0031991238023332817,
+              0.0029130602107236
+            ],
+            [
+              0.7688092063522548,
+              -0.0031991238023332817,
+              0.0029130602107236
+            ],
+            [
+              0.7688092063522548,
+              -0.0031991238023332817,
+              0.0029130602107236
+            ],
+            [
+              0.9610095404271224,
+              -0.002132495851003251,
+              0.001132935157821706
+            ],
+            [
+              0.9610095404271224,
+              -0.002132495851003251,
+              0.001132935157821706
+            ],
+            [
+              0.9610095404271224,
+              -0.002132495851003251,
+              0.001132935157821706
+            ]
+          ]
+        },
+        "optical_spectral": {
+          "orange_yellow": [
+            4.862665321728262,
+            8.2224855562283,
+            17.53320867552999
+          ],
+          "blue_violet": [
+            5.799570188241184,
+            1.2405968260843818,
+            -6.7980687335242145
+          ],
+          "neutral_oklab": [
+            [
+              0.30076897054392193,
+              0.0020888390729523784,
+              0.001495495416958172
+            ],
+            [
+              0.30076897054392193,
+              0.0020888390729523784,
+              0.001495495416958172
+            ],
+            [
+              0.30076897054392193,
+              0.0020888390729523784,
+              0.001495495416958172
+            ],
+            [
+              0.768851114470713,
+              -0.0032176528327667636,
+              0.0028974275658389522
+            ],
+            [
+              0.768851114470713,
+              -0.0032176528327667636,
+              0.0028974275658389522
+            ],
+            [
+              0.768851114470713,
+              -0.0032176528327667636,
+              0.0028974275658389522
+            ],
+            [
+              0.9610257238482476,
+              -0.002124574189998205,
+              0.0010894272888063755
+            ],
+            [
+              0.9610257238482476,
+              -0.002124574189998205,
+              0.0010894272888063755
+            ],
+            [
+              0.9610257238482476,
+              -0.002124574189998205,
+              0.0010894272888063755
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "media": {
+    "photo": {
+      "stock_slopes": [
+        [
+          0.54710581958088,
+          0.5056216550272251,
+          0.6033511377948961
+        ],
+        [
+          0.5482412768756657,
+          0.49436092792886105,
+          0.5612281618997352
+        ],
+        [
+          0.5255760229844418,
+          0.49741313476415183,
+          0.547755037034786
+        ],
+        [
+          0.6126741081141098,
+          0.5206764274914226,
+          0.6335590598246313
+        ],
+        [
+          0.5545463505024506,
+          0.5281771236970128,
+          0.5716644712558769
+        ],
+        [
+          0.6240069005179371,
+          0.5889392265015155,
+          0.6254368704684591
+        ]
+      ],
+      "gamma": [
+        0.5686917464292476,
+        0.5225314159016982,
+        0.5904991230463975
+      ],
+      "isolated_optical_scales": [
+        [
+          0.7967670958403084,
+          0.8086909371386236,
+          0.9677874905542274
+        ],
+        [
+          0.7050211404001373,
+          0.6761590138157276,
+          0.8815929919927137
+        ],
+        [
+          0.7072504354699067,
+          0.724486070376724,
+          0.6577092177076326
+        ],
+        [
+          0.8298272958017815,
+          0.8017724416448877,
+          1.1177320830914237
+        ],
+        [
+          0.6842033921606828,
+          0.7060424936853796,
+          0.757839319901395
+        ],
+        [
+          1.169001919357794,
+          0.9560786861347441,
+          0.9390544183363028
+        ]
+      ]
+    },
+    "cine": {
+      "stock_slopes": [
+        [
+          0.42475923814032385,
+          0.46550557144279203,
+          0.46517681723666726
+        ],
+        [
+          0.43281166042099967,
+          0.4724456039689383,
+          0.4771921285025239
+        ],
+        [
+          0.45597747038298697,
+          0.4712337779465832,
+          0.45477281614884696
+        ],
+        [
+          0.45022669517878233,
+          0.44296777757941747,
+          0.5104470945769863
+        ]
+      ],
+      "gamma": [
+        0.44094376603077323,
+        0.46303818273443276,
+        0.47689721411625613
+      ],
+      "isolated_optical_scales": [
+        [
+          0.8521376619188145,
+          0.8602747501552799,
+          0.8959391661339742
+        ],
+        [
+          0.8644949739732181,
+          0.8600508305052637,
+          0.8971851219288964
+        ],
+        [
+          0.8629004462351989,
+          0.8610023390192997,
+          0.8956200717277439
+        ],
+        [
+          0.8620250874807032,
+          0.8591055791327986,
+          0.8997205954325977
+        ]
+      ]
+    }
+  },
+  "elapsed_seconds": 1646.648844700001,
+  "peak_working_set_bytes": 1749684224
+}

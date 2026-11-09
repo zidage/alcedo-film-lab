@@ -1,0 +1,2522 @@
+{
+  "tolerances": {
+    "oklab_roundtrip": 1e-12,
+    "scanner_density_max": 0.002,
+    "host_to_viewer_code_max": 0.002,
+    "finite": true
+  },
+  "min_hue_chroma": 0.005,
+  "oklab_roundtrip_max": 9.506284648352903e-16,
+  "machine": {
+    "platform": "Windows-11-10.0.22635-SP0",
+    "python": "3.14.2",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "cpu_threads": 1,
+    "gpu_used": false
+  },
+  "profile_sha256": {
+    "kodak_ektar_100": "13f77fba2b13b97c9266028c193aae35967cfeeb5d21bb4fa5b6f6796ba710a4",
+    "kodak_portra_400": "68d52275bd101a91b112f173b407246c232875d83cf6aa379e6b3687f4c65b78",
+    "kodak_gold_200": "f2a075e968fbee1e147e16399be45dcbc207bd0dd0563899bb9ec6937c335596",
+    "fuji_c200": "247bf977716dffedea92ab399458789d2fb18eb567c8f4ece0a2cf83650683b0"
+  },
+  "source_sha256": "14fc1390210c78cb280036a9171cab8f9db7967c4aeea27164d698bda94d6b5d",
+  "hues_deg": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0,
+    23.0,
+    24.0,
+    25.0,
+    26.0,
+    27.0,
+    28.0,
+    29.0,
+    30.0,
+    31.0,
+    32.0,
+    33.0,
+    34.0,
+    35.0,
+    36.0,
+    37.0,
+    38.0,
+    39.0,
+    40.0,
+    41.0,
+    42.0,
+    43.0,
+    44.0,
+    45.0,
+    46.0,
+    47.0,
+    48.0,
+    49.0,
+    50.0,
+    51.0,
+    52.0,
+    53.0,
+    54.0,
+    55.0,
+    56.0,
+    57.0,
+    58.0,
+    59.0,
+    60.0,
+    61.0,
+    62.0,
+    63.0,
+    64.0,
+    65.0,
+    66.0,
+    67.0,
+    68.0,
+    69.0,
+    70.0,
+    71.0,
+    72.0,
+    73.0,
+    74.0,
+    75.0,
+    76.0,
+    77.0,
+    78.0,
+    79.0,
+    80.0,
+    81.0,
+    82.0,
+    83.0,
+    84.0,
+    85.0,
+    86.0,
+    87.0,
+    88.0,
+    89.0,
+    90.0,
+    91.0,
+    92.0,
+    93.0,
+    94.0,
+    95.0,
+    96.0,
+    97.0,
+    98.0,
+    99.0,
+    100.0,
+    101.0,
+    102.0,
+    103.0,
+    104.0,
+    105.0,
+    106.0,
+    107.0,
+    108.0,
+    109.0,
+    110.0,
+    111.0,
+    112.0,
+    113.0,
+    114.0,
+    115.0,
+    116.0,
+    117.0,
+    118.0,
+    119.0,
+    120.0,
+    121.0,
+    122.0,
+    123.0,
+    124.0,
+    125.0,
+    126.0,
+    127.0,
+    128.0,
+    129.0,
+    130.0,
+    131.0,
+    132.0,
+    133.0,
+    134.0,
+    135.0,
+    136.0,
+    137.0,
+    138.0,
+    139.0,
+    140.0,
+    141.0,
+    142.0,
+    143.0,
+    144.0,
+    145.0,
+    146.0,
+    147.0,
+    148.0,
+    149.0,
+    150.0,
+    151.0,
+    152.0,
+    153.0,
+    154.0,
+    155.0,
+    156.0,
+    157.0,
+    158.0,
+    159.0,
+    160.0,
+    161.0,
+    162.0,
+    163.0,
+    164.0,
+    165.0,
+    166.0,
+    167.0,
+    168.0,
+    169.0,
+    170.0,
+    171.0,
+    172.0,
+    173.0,
+    174.0,
+    175.0,
+    176.0,
+    177.0,
+    178.0,
+    179.0,
+    180.0,
+    181.0,
+    182.0,
+    183.0,
+    184.0,
+    185.0,
+    186.0,
+    187.0,
+    188.0,
+    189.0,
+    190.0,
+    191.0,
+    192.0,
+    193.0,
+    194.0,
+    195.0,
+    196.0,
+    197.0,
+    198.0,
+    199.0,
+    200.0,
+    201.0,
+    202.0,
+    203.0,
+    204.0,
+    205.0,
+    206.0,
+    207.0,
+    208.0,
+    209.0,
+    210.0,
+    211.0,
+    212.0,
+    213.0,
+    214.0,
+    215.0,
+    216.0,
+    217.0,
+    218.0,
+    219.0,
+    220.0,
+    221.0,
+    222.0,
+    223.0,
+    224.0,
+    225.0,
+    226.0,
+    227.0,
+    228.0,
+    229.0,
+    230.0,
+    231.0,
+    232.0,
+    233.0,
+    234.0,
+    235.0,
+    236.0,
+    237.0,
+    238.0,
+    239.0,
+    240.0,
+    241.0,
+    242.0,
+    243.0,
+    244.0,
+    245.0,
+    246.0,
+    247.0,
+    248.0,
+    249.0,
+    250.0,
+    251.0,
+    252.0,
+    253.0,
+    254.0,
+    255.0,
+    256.0,
+    257.0,
+    258.0,
+    259.0,
+    260.0,
+    261.0,
+    262.0,
+    263.0,
+    264.0,
+    265.0,
+    266.0,
+    267.0,
+    268.0,
+    269.0,
+    270.0,
+    271.0,
+    272.0,
+    273.0,
+    274.0,
+    275.0,
+    276.0,
+    277.0,
+    278.0,
+    279.0,
+    280.0,
+    281.0,
+    282.0,
+    283.0,
+    284.0,
+    285.0,
+    286.0,
+    287.0,
+    288.0,
+    289.0,
+    290.0,
+    291.0,
+    292.0,
+    293.0,
+    294.0,
+    295.0,
+    296.0,
+    297.0,
+    298.0,
+    299.0,
+    300.0,
+    301.0,
+    302.0,
+    303.0,
+    304.0,
+    305.0,
+    306.0,
+    307.0,
+    308.0,
+    309.0,
+    310.0,
+    311.0,
+    312.0,
+    313.0,
+    314.0,
+    315.0,
+    316.0,
+    317.0,
+    318.0,
+    319.0,
+    320.0,
+    321.0,
+    322.0,
+    323.0,
+    324.0,
+    325.0,
+    326.0,
+    327.0,
+    328.0,
+    329.0,
+    330.0,
+    331.0,
+    332.0,
+    333.0,
+    334.0,
+    335.0,
+    336.0,
+    337.0,
+    338.0,
+    339.0,
+    340.0,
+    341.0,
+    342.0,
+    343.0,
+    344.0,
+    345.0,
+    346.0,
+    347.0,
+    348.0,
+    349.0,
+    350.0,
+    351.0,
+    352.0,
+    353.0,
+    354.0,
+    355.0,
+    356.0,
+    357.0,
+    358.0,
+    359.0
+  ],
+  "exposure_ev": [
+    -3.0,
+    0.0,
+    3.0
+  ],
+  "chroma": [
+    0.02,
+    0.05,
+    0.08
+  ],
+  "input_oklab_L": 0.62,
+  "records": {
+    "default__kodak_ektar_100": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4371014404268578e-05,
+      "positive_outside_srgb": 1953,
+      "host_to_viewer_max_code_error": 5.57771325111478e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.6022289010433329,
+        0.5739773403030627,
+        0.6527092746850961
+      ],
+      "aim": [
+        0.7305420246355535,
+        0.725396131037471,
+        0.923324640658106
+      ],
+      "settings": {
+        "negative": "kodak_ektar_100",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "default__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4371014404268578e-05,
+      "positive_outside_srgb": 1701
+    },
+    "default__no_inhibition": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4217387158677042e-05,
+      "positive_outside_srgb": 1848
+    },
+    "default__no_black": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4371014404268578e-05,
+      "positive_outside_srgb": 1848
+    },
+    "default__kodak_portra_400": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01109,
+        0.01005,
+        0.0066
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.620357102183334e-05,
+      "positive_outside_srgb": 1798,
+      "host_to_viewer_max_code_error": 5.709767341621763e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.5393666166126664,
+        0.5399269014480197,
+        0.6283187594958312
+      ],
+      "aim": [
+        0.6798653272919246,
+        0.7006185076132467,
+        0.8895845596852003
+      ],
+      "settings": {
+        "negative": "kodak_portra_400",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "default__kodak_portra_400__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01109,
+        0.01005,
+        0.0066
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.620357102183334e-05,
+      "positive_outside_srgb": 1616
+    },
+    "default__kodak_gold_200": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01122,
+        0.00961,
+        0.0113
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4663762379907297e-05,
+      "positive_outside_srgb": 1687,
+      "host_to_viewer_max_code_error": 5.986452102668682e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.5456232537730215,
+        0.5538574314806489,
+        0.6122269398388269
+      ],
+      "aim": [
+        0.676942954377965,
+        0.7114060662266602,
+        0.7450156203853535
+      ],
+      "settings": {
+        "negative": "kodak_gold_200",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "default__kodak_gold_200__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01122,
+        0.00961,
+        0.0113
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4663762379907297e-05,
+      "positive_outside_srgb": 1532
+    },
+    "default__fuji_c200": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00506,
+        0.00357,
+        0.00411
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 2650,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1083,
+        850,
+        717
+      ],
+      "scanner_table_max_density_error": 9.97581925021862e-06,
+      "positive_outside_srgb": 2198,
+      "host_to_viewer_max_code_error": 5.068361759186235e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.6273479682623381,
+        0.6458367112450857,
+        0.647663410941364
+      ],
+      "aim": [
+        0.8711965724246311,
+        0.9514855591871295,
+        1.017425206472005
+      ],
+      "settings": {
+        "negative": "fuji_c200",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 1.5,
+        "contrast": 15.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "default__fuji_c200__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00506,
+        0.00357,
+        0.00411
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 2650,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1083,
+        850,
+        717
+      ],
+      "scanner_table_max_density_error": 9.97581925021862e-06,
+      "positive_outside_srgb": 2136
+    },
+    "neutral__kodak_ektar_100": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.3567496080391095e-05,
+      "positive_outside_srgb": 1333,
+      "host_to_viewer_max_code_error": 4.3074786662988807e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.6022289010433329,
+        0.5739773403030627,
+        0.6527092746850961
+      ],
+      "aim": [
+        0.7305420246355535,
+        0.725396131037471,
+        0.923324640658106
+      ],
+      "settings": {
+        "negative": "kodak_ektar_100",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 0.0,
+        "contrast": 0.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "neutral__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.3567496080391095e-05,
+      "positive_outside_srgb": 1083
+    },
+    "neutral__no_inhibition": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.3353718372632883e-05,
+      "positive_outside_srgb": 1267
+    },
+    "neutral__no_black": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00901,
+        0.00907,
+        0.00582
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.3567496080391095e-05,
+      "positive_outside_srgb": 1210
+    },
+    "neutral__kodak_portra_400": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01109,
+        0.01005,
+        0.0066
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.5148655166496994e-05,
+      "positive_outside_srgb": 1245,
+      "host_to_viewer_max_code_error": 4.357784986497304e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.5393666166126664,
+        0.5399269014480197,
+        0.6283187594958312
+      ],
+      "aim": [
+        0.6798653272919246,
+        0.7006185076132467,
+        0.8895845596852003
+      ],
+      "settings": {
+        "negative": "kodak_portra_400",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 0.0,
+        "contrast": 0.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "neutral__kodak_portra_400__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01109,
+        0.01005,
+        0.0066
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.5148655166496994e-05,
+      "positive_outside_srgb": 1083
+    },
+    "neutral__kodak_gold_200": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01122,
+        0.00961,
+        0.0113
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4171479922886476e-05,
+      "positive_outside_srgb": 1221,
+      "host_to_viewer_max_code_error": 4.0119290351858794e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.5456232537730215,
+        0.5538574314806489,
+        0.6122269398388269
+      ],
+      "aim": [
+        0.676942954377965,
+        0.7114060662266602,
+        0.7450156203853535
+      ],
+      "settings": {
+        "negative": "kodak_gold_200",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 0.0,
+        "contrast": 0.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "neutral__kodak_gold_200__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.01122,
+        0.00961,
+        0.0113
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.4171479922886476e-05,
+      "positive_outside_srgb": 1104
+    },
+    "neutral__fuji_c200": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00506,
+        0.00357,
+        0.00411
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.0693194460564825e-05,
+      "positive_outside_srgb": 1150,
+      "host_to_viewer_max_code_error": 2.9554963111855237e-05,
+      "gamma": [
+        0.561726088202329,
+        0.5590117047043316,
+        0.6196644485682035
+      ],
+      "stock_gamma": [
+        0.6273479682623381,
+        0.6458367112450857,
+        0.647663410941364
+      ],
+      "aim": [
+        0.8711965724246311,
+        0.9514855591871295,
+        1.017425206472005
+      ],
+      "settings": {
+        "negative": "fuji_c200",
+        "method": "negative_scan",
+        "reversal": "kodak_ektachrome_e100",
+        "print_material": "kodak_endura_premier",
+        "scene_light": "daylight",
+        "spectral_prior": "light_like",
+        "spectral_input": "current",
+        "scene_white_xyz": null,
+        "foliage": false,
+        "negative_grade": true,
+        "exposure_ev": 0.0,
+        "contrast": 0.0,
+        "saturation": 1.0,
+        "stock_character": 1.0,
+        "overexposure_stops": 0.0,
+        "inhibition_scale": 1.0,
+        "layer_spread_scale": 1.0,
+        "halation_scale": 1.0,
+        "halation_um": 120.0,
+        "scene_flare": 0.0,
+        "print_grey_shift": 0.0,
+        "print_contrast": 1.0,
+        "print_flash": 0.0,
+        "enlarger_flare": 0.01,
+        "viewing_flare": 0.0,
+        "print_timing": 1.0,
+        "display_white": "by_medium",
+        "gamut_compress": true,
+        "apd_exposure_stops": 0.0,
+        "chart_scan_exposure_stops": 0.0,
+        "chart_scan_slope": "fixed",
+        "chart_scan_reading": "dye",
+        "chart_scan_matrix": "code",
+        "chart_scan_display": "log_curve",
+        "chart_scan_timing": 0.75,
+        "chart_scan_black": 1.0,
+        "neg_scan_red_nm": 650.0,
+        "neg_scan_green_nm": 545.0,
+        "neg_scan_blue_nm": 450.0,
+        "neg_scan_width_nm": 40.0,
+        "neg_scan_light": "halogen",
+        "neg_scan_contrast": 1.0,
+        "neg_scan_exposure_stops": 0.0,
+        "neg_scan_cyan": 0.0,
+        "neg_scan_magenta": 0.0,
+        "neg_scan_yellow": 0.0,
+        "neg_scan_black": 1.0,
+        "neg_scan_auto": "off",
+        "neg_scan_auto_strength": 0.8,
+        "neg_scan_auto_density": 0.0,
+        "neg_scan_primaries": "channels",
+        "apd_lad_aim": true,
+        "apd_output": "opendrt",
+        "apd_reading": "print2383",
+        "apd_drt_grey": "native",
+        "apd_encoding": "adx16",
+        "apd_slope_match": true,
+        "apd_colour": "academy",
+        "apd_numbers": "generic",
+        "apd_untimed": "stock_balance",
+        "apd_axis": "academy"
+      }
+    },
+    "neutral__fuji_c200__medium_primaries": {
+      "moved_by_rule": 0,
+      "y_not_positive": 0,
+      "auto": "not applied to a ramp",
+      "film_base_positive": [
+        0.00506,
+        0.00357,
+        0.00411
+      ],
+      "positive_below_0": 0,
+      "above_curve_end": 0,
+      "above_curve_end_by_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scanner_table_max_density_error": 1.0693194460564825e-05,
+      "positive_outside_srgb": 1083
+    }
+  },
+  "measurements": {
+    "default__kodak_ektar_100": {
+      "delta_h_mean_by_row": [
+        -4.798447273136402,
+        -3.8717357317262464,
+        -2.685534094567182,
+        -3.3599834301666887,
+        -3.4409548095597478,
+        -3.2877532919467813,
+        -7.704669114406733,
+        -4.745806901914532,
+        -4.2839933843433595
+      ],
+      "delta_h_min_by_row": [
+        -36.95646044828811,
+        -30.31523520095547,
+        -28.539245743698274,
+        -25.40489895899492,
+        -22.237132812905543,
+        -23.192219438927424,
+        -175.1203533723401,
+        -31.31124511440504,
+        -23.323947066749326
+      ],
+      "delta_h_max_by_row": [
+        23.997482719368236,
+        19.892466540513453,
+        21.77793667788842,
+        25.993050966864445,
+        13.706295571607086,
+        15.537697320953669,
+        179.46586082311575,
+        39.46796897575422,
+        24.992546278274517
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.2879302845261436,
+          -0.007137050411135666,
+          -0.0015875198494468398
+        ],
+        [
+          0.2879302845261436,
+          -0.007137050411135666,
+          -0.0015875198494468398
+        ],
+        [
+          0.2879302845261436,
+          -0.007137050411135666,
+          -0.0015875198494468398
+        ],
+        [
+          0.7717705313812243,
+          -0.0009699107316883362,
+          -0.0036901065122141832
+        ],
+        [
+          0.7717705313812243,
+          -0.0009699107316883362,
+          -0.0036901065122141832
+        ],
+        [
+          0.7717705313812243,
+          -0.0009699107316883362,
+          -0.0036901065122141832
+        ],
+        [
+          0.9568575558893511,
+          0.000550415590221594,
+          -0.002496074145295327
+        ],
+        [
+          0.9568575558893511,
+          0.000550415590221594,
+          -0.002496074145295327
+        ],
+        [
+          0.9568575558893511,
+          0.000550415590221594,
+          -0.002496074145295327
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -5.285917384217704,
+        -4.197761343268072,
+        -2.809879722493412,
+        -3.44165614548785,
+        -3.629391780583044,
+        -3.2654739322424846,
+        -10.847430477644636,
+        -7.068840438888144,
+        -5.477292448626185
+      ]
+    },
+    "default__kodak_portra_400": {
+      "delta_h_mean_by_row": [
+        -4.046409688779941,
+        -3.6129681590817238,
+        -2.73872160028672,
+        -1.5363697188966436,
+        -2.0557252888990463,
+        -2.1777961220182993,
+        -0.8205588249927965,
+        -0.3026199072054908,
+        -0.4337507390057425
+      ],
+      "delta_h_min_by_row": [
+        -19.509340976431986,
+        -19.21204951713571,
+        -20.11373230226181,
+        -28.551763057172877,
+        -16.384533419781746,
+        -17.15196248727156,
+        -175.66616480061202,
+        -33.289693761429845,
+        -20.59009774558507
+      ],
+      "delta_h_max_by_row": [
+        27.738929993350666,
+        24.443395368115944,
+        21.99580368896045,
+        17.727989042239358,
+        18.2355878086359,
+        18.74296934667956,
+        179.34804965607077,
+        33.28746576320006,
+        21.452679995867754
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.301337463834096,
+          0.0012954316935030086,
+          0.0031158584967581403
+        ],
+        [
+          0.301337463834096,
+          0.0012954316935030086,
+          0.0031158584967581403
+        ],
+        [
+          0.301337463834096,
+          0.0012954316935030086,
+          0.0031158584967581403
+        ],
+        [
+          0.7636189768596905,
+          0.0033336472973712734,
+          -0.0021926704750761883
+        ],
+        [
+          0.7636189768596905,
+          0.0033336472973712734,
+          -0.0021926704750761883
+        ],
+        [
+          0.7636189768596905,
+          0.0033336472973712734,
+          -0.0021926704750761883
+        ],
+        [
+          0.9612017617225074,
+          0.0021748145640787136,
+          -0.001575448323670523
+        ],
+        [
+          0.9612017617225074,
+          0.0021748145640787136,
+          -0.001575448323670523
+        ],
+        [
+          0.9612017617225074,
+          0.0021748145640787136,
+          -0.001575448323670523
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -3.720938578967648,
+        -3.265944997375915,
+        -2.4128185474834956,
+        -1.389139909650144,
+        -2.241905773591457,
+        -2.4346703680978194,
+        -2.700617099513351,
+        -1.9736626426992567,
+        -2.2917614025133353
+      ]
+    },
+    "default__kodak_gold_200": {
+      "delta_h_mean_by_row": [
+        -3.3839242038955226,
+        -2.7688237178766926,
+        -1.3801685223214593,
+        1.4191498453558653,
+        -0.12397161041671438,
+        0.1805674269097292,
+        3.6920536843219782,
+        2.209405282222365,
+        2.598540507519419
+      ],
+      "delta_h_min_by_row": [
+        -47.09338843461222,
+        -24.427098909702124,
+        -20.36482661998781,
+        -34.61234443760779,
+        -22.02267870867294,
+        -19.837172107964562,
+        -50.78523360907397,
+        -21.312162985762257,
+        -13.733164521127094
+      ],
+      "delta_h_max_by_row": [
+        58.00590945622838,
+        36.06440336922009,
+        30.67441700810707,
+        55.574548084937305,
+        37.82649288395339,
+        33.882440787360224,
+        57.76586122156988,
+        36.114782720364985,
+        34.32282006534655
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.29433363286128816,
+          0.0006592512687022512,
+          0.010028230274179895
+        ],
+        [
+          0.29433363286128816,
+          0.0006592512687022512,
+          0.010028230274179895
+        ],
+        [
+          0.29433363286128816,
+          0.0006592512687022512,
+          0.010028230274179895
+        ],
+        [
+          0.7637224514434191,
+          -0.0003988177609008454,
+          0.006237142773341198
+        ],
+        [
+          0.7637224514434191,
+          -0.0003988177609008454,
+          0.006237142773341198
+        ],
+        [
+          0.7637224514434191,
+          -0.0003988177609008454,
+          0.006237142773341198
+        ],
+        [
+          0.9444972191286021,
+          0.0011832986082083846,
+          0.00041715251677803986
+        ],
+        [
+          0.9444972191286021,
+          0.0011832986082083846,
+          0.00041715251677803986
+        ],
+        [
+          0.9444972191286021,
+          0.0011832986082083846,
+          0.00041715251677803986
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -2.586690749200601,
+        -1.957209376568196,
+        -0.4962868177308328,
+        1.2026952906423698,
+        0.07670363369832324,
+        0.19720850068012935,
+        4.33199522228913,
+        2.749788519059525,
+        2.3125002041206195
+      ]
+    },
+    "default__fuji_c200": {
+      "delta_h_mean_by_row": [
+        -1.5751141729869138,
+        -1.3684176406956687,
+        -0.041104050835183946,
+        0.32778650262746145,
+        -1.2436216208081465,
+        -0.4534639409722562,
+        0.22822511073090432,
+        0.011950061528053387,
+        -0.8641790543953195
+      ],
+      "delta_h_min_by_row": [
+        -32.692095903083356,
+        -21.25274949220926,
+        -17.560689613032906,
+        -176.43358009308224,
+        -34.38760330135926,
+        -25.816471908646974,
+        -178.52728096321414,
+        -179.85019272215578,
+        -178.95730667951813
+      ],
+      "delta_h_max_by_row": [
+        17.489011787777287,
+        13.407327697381447,
+        14.280141497401473,
+        175.1079389967819,
+        38.67028743918763,
+        30.823989723699356,
+        178.9950397032464,
+        178.55860329368147,
+        179.48622730384022
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.28792489733556825,
+          0.00564421063952666,
+          -0.0024980529596455537
+        ],
+        [
+          0.28792489733556825,
+          0.00564421063952666,
+          -0.0024980529596455537
+        ],
+        [
+          0.28792489733556825,
+          0.00564421063952666,
+          -0.0024980529596455537
+        ],
+        [
+          0.7964897730515065,
+          -0.005293672730778853,
+          0.010637241533431714
+        ],
+        [
+          0.7964897730515065,
+          -0.005293672730778853,
+          0.010637241533431714
+        ],
+        [
+          0.7964897730515065,
+          -0.005293672730778853,
+          0.010637241533431714
+        ],
+        [
+          0.9654530877572273,
+          -0.010821769185691093,
+          0.007656386511966701
+        ],
+        [
+          0.9654530877572273,
+          -0.010821769185691093,
+          0.007656386511966701
+        ],
+        [
+          0.9654530877572273,
+          -0.010821769185691093,
+          0.007656386511966701
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -1.914356322249597,
+        -1.569204120153328,
+        -0.25105044015571887,
+        -0.15972705888374858,
+        -0.7014347557682157,
+        -0.08199336389299722,
+        -1.4924566406740116,
+        -1.7087150374058284,
+        -0.464982887493074
+      ]
+    },
+    "neutral__kodak_ektar_100": {
+      "delta_h_mean_by_row": [
+        -5.275936862589129,
+        -5.212058624223655,
+        -3.737273651337249,
+        -4.24293010599177,
+        -4.961467410910299,
+        -4.174941567705764,
+        -5.4535559753754415,
+        -3.31125399645426,
+        -2.7379110382915894
+      ],
+      "delta_h_min_by_row": [
+        -25.872836507159548,
+        -24.562923540383906,
+        -24.176606709396737,
+        -22.141558438552693,
+        -23.471431488931046,
+        -24.77497101334211,
+        -60.01535170754873,
+        -23.182516798554076,
+        -18.494659311234955
+      ],
+      "delta_h_max_by_row": [
+        18.19885463432638,
+        16.757553534256886,
+        16.977498444898856,
+        23.838759600981632,
+        21.944009728683113,
+        20.83526135366418,
+        63.01331033991218,
+        23.40402804523336,
+        16.3887159558617
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.13964157769306026,
+          -0.001359216857608527,
+          -0.0002591749382797716
+        ],
+        [
+          0.13964157769306026,
+          -0.001359216857608527,
+          -0.0002591749382797716
+        ],
+        [
+          0.13964157769306026,
+          -0.001359216857608527,
+          -0.0002591749382797716
+        ],
+        [
+          0.5464675338596175,
+          0.0016042473854759477,
+          0.0018798118635474765
+        ],
+        [
+          0.5464675338596175,
+          0.0016042473854759477,
+          0.0018798118635474765
+        ],
+        [
+          0.5464675338596175,
+          0.0016042473854759477,
+          0.0018798118635474765
+        ],
+        [
+          0.8837108364179337,
+          0.0008080303143976155,
+          -0.004337055398191746
+        ],
+        [
+          0.8837108364179337,
+          0.0008080303143976155,
+          -0.004337055398191746
+        ],
+        [
+          0.8837108364179337,
+          0.0008080303143976155,
+          -0.004337055398191746
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -5.673276930205889,
+        -5.5077357823315305,
+        -3.890202298905528,
+        -4.194449133460488,
+        -4.9010566938508955,
+        -4.1469311726537,
+        -6.1721579391221955,
+        -4.210274347903682,
+        -3.121285026840485
+      ]
+    },
+    "neutral__kodak_portra_400": {
+      "delta_h_mean_by_row": [
+        -4.76172673897448,
+        -4.309223746904933,
+        -2.9717343582966516,
+        -2.288009408586242,
+        -3.177605400830158,
+        -3.0835598415040137,
+        -1.5678246362870203,
+        -1.2571557007684167,
+        -1.246471854586712
+      ],
+      "delta_h_min_by_row": [
+        -35.440367224786655,
+        -24.69006498854975,
+        -21.454332758948226,
+        -16.569556600478506,
+        -17.62387678967508,
+        -19.77717493064239,
+        -46.184925103698305,
+        -20.80007740543701,
+        -14.6338881416724
+      ],
+      "delta_h_max_by_row": [
+        23.807328994686202,
+        23.27887206327665,
+        22.730431578605476,
+        22.03779851384712,
+        20.713469111040638,
+        19.29766573368005,
+        38.06686928708581,
+        17.208120876554858,
+        18.78971454931491
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.152681124602046,
+          0.0026017486037945518,
+          4.004981294745861e-05
+        ],
+        [
+          0.152681124602046,
+          0.0026017486037945518,
+          4.004981294745861e-05
+        ],
+        [
+          0.152681124602046,
+          0.0026017486037945518,
+          4.004981294745861e-05
+        ],
+        [
+          0.5427155975718947,
+          0.001359482492389253,
+          0.0015407539493991656
+        ],
+        [
+          0.5427155975718947,
+          0.001359482492389253,
+          0.0015407539493991656
+        ],
+        [
+          0.5427155975718947,
+          0.001359482492389253,
+          0.0015407539493991656
+        ],
+        [
+          0.8817541385477126,
+          0.003159323973927094,
+          -0.002380464160192309
+        ],
+        [
+          0.8817541385477126,
+          0.003159323973927094,
+          -0.002380464160192309
+        ],
+        [
+          0.8817541385477126,
+          0.003159323973927094,
+          -0.002380464160192309
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -4.307466342597085,
+        -3.8671675486599155,
+        -2.7207090561298775,
+        -2.221365424412633,
+        -3.1039296359303945,
+        -3.047996961807069,
+        -1.8538816832212806,
+        -1.8879575926218362,
+        -1.9959774302446265
+      ]
+    },
+    "neutral__kodak_gold_200": {
+      "delta_h_mean_by_row": [
+        -3.1677183177989297,
+        -3.1709007971345833,
+        -1.7539255502124567,
+        -2.207334220936169,
+        -2.4437310983844864,
+        -1.5292990106352096,
+        2.2547770032040573,
+        1.2509343653367562,
+        1.3549721164042337
+      ],
+      "delta_h_min_by_row": [
+        -126.73091832891029,
+        -35.58588016045161,
+        -29.268726866615424,
+        -36.98979303408299,
+        -27.558841798585263,
+        -24.484750864011176,
+        -19.8605156498748,
+        -16.539294690437657,
+        -18.27721137659617
+      ],
+      "delta_h_max_by_row": [
+        93.51339834974294,
+        42.20059932656585,
+        37.218917447922934,
+        44.376280889825296,
+        33.008909932035465,
+        30.946760447354052,
+        51.7338342427949,
+        36.495272287122475,
+        34.161208384497
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.14445399806066994,
+          -0.000613692459909903,
+          0.0058057898758028794
+        ],
+        [
+          0.14445399806066994,
+          -0.000613692459909903,
+          0.0058057898758028794
+        ],
+        [
+          0.14445399806066994,
+          -0.000613692459909903,
+          0.0058057898758028794
+        ],
+        [
+          0.5422350169946001,
+          -6.54071284773494e-05,
+          0.005313393102453695
+        ],
+        [
+          0.5422350169946001,
+          -6.54071284773494e-05,
+          0.005313393102453695
+        ],
+        [
+          0.5422350169946001,
+          -6.54071284773494e-05,
+          0.005313393102453695
+        ],
+        [
+          0.8811741394609319,
+          0.0013886470623805571,
+          0.00255578745625383
+        ],
+        [
+          0.8811741394609319,
+          0.0013886470623805571,
+          0.00255578745625383
+        ],
+        [
+          0.8811741394609319,
+          0.0013886470623805571,
+          0.00255578745625383
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -1.5653096519849,
+        -1.9334216444191032,
+        -0.4917972538539388,
+        -2.292276977987159,
+        -2.243269335827971,
+        -1.4315587358829154,
+        2.4350207939069994,
+        1.2533905499368931,
+        0.9567582345065959
+      ]
+    },
+    "neutral__fuji_c200": {
+      "delta_h_mean_by_row": [
+        -2.2555413086992178,
+        -1.960398857376217,
+        -1.130917744672503,
+        -2.2569838771977526,
+        -2.5197856128326213,
+        -1.4497633376272372,
+        -0.43521504871739075,
+        -1.4719174510819761,
+        -0.606442651946426
+      ],
+      "delta_h_min_by_row": [
+        -68.77182716767308,
+        -33.58935053956756,
+        -26.20647967056084,
+        -25.445352899345238,
+        -21.250540251310042,
+        -20.186866782912517,
+        -178.3706101169954,
+        -59.20808072256847,
+        -37.0013109975809
+      ],
+      "delta_h_max_by_row": [
+        41.3859699577024,
+        22.834109732838158,
+        20.538678106659802,
+        25.36772027018685,
+        20.919543041631073,
+        20.190105591458064,
+        178.32352128755025,
+        54.4595993035299,
+        38.54420071751019
+      ],
+      "neutral_oklab_by_row": [
+        [
+          0.14991594105705142,
+          0.007182646242227623,
+          0.0011284283783296026
+        ],
+        [
+          0.14991594105705142,
+          0.007182646242227623,
+          0.0011284283783296026
+        ],
+        [
+          0.14991594105705142,
+          0.007182646242227623,
+          0.0011284283783296026
+        ],
+        [
+          0.5510099336014254,
+          -0.0005745044219573387,
+          0.0035607253393775545
+        ],
+        [
+          0.5510099336014254,
+          -0.0005745044219573387,
+          0.0035607253393775545
+        ],
+        [
+          0.5510099336014254,
+          -0.0005745044219573387,
+          0.0035607253393775545
+        ],
+        [
+          0.9111851852882312,
+          -0.007177425170755023,
+          0.007377467130661052
+        ],
+        [
+          0.9111851852882312,
+          -0.007177425170755023,
+          0.007377467130661052
+        ],
+        [
+          0.9111851852882312,
+          -0.007177425170755023,
+          0.007377467130661052
+        ]
+      ],
+      "neutral_relative_delta_mean_by_row": [
+        -1.7439700394234698,
+        -1.2684899331883963,
+        -0.30307691003970244,
+        -2.157857182437291,
+        -2.4119029171819717,
+        -1.3443104199538523,
+        -1.2457574892108119,
+        0.06567322130429273,
+        1.0390926804888696
+      ]
+    }
+  },
+  "sector_comparisons": {
+    "default__kodak_ektar_100__display": {
+      "orange_yellow_20_100": [
+        -11.799160662255224,
+        -10.356681257563352,
+        -17.166630827036098
+      ],
+      "blue_violet_220_290": [
+        -14.809855787058579,
+        -15.67878351331614,
+        -1.667286243437774
+      ]
+    },
+    "default__kodak_portra_400__display": {
+      "orange_yellow_20_100": [
+        -9.56649461195285,
+        -9.708424759171956,
+        -14.420701835051078
+      ],
+      "blue_violet_220_290": [
+        -11.752311459083671,
+        -11.134320529199544,
+        0.8665442695943963
+      ]
+    },
+    "default__kodak_gold_200__display": {
+      "orange_yellow_20_100": [
+        -6.703432607008799,
+        -6.025276795944152,
+        -9.220399829654152
+      ],
+      "blue_violet_220_290": [
+        -13.48280785284197,
+        -15.450018685014257,
+        -4.887165662938452
+      ]
+    },
+    "default__fuji_c200__display": {
+      "orange_yellow_20_100": [
+        -10.83789631456749,
+        -0.8325667497885235,
+        66.24404413128444
+      ],
+      "blue_violet_220_290": [
+        -4.43230886021556,
+        -21.519793619251242,
+        -80.80807431074811
+      ]
+    },
+    "default__no_inhibition": {
+      "orange_yellow_20_100": [
+        -9.261098825034313,
+        -8.769937568078912,
+        -17.993960080416795
+      ],
+      "blue_violet_220_290": [
+        -15.226092985533437,
+        -13.780558281552585,
+        -0.03611386429956501
+      ]
+    },
+    "default__no_black": {
+      "orange_yellow_20_100": [
+        -11.096045518382436,
+        -11.082846163269009,
+        -18.253674357262163
+      ],
+      "blue_violet_220_290": [
+        -16.24811029076416,
+        -15.057795814451156,
+        -1.159444938572122
+      ]
+    },
+    "default__medium_primaries": {
+      "orange_yellow_20_100": [
+        0.7547616684545286,
+        2.40357242966929,
+        -7.720833308018633
+      ],
+      "blue_violet_220_290": [
+        -3.1872661221732166,
+        1.2951363678970569,
+        13.763903921848737
+      ]
+    },
+    "default__kodak_portra_400__medium_primaries": {
+      "orange_yellow_20_100": [
+        4.130571025207765,
+        3.350318206808415,
+        -4.447746703094594
+      ],
+      "blue_violet_220_290": [
+        1.6952383880388155,
+        6.04088609834186,
+        16.287629772174274
+      ]
+    },
+    "default__kodak_gold_200__medium_primaries": {
+      "orange_yellow_20_100": [
+        7.487815596827535,
+        7.597290444401159,
+        2.9705033687966824
+      ],
+      "blue_violet_220_290": [
+        0.9038129224680463,
+        1.434354849115599,
+        11.656508432331343
+      ]
+    },
+    "default__fuji_c200__medium_primaries": {
+      "orange_yellow_20_100": [
+        2.6737560218252345,
+        11.717492136070131,
+        60.11104170020899
+      ],
+      "blue_violet_220_290": [
+        9.84866777623707,
+        -5.388463445596391,
+        -88.182904958241
+      ]
+    },
+    "neutral__kodak_ektar_100__display": {
+      "orange_yellow_20_100": [
+        -14.939121748131633,
+        -13.234222039393758,
+        -13.220356020051813
+      ],
+      "blue_violet_220_290": [
+        -14.369270615918449,
+        -17.426114094956286,
+        -11.003153321000404
+      ]
+    },
+    "neutral__kodak_portra_400__display": {
+      "orange_yellow_20_100": [
+        -13.183839999986393,
+        -9.376232075853125,
+        -11.086426989012308
+      ],
+      "blue_violet_220_290": [
+        -12.46562009998916,
+        -14.392611306268243,
+        -6.914477271845648
+      ]
+    },
+    "neutral__kodak_gold_200__display": {
+      "orange_yellow_20_100": [
+        -3.9664079313611724,
+        -8.299422979249362,
+        -5.650654293965874
+      ],
+      "blue_violet_220_290": [
+        -21.75784110770267,
+        -18.814753490524463,
+        -12.467297469779657
+      ]
+    },
+    "neutral__fuji_c200__display": {
+      "orange_yellow_20_100": [
+        -14.208481829535017,
+        -9.304267528365433,
+        6.051026073255449
+      ],
+      "blue_violet_220_290": [
+        -0.07718421517389684,
+        -15.106167034626257,
+        -29.357050712433168
+      ]
+    },
+    "neutral__no_inhibition": {
+      "orange_yellow_20_100": [
+        -13.066747552766095,
+        -11.365362141868898,
+        -12.715983607105006
+      ],
+      "blue_violet_220_290": [
+        -14.752079264907994,
+        -16.30682476569584,
+        -9.069077356705122
+      ]
+    },
+    "neutral__no_black": {
+      "orange_yellow_20_100": [
+        -11.600342334056624,
+        -13.437332596829167,
+        -14.127636726072046
+      ],
+      "blue_violet_220_290": [
+        -18.225881153284863,
+        -16.961471816110656,
+        -10.565568029188258
+      ]
+    },
+    "neutral__medium_primaries": {
+      "orange_yellow_20_100": [
+        -2.5417808702405855,
+        1.0831984825068917,
+        -2.2883262930789714
+      ],
+      "blue_violet_220_290": [
+        -0.5558574716139381,
+        -1.5761104501307044,
+        4.731254480617717
+      ]
+    },
+    "neutral__kodak_portra_400__medium_primaries": {
+      "orange_yellow_20_100": [
+        -0.18042988745231542,
+        5.350860818760842,
+        0.295931798417021
+      ],
+      "blue_violet_220_290": [
+        1.7176178273251512,
+        3.2843695042473673,
+        8.79184672837431
+      ]
+    },
+    "neutral__kodak_gold_200__medium_primaries": {
+      "orange_yellow_20_100": [
+        10.711905156629276,
+        6.417599645476922,
+        6.396485662703293
+      ],
+      "blue_violet_220_290": [
+        -6.031380550311037,
+        -1.6121731645093604,
+        3.731456134018948
+      ]
+    },
+    "neutral__fuji_c200__medium_primaries": {
+      "orange_yellow_20_100": [
+        -0.5717263929558539,
+        5.128184776441514,
+        16.614753624739606
+      ],
+      "blue_violet_220_290": [
+        15.083659576690764,
+        2.572203084886102,
+        -15.336951529595183
+      ]
+    }
+  },
+  "elapsed_seconds": 14.535373600003368,
+  "peak_working_set_bytes": 723816448
+}

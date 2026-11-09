@@ -1,0 +1,665 @@
+{
+  "kodak_5207": {
+    "material": "KODAK VISION3 250D Color Negative Film 5207",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "7feea54562f3b39f0edcf8c6aa6d337d9fdac440255a52d92b8e1096f5235872"
+  },
+  "kodak_5219": {
+    "material": "KODAK VISION3 500T Color Negative Film 5219",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "5bf68f5f8087a97f8362a8e9c42b3cf891f3dfdb1b16437b38b7ac0f4d30e989"
+  },
+  "kodak_5213": {
+    "material": "Kodak Vision3 200T 5213",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "dd7bf2fc3b08cc5560e1e330ed9cb030bab418962db3657dc535ec8c3e6dff8a"
+  },
+  "kodak_5203": {
+    "material": "Kodak Vision3 50D 5203",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "2463052b37fdf3e3ee5547c714dbd860bb80edfb27f5d727e1958ec9dcd8cd3e"
+  },
+  "kodak_5206": {
+    "material": "Kodak Verita 200D 5206",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "91726576ba53fc83a7f7fdbd5c302e7a4ad46986f6a69072a933bc724595392c"
+  },
+  "kodak_portra_400": {
+    "material": "KODAK PROFESSIONAL PORTRA 400 Film (color negative, C-41)",
+    "source_document": "KODAK Publication No. E-4050, Revised 2-16",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "sensitivity_layers": [
+      "yellow_forming_layer",
+      "cyan_forming_layer",
+      "magenta_forming_layer"
+    ],
+    "profile_sha256": "68d52275bd101a91b112f173b407246c232875d83cf6aa379e6b3687f4c65b78"
+  },
+  "kodak_portra_160": {
+    "material": "KODAK PROFESSIONAL PORTRA 160 Film (color negative, C-41)",
+    "source_document": "KODAK Publication No. E-4051, Revised 1-25",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "sensitivity_layers": [
+      "yellow_forming_layer",
+      "magenta_forming_layer",
+      "cyan_forming_layer"
+    ],
+    "profile_sha256": "6a7cef910d474abecb133db4e3c7766b30e6f233354f2ee61bb015e8edc5a838"
+  },
+  "kodak_portra_800": {
+    "material": "KODAK PROFESSIONAL PORTRA 800 Film (color negative, C-41), EI 800",
+    "source_document": "KODAK Publication No. E-4040, Revised 1-25",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "sensitivity_layers": [
+      "yellow_forming_layer",
+      "magenta_forming_layer",
+      "cyan_forming_layer"
+    ],
+    "profile_sha256": "127e148bf6dc5ca8a7653c34827a7d6430a829fcbea1eb8e252ac4211d256135"
+  },
+  "kodak_ektar_100": {
+    "material": "KODAK PROFESSIONAL EKTAR 100 Film (color negative, C-41)",
+    "source_document": "KODAK Publication No. E-4046, Revised 1/25",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "sensitivity_layers": [
+      "yellow_forming_layer",
+      "magenta_forming_layer",
+      "cyan_forming_layer"
+    ],
+    "profile_sha256": "13f77fba2b13b97c9266028c193aae35967cfeeb5d21bb4fa5b6f6796ba710a4"
+  },
+  "kodak_gold_200": {
+    "material": "KODAK GOLD 200 Film (color negative, C-41)",
+    "source_document": "KODAK Publication No. E-7022, Revised 06-23",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "f2a075e968fbee1e147e16399be45dcbc207bd0dd0563899bb9ec6937c335596"
+  },
+  "kodak_ultramax_400": {
+    "material": "Kodak Ultramax 400",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "b239fb783f318776bc98e0aa6ead0dde143d1530a23adcd8769c4beb1249da8c"
+  },
+  "fuji_eterna_500": {
+    "material": "Fuji Eterna 500",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "64a68474f78bee86e21f02970e0d8d3e0bf33c74ea5a8b313638729e818fa178"
+  },
+  "fuji_eterna_500_vivid": {
+    "material": "Fuji Eterna 500 Vivid",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "ade161c273913b17a7967fc9455ed823da9f5844119b9658ddf797b45530a786"
+  },
+  "fuji_pro_400h": {
+    "material": "Fuji Pro 400H",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "cfce5907a418cb85aa55545e336444ad100dbb5da41f258ff4039d5a0a71d25e"
+  },
+  "fuji_pro_160c": {
+    "material": "Fuji Pro 160C",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "3166792b69b4a7235224a39453ee090f5f67285b78dc8691fc8ef3336ce055e2"
+  },
+  "fuji_pro_160s": {
+    "material": "Fuji Pro 160S",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "1727fd126d77159370e32c24798429e4e7a38d33dfe035f00d0c14215b90687d"
+  },
+  "fuji_natura_1600": {
+    "material": "Fuji Natura 1600",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "8154b0d2a3dd26b0cae0b270efaeb73c99e3538311fcb8dabe1617809e4bbb98"
+  },
+  "fuji_superia_xtra_400": {
+    "material": "Fuji Superia X-Tra 400",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "e5fdc653b035d449827081ba6e3b418c8435a541220dd282330681af4d2cba9d"
+  },
+  "fuji_superia_reala": {
+    "material": "Fuji Superia Reala",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "556e8defbd634b8c520e2dfcaf09c4157b78c2154a62d242a8d38ccd79c89252"
+  },
+  "fuji_c200": {
+    "material": "FUJICOLOR C200 (color negative, CN-16 and compatible)",
+    "source_document": "FUJIFILM Product Information Bulletin AF3-0249E (17.05-BX), through spectral_film_lut",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "247bf977716dffedea92ab399458789d2fb18eb567c8f4ece0a2cf83650683b0"
+  },
+  "kodak_5277": {
+    "material": "Kodak Vision 320T 5277",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "dcca7084b5a71d420f20e91641deb5907874dbf4a6ab0adbef8e9154feee1ffa"
+  },
+  "kodak_5293": {
+    "material": "Kodak EXR 200T 5293",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "0727d0ae63ffdcb4b3720b218192af2080666f3924fb7af9a85f9b1f0a05ac85"
+  },
+  "kodak_exr_5248": {
+    "material": "Kodak EXR 100T 5248",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "0134ddf1c6e352ccf66f57e5022a6c8aa422e8b80b949ccd6279c3a52fa789c0"
+  },
+  "kodak_5248": {
+    "material": "Kodak 5248",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "571b5524808c243de1dfe22442e931b644faead26a32b18118fc8c68b5fc0495"
+  },
+  "kodak_5247": {
+    "material": "Kodak 5247",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "644942c1aee2610ba94fd06eadad7115929ba7f71d810de754979a48f4b4aaf0"
+  },
+  "kodak_5247_II": {
+    "material": "Kodak 5247 II",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "b59ae1fb8bca79e7ca2a3bc92714fbba7970dbf8eb05f92aa74ca913fcf596f0"
+  },
+  "kodak_5250": {
+    "material": "Kodak 5250",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": true,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density",
+      "cyan_dye",
+      "magenta_dye",
+      "yellow_dye"
+    ],
+    "isolated_dye_spectra_available": true,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "fdbcb492ce18e80555a7f95d28144c682fa887880fd7e5ea1097b60cc58812a9"
+  },
+  "kodak_vericolor_iii": {
+    "material": "Kodak Vericolor III",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "4183cd0580379cc85e3b0b23f0ad48a8a7c566335e8e3ca750c8515b9d61f58a"
+  },
+  "kodak_aerocolor": {
+    "material": "Kodak Aerocolor IV 2460",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "3655d1ee65ea5ae774cac49aa52ae90afca08c89d46cb559e76481f1fb87835b"
+  },
+  "agfa_vista_100": {
+    "material": "Agfa Vista 100",
+    "source_document": "spectral_film_lut (MIT) commit bcbcfc6861f49cc706dc5d00ea048e4853060aab, digitized by that project; linearly resampled by this lab; not checked against the manufacturer document",
+    "published_dyes_catalog": false,
+    "dye_curves": [
+      "midscale_neutral",
+      "minimum_density"
+    ],
+    "isolated_dye_spectra_available": false,
+    "characteristic_channels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "sensitivity_layers": [
+      "cyan_forming_layer",
+      "magenta_forming_layer",
+      "yellow_forming_layer"
+    ],
+    "profile_sha256": "41f78083afac6662e7a5a979f029f78ef060ea16efb84e9ad8b489f39ed8bce5"
+  }
+}

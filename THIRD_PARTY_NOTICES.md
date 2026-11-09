@@ -160,3 +160,28 @@ output; and rule `development_inhibition`, whose first step is the method of spe
 redistributed here; each photo stays the work of its photographer. The figures in `docs/images/` are
 processed versions of four of these photos and of two photos of the project owner and are not under GPL-3.0; see `docs/images/CREDITS.md`. They also
 show the output of spektrafilm on those photos as an external comparison.
+
+## Oklab equations (P16)
+
+`scripts/poc/p16_hue_response/hue_response.py` uses the linear sRGB-to-Oklab
+equation constants published by Bjorn Ottosson, revision 2021-01-25, at
+https://bottosson.github.io/posts/oklab/. The source offers the implementation
+in the public domain. The diagnostic transcribes those equations and computes
+their inverse with NumPy. The source page is kept local; it is not redistributed.
+
+## Optical scan principles (P17)
+
+`scripts/poc/p17_optical_scan/` implements a new finite-grid optical scan
+prototype. Gaurav Sharma, "Targetless Scanner Color Calibration," JIST 44(4),
+301--307 (2000), is a source for the Beer--Bouger medium model and nonlinear
+scanner inversion. The paper is copyright IS&T; no code, tables, or paper text
+are copied into this repository.
+
+Tobias Sutter, David Sutter, Peyman Mohajerin Esfahani, and John Lygeros,
+"Generalized Maximum Entropy Estimation," JMLR 20(138), 1--29 (2019), CC BY 4.0,
+https://www.jmlr.org/papers/v20/17-486.html, is a reference for relative entropy
+under moment constraints. P17 derives its own exponential basis and Newton
+solver; it does not copy the paper's algorithm or code. The source PDFs and
+the Kodak E-4046 sheet stay local. The existing spectral_film_lut band split
+is reused through the lab's existing helper in the dye-ambiguity audit; its
+original notice continues to apply. P16's Oklab helper supplies the hue measure.

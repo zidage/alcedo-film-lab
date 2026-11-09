@@ -1,0 +1,48 @@
+{
+  "stock": "kodak_ektar_100",
+  "wavelength_start_nm": 401.0,
+  "wavelength_end_nm": 684.0,
+  "step_nm": 1.0,
+  "extrapolation": "none; common published domain only",
+  "perturbation": "transfer 0.4*C*M/(C+M) from magenta to cyan; yellow unchanged",
+  "provenance": "calculated ambiguity example, not new material data",
+  "neutral_sum_max_error": 2.220446049250313e-16,
+  "minimum_alternative_dye_density": 0.0,
+  "measurements": [
+    {
+      "amounts": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_spectral_density_difference": 2.220446049250313e-16,
+      "max_transmittance_difference": 8.326672684688674e-17
+    },
+    {
+      "amounts": [
+        1.5,
+        0.5,
+        1.0
+      ],
+      "max_spectral_density_difference": 0.052953449965712496,
+      "max_transmittance_difference": 0.015687801515180025
+    },
+    {
+      "amounts": [
+        0.5,
+        1.5,
+        1.0
+      ],
+      "max_spectral_density_difference": 0.052953449965712496,
+      "max_transmittance_difference": 0.023723451449703475
+    }
+  ],
+  "existing_band_split_rule": {
+    "red_peak_nm": 684.0,
+    "green_peak_nm": 541.0,
+    "blue_peak_nm": 450.0,
+    "blue_green_cut_nm": 503.0,
+    "green_red_cut_nm": 595.0
+  },
+  "limit": "Only the midscale spectral sum is held. This does not show that the alternatives reproduce all Status M curves."
+}

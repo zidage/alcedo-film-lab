@@ -1,5 +1,14 @@
 # Film simulation exploration
 
+P17: [Optical scan colour interpretation](p17_optical_scan.md) implements dye
+separation and a common positive spectral receiver, with hue sweeps and a
+negative-profile data audit. It leaves AP1 and the viewer defaults unchanged.
+
+P16: [Ektar hue response](p16_hue_response.md) measures the default Negative Scan
+with hue and exposure sweeps. The largest demonstrated orange-yellow contributor
+is the interpretation of scan channels as AP1. The shared medium primaries
+comparison improves that region but does not select a new rendering model.
+
 Reports of the steps from PoC to MVP. The steps and the evidence rules are in
 [ROADMAP section 8](../../ROADMAP.md#8-route-from-poc-to-mvp). Source downloads, renders of the
 source charts, and local plots stay under `build/tmp/` and `results/*/plots/` and are not

@@ -1,0 +1,16 @@
+{
+  "repository_head": "a3356a83fd83689aafc14240402e2f50d98d4e7b",
+  "sha256": {
+    "scripts/poc/p6_mvp_gui/mvp_pipeline.py": "c9f35f53014c1259bfa97313d39df607a40903dbf28e2538e6ec4491817b5364",
+    "scripts/poc/p14_negative_scan/negative_scan.py": "c00fb4f8fb79c9dd78bf0e0aed6cfa3027ec67b4f511a795b94cc54f53eaec08",
+    "scripts/poc/p2_negative_print/film_preview.py": "a1798e7b8386aa346ed7721f1be1908993a940ea82c932d7e96e91130d999eab",
+    "scripts/poc/p6_mvp_gui/stock_physics.json": "4bf272ac8abebbeb7971c3aff65ddec0ca408104051dec4a289d97d7aab3a77a",
+    "scripts/poc/p6_mvp_gui/inhibition_image.json": "4e4a0b47548a92794c3637dc377ed89ca620225389187615cd763ba59f27ff9a",
+    "scripts/poc/p0_data_and_reference/film_spectral_reference.py": "1217634861c187e3a0d63fce96c6a41d0b6c04a7526e07c7cac7a30df9c60635",
+    "scripts\\poc\\p17_optical_scan\\audit_dye_ambiguity.py": "52c0a084799e128e4fbcbb96381edeaa7857386ce240fc427dd5384c4d2fdac4",
+    "scripts\\poc\\p17_optical_scan\\fetch_sources.py": "4d92bc36fdb090f475fe16eaf83346c4fb8e7f8508e9908adac051979b48ffb4",
+    "scripts\\poc\\p17_optical_scan\\optical_scan.py": "8bed9fad71d86b3748489be9821c824eb342a64f957da5a51e3e47df95b0ea5c",
+    "scripts\\poc\\p17_optical_scan\\render_optical_scan.py": "0cdf64141d58ba9c09e57218407c137ac38a7b49e699826f7563e8b87bb7391e",
+    "scripts\\poc\\p17_optical_scan\\run_optical_study.py": "6308e44095409aa90609035568300629aec3806494d75c4c862255ed780abe29"
+  }
+}
