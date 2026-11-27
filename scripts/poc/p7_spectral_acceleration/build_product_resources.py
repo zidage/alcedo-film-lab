@@ -11,7 +11,7 @@ Each resource is one array file: 8 bytes 'ALCDFILM', a little-endian uint64 head
 | film_print_setup.bin | The scalar values of each film, print material, and scene light: printer balance, layer gain, printing gain, aim, display matrix; and of each reversal film and scene light: layer gain, display matrix |
 | film_reflectance_table.bin | The compact form of the final reflectance table, without rule 'foliage_spectra' since schema 8 (U93), by rule 'compact_reflectance_table' |
 
-Rule 'compact_reflectance_table' (user decision of 2026-11-01): the file holds only the wavelengths where a weight of a negative is not zero, only the u'v' nodes that a read can reach after rule 'spectral_locus_projection', and values rounded to 12 mantissa bits. Each byte of a float32 is in its own plane, so that the compression of the installer finds the repeated high bytes. A node that a read can reach: it is inside the hull, or it is 1 node from such a node, or it is a corner of a cell that the edge of the hull crosses.
+Rule 'compact_reflectance_table' (user decision of 2026-11-01): the file holds only the wavelengths where a weight of a negative is not zero (since schema 6 also of a reversal film, since schema 12 also of an auxiliary record), only the u'v' nodes that a read can reach after rule 'spectral_locus_projection', and values rounded to 12 mantissa bits. Each byte of a float32 is in its own plane, so that the compression of the installer finds the repeated high bytes. A node that a read can reach: it is inside the hull, or it is 1 node from such a node, or it is a corner of a cell that the edge of the hull crosses.
 
 The hidden controls of the product have their default values (Film Print DRT Plan, section 1), so each selection has fixed scalar values. Rule 'setup_without_tables': the values come from the methods of FilmPreview with no table build. The checks of this script build the complete FilmPreview for some selections and compare.
 
@@ -91,6 +91,25 @@ scripts/poc/p15_film_grain/stock_granularity.py and grain_reference.py.
   of that print; the post path mixes its unit fields with it in place of the layer correlation (rule grain_layer_mix).
 Expected values: grain__expected.bin (grain_reference.expected_arrays: the pitch, pixel factor, kernel, lag-1, zoom, and film print values of the
 product tests). Check: every negative and reversal film has a group, the nodes are finite and rise, and sigma is positive.
+
+Layer development (step P20, schema 12; rules in scripts/poc/p20_fuji_layers/product_form.py). Astia 100F has the P18 data. Velvia 50, Velvia 100,
+Provia 100F and Astia 100F take the P20 product form in place of the MTF-derived inhibition: their group 'reversal/<film>/' has no inhibition arrays, and
+'reversal/<film>/layers/' holds:
+- 'record_count' (3 + the auxiliary records); 'auxiliary_exposure_weights' (record_count - 3, wavelengths), only with auxiliary records: Q_aux = radiance
+  @ weights^T with no layer gain, rule auxiliary_band_support (5 sigma). The compact reflectance table keeps their wavelengths too.
+- 'record_log_h_offset' (record_count): h = offset + log10(max(Q, 1e-30)); 'neutral_log_h' (record_count): h of the 18 % grey under D55, for every
+  scene light (rule d55_neutral_reference).
+- 'link_donor', 'link_target', 'link_curve' (links, int64) and 'link_coefficient' (links: the strength 0.24 times the share); 'strength'; 'steps':
+  the fixed count of rule fixed_development_steps (1 with no image-record donor, else 6). The reservoir top of curve c is dye_max[c].
+Metadata 'reversal_films' holds the rendering of each film ('fuji_layers_p20' or 'reversal_light_table_p9'); 'reversal_layers' holds the constants.
+Expected values: reversal_layers__<film>.bin (exposures, the record of the product form, the record of the converged float64 P20 evaluator);
+reversal__fuji_astia_100f__tungsten.bin adds the auxiliary u'v' table, complete and from the compact form.
+
+| Check | Comparison rule | Limit |
+| Setup | The layer values of each P20 selection (any light) against the stored values of the film | 1e-9 |
+| Layers, u'v' | The auxiliary u'v' table from the compact form against the complete table, on the nodes that it keeps | 2e-4 relative |
+| Layers, display | Final sRGB of the product form (compact tables, float32, fixed steps) against the P20 viewer (FujiLayers: complete table, full bands, converged float64), the images of check 'Compact table, display', 8 bit code | largest at most 0.5 |
+| Layers, expected | The product form against the converged float64 evaluator on the expected exposures: largest removed-dye difference | 2e-5 |
 """
 
 from __future__ import annotations
@@ -115,13 +134,17 @@ sys.path.insert(0, str(REPO_ROOT / "scripts" / "poc" / "p6_mvp_gui"))
 import mvp_pipeline as mp  # noqa: E402
 sys.path.insert(0, str(REPO_ROOT / "scripts" / "poc" / "p15_film_grain"))
 import grain_reference as gr  # noqa: E402
+sys.path.insert(0, str(REPO_ROOT / "scripts" / "poc" / "p20_fuji_layers"))
+import product_form as pf  # noqa: E402
+from fuji_layers import FujiLayers  # noqa: E402
+from astia_layers import LayerParameters  # noqa: E402
 
 
 fp = mp.fp
 rf = mp.rf
 p0 = fp.p0
 sr = fp.sr
-SCHEMA_VERSION = 11  # 6: the reversal films (step P9); 7: Lab Scan (step P10); 8: the ADX16 scan with the slope match and the colour temperature grid (U92, U93), and no rule foliage_spectra (U93); 9: the generic scan of each medium, rule stock_balance, and rule untimed_axis_academy (U96 to U98, issue 664); 10: Negative Scan (step P14, issue 661) in place of all Lab Scan forms; 11: the film grain (step P15, issue 675)
+SCHEMA_VERSION = 12  # 6: the reversal films (step P9); 7: Lab Scan (step P10); 8: the ADX16 scan with the slope match and the colour temperature grid (U92, U93), and no rule foliage_spectra (U93); 9: the generic scan of each medium, rule stock_balance, and rule untimed_axis_academy (U96 to U98, issue 664); 10: Negative Scan (step P14, issue 661) in place of all Lab Scan forms; 11: the film grain (step P15, issue 675); 12: the P18 Astia data and the P20 layer development of the four Fuji reversal films
 MAGIC = b"ALCDFILM"
 OUTPUT = REPO_ROOT / "build" / "tmp" / "p7" / "product_resources"
 RESULT = REPO_ROOT / "results" / "p7_spectral_acceleration" / "product_resources.json"
@@ -130,7 +153,10 @@ RANDOM_CHECKS = 8
 GRAIN_RESULTS = REPO_ROOT / "results" / "p15_film_grain"
 GRAIN_NODES = 16
 GRAIN_CLOUD_SIGMA_UM = (2.0, 2.0, 2.8)  # the same values as grain_reference.CLOUD_SIGMA_UM (checked)
-REVERSAL_EXPECTED_SELECTIONS = (("fuji_velvia_50", "reference"), ("kodak_ektachrome_e100", "daylight"), ("fuji_provia_100f", "street_mixed"))
+REVERSAL_EXPECTED_SELECTIONS = (("fuji_velvia_50", "reference"), ("kodak_ektachrome_e100", "daylight"), ("fuji_provia_100f", "street_mixed"), ("fuji_astia_100f", "tungsten"))
+# Schema 12: the exposures of the expected values of the layer development (a part of product_form.check_inputs).
+LAYERS_EXPECTED_RANDOM = 512
+LAYERS_EXPECTED_RAMP_STEP = 16
 REVERSAL_RANDOM_CHECKS = 4
 SETUP_LIMIT = 1e-9
 MANTISSA_BITS = 12
@@ -301,7 +327,13 @@ def collect_reversals(bundle: dict[str, np.ndarray], reference_options: fp.FilmO
         for field in FIXED_FIELDS:
             if getattr(options, field) != getattr(reference_options, field):
                 raise ValueError(f"reversal film {film}: {field} is not one value for all stocks")
-        model = rf.ReversalPreview(options)
+        if film in pf.TOPOLOGIES:
+            # Schema 12: the P20 product form. Its base has no MTF-derived inhibition, so the group has no inhibition arrays.
+            layers = pf.ProductLayers(film, options, pf.PRODUCT_STRENGTH)
+            model = layers.base
+            bundle.update({f"reversal/{film}/layers/{name}": value for name, value in pf.product_values(layers).items()})
+        else:
+            model = rf.ReversalPreview(options)
         bundle.update({f"reversal/{film}/{name}": value for name, value in reversal_arrays(model).items()})
         shared = light_table_arrays(model)
         if "light_table/viewing_weights" in bundle:
@@ -323,7 +355,9 @@ def collect_reversals(bundle: dict[str, np.ndarray], reference_options: fp.FilmO
                 raise ValueError(f"{name}: the scene spectrum depends on the stock")
             spectrum_index[r, l] = spectrum_names.index(name)
         print(f"reversal {film}: {r + 1} of {len(films)}", flush=True)
-    metadata = {"reversal_films": {k: {"name": mp.CATALOG["reversals"][k]["name"]} for k in films}, "reversal_list_order": list(mp.REVERSAL_ORDER)}
+    metadata = {"reversal_films": {k: {"name": mp.CATALOG["reversals"][k]["name"], "rendering": "fuji_layers_p20" if k in pf.TOPOLOGIES else "reversal_light_table_p9"} for k in films},
+                "reversal_list_order": list(mp.REVERSAL_ORDER),
+                "reversal_layers": {"strength": pf.PRODUCT_STRENGTH, "auxiliary_support_sigma": pf.AUXILIARY_SUPPORT_SIGMA, "primary_steps": pf.PRIMARY_STEPS, "log_floor": float(pf.LOG_FLOOR)}}
     return {"reversal_layer_gain": layer_gain, "reversal_xyz_to_display": to_display, "reversal_scene_spectrum_index": spectrum_index}, metadata
 
 
@@ -842,13 +876,21 @@ def check_setup(bundle: dict[str, np.ndarray], setup: dict[str, np.ndarray], met
     return model, largest
 
 
-def check_reversal_setup(bundle: dict[str, np.ndarray], setup: dict[str, np.ndarray], metadata: dict, selection: tuple[str, str]) -> tuple[rf.ReversalPreview, float]:
-    """Check 'Setup' on a reversal film: the complete ReversalPreview against the stored values of one selection."""
+def check_reversal_setup(bundle: dict[str, np.ndarray], setup: dict[str, np.ndarray], metadata: dict, selection: tuple[str, str]) -> tuple[rf.ReversalPreview, float, "pf.ProductLayers | None"]:
+    """Check 'Setup' on a reversal film: the complete ReversalPreview (for a P20 film, the base of ProductLayers and its layer values) against the stored values of one selection."""
     film, light = selection
-    model = rf.ReversalPreview(reversal_options(film, light))
+    layers = None
+    if film in pf.TOPOLOGIES:
+        layers = pf.ProductLayers(film, reversal_options(film, light), pf.PRODUCT_STRENGTH)
+        model = layers.base
+    else:
+        model = rf.ReversalPreview(reversal_options(film, light))
     r, l = sorted(metadata["reversal_films"]).index(film), metadata["scene_lights"].index(light)
     stored = {name.split("/", 2)[2]: value for name, value in bundle.items() if name.startswith(f"reversal/{film}/")}
     values = reversal_arrays(model)
+    if layers is not None:
+        # Rule 'd55_neutral_reference': the values of a selection under any light equal the stored values of the film.
+        values.update({f"layers/{name}": value for name, value in pf.product_values(layers).items()})
     if set(stored) != set(values):
         raise ValueError(f"{selection}: the stored arrays differ from ReversalPreview: {sorted(set(stored) ^ set(values))}")
     pairs = [(setup["reversal_layer_gain"][r, l], model.layer_gain), (setup["reversal_xyz_to_display"][r], model.xyz_to_display), (bundle[f"light/{metadata['scene_spectra'][setup['reversal_scene_spectrum_index'][r, l]]}/spectrum"], model.scene_spectrum),
@@ -856,7 +898,7 @@ def check_reversal_setup(bundle: dict[str, np.ndarray], setup: dict[str, np.ndar
     largest = max(float(np.abs(np.asarray(a, dtype=np.float64) - np.asarray(b, dtype=np.float64)).max()) for a, b in pairs)
     if largest > SETUP_LIMIT:
         raise ValueError(f"{selection}: the stored setup differs from ReversalPreview by {largest:.3g}")
-    return model, largest
+    return model, largest, layers
 
 
 def hull_edge_uv(c: sr.Colorimetry) -> np.ndarray:
@@ -900,8 +942,9 @@ def round_mantissa(values: np.ndarray, bits: int) -> np.ndarray:
 
 def compact_arrays(table: np.ndarray, bundle: dict[str, np.ndarray], mask: np.ndarray) -> tuple[dict[str, np.ndarray], np.ndarray]:
     """The arrays of the file and the dense table that they mean, with zero at each removed value."""
-    weights = np.stack([value for name, value in bundle.items() if name.endswith("/exposure_weights")])
-    used = np.flatnonzero(np.any(weights != 0.0, axis=(0, 1)))
+    # Schema 12: the auxiliary records of the P20 films ('layers/auxiliary_exposure_weights') read the table too.
+    weights = np.concatenate([value for name, value in bundle.items() if name.endswith("/exposure_weights") or name.endswith("/auxiliary_exposure_weights")])
+    used = np.flatnonzero(np.any(weights != 0.0, axis=0))
     first, count = int(used[0]), int(used[-1] - used[0] + 1)
     rows = round_mantissa(table[mask][:, first:first + count], MANTISSA_BITS)
     data = rows.astype("<f4").tobytes()
@@ -963,6 +1006,67 @@ def check_compact(model: fp.FilmPreview, dense: np.ndarray, mask: np.ndarray, im
     return result
 
 
+def auxiliary_uv(layers: "pf.ProductLayers", dense: np.ndarray) -> np.ndarray:
+    """The u'v' table of the auxiliary records from a reflectance table: no layer gain (P19 section 4)."""
+    weights = layers.auxiliary_weights(LayerParameters())
+    return ((dense.reshape(-1, dense.shape[-1]).astype(np.float64) * layers.base.scene_spectrum[None, :]) @ weights.T).reshape(fp.UV_NODES, fp.UV_NODES, len(weights))
+
+
+def check_layers(layers: "pf.ProductLayers", dense: np.ndarray, mask: np.ndarray, images: dict[str, np.ndarray], render: bool) -> dict:
+    """Checks 'Layers, u'v'' and 'Layers, display' of schema 12 on one selection of a P20 film. A failed limit stops the script."""
+    parameters = LayerParameters()
+    values = pf.product_values(layers)
+    result = {"steps": int(values["steps"]), "records": int(values["record_count"])}
+    if "auxiliary_exposure_weights" in values:
+        complete, weights = layers._auxiliary_table(parameters)
+        compact = auxiliary_uv(layers, dense)
+        scale = np.maximum(np.abs(complete), np.abs(compact))[mask]
+        relative = float((np.abs(complete - compact)[mask] / np.where(scale > 0.0, scale, 1.0)).max())
+        if relative > UV_RELATIVE_LIMIT:
+            raise ValueError(f"{layers.stock}: the compact auxiliary u'v' table differs by {relative:.3g}")
+        result["auxiliary_uv_relative"] = relative
+    if not render:
+        return result
+    reference = FujiLayers(layers.stock, layers.source_options, pf.PRODUCT_STRENGTH)
+    complete_f32, cache = layers.base._uv_f32, dict(layers._aux_tables)
+    marked = uv_of(layers.base, dense).astype(np.float32)
+    marked[~mask] = np.nan
+    layers.base._uv_f32 = marked
+    for key, (table, weights) in cache.items():
+        compact = auxiliary_uv(layers, dense)
+        compact[~mask] = np.nan
+        layers._aux_tables[key] = (compact, weights)
+    codes = {}
+    try:
+        for name, image in images.items():
+            expected = np.asarray(reference.render(image)[0], dtype=np.float64)
+            q = layers.exposures(image, parameters)[0]
+            candidate = np.asarray(layers.display(pf.develop_product(layers, values, q)), dtype=np.float64)
+            codes[name] = float((np.abs(expected - candidate) * 255.0).max())
+    finally:
+        layers.base._uv_f32 = complete_f32
+        layers._aux_tables.clear()
+        layers._aux_tables.update(cache)
+    result["display_largest_code"] = codes
+    if not max(codes.values()) <= DISPLAY_CODE_LIMIT:
+        raise ValueError(f"{layers.stock}: the product form differs from the P20 viewer by {codes}")
+    return result
+
+
+def layers_expected(film: str) -> tuple[dict[str, np.ndarray], dict]:
+    """The expected values of the layer development of a P20 film: exposures, the product form, and the converged P20 evaluator."""
+    layers = pf.ProductLayers(film, reversal_options(film, "reference"), pf.PRODUCT_STRENGTH)
+    inputs = pf.check_inputs(layers)
+    q = np.concatenate([inputs[:LAYERS_EXPECTED_RANDOM], inputs[10000::LAYERS_EXPECTED_RAMP_STEP]])
+    values = pf.product_values(layers)
+    product = np.asarray(pf.develop_product(layers, values, q), dtype=np.float64)
+    reference = layers.develop_strength(q, pf.PRODUCT_STRENGTH)[0]
+    largest = float(np.abs(product - reference).max())
+    if largest > pf.STEP_LIMIT:
+        raise ValueError(f"{film}: the product form differs from the converged evaluator by {largest:.3g}")
+    return {"exposures": q, "product_record": product, "reference_record": reference}, {"reversal": film, "largest_difference": largest, "limit": pf.STEP_LIMIT}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--output", type=Path, default=OUTPUT)
@@ -1007,18 +1111,29 @@ def main() -> int:
     reversal_random = [(rng.choice(sorted(metadata["reversal_films"])), rng.choice(metadata["scene_lights"])) for _ in range(REVERSAL_RANDOM_CHECKS)]
     for index, selection in enumerate((*reversal_random, *REVERSAL_EXPECTED_SELECTIONS)):
         key = "reversal " + " under ".join(selection)
-        model, checks[key] = check_reversal_setup(bundle, setup, metadata, selection)
-        compact_checks[key] = check_compact(model, dense, node_mask, images, hull_edge, index < 2 or selection in REVERSAL_EXPECTED_SELECTIONS)
+        model, checks[key], layers = check_reversal_setup(bundle, setup, metadata, selection)
+        render = index < 2 or selection in REVERSAL_EXPECTED_SELECTIONS
+        compact_checks[key] = check_compact(model, dense, node_mask, images, hull_edge, render)
+        if layers is not None:
+            compact_checks[key]["layers"] = check_layers(layers, dense, node_mask, images, render)
         print(f"compact table on reversal {selection}: {compact_checks[key]}", flush=True)
         if selection not in REVERSAL_EXPECTED_SELECTIONS or index < len(reversal_random):
             continue
         if not np.isfinite(model.print_table).all() or not np.isfinite(model.uv_table).all():
             raise FloatingPointError(f"{selection}: a table has values that are not finite")
         name = f"reversal__{selection[0]}__{selection[1]}.bin"
-        write_arrays(expected / name, {"uv_table": np.asarray(model.uv_table, dtype=np.float64), "uv_table_compact": uv_of(model, dense), "uv_reachable": node_mask.astype(np.uint8), "light_table": np.asarray(model.print_table, dtype=np.float64)},
-                     {"reversal": selection[0], "scene_light": selection[1]})
+        arrays = {"uv_table": np.asarray(model.uv_table, dtype=np.float64), "uv_table_compact": uv_of(model, dense), "uv_reachable": node_mask.astype(np.uint8), "light_table": np.asarray(model.print_table, dtype=np.float64)}
+        if layers is not None and layers.topology["auxiliary_bands"]:
+            arrays.update(auxiliary_uv_table=np.asarray(layers._auxiliary_table(LayerParameters())[0], dtype=np.float64), auxiliary_uv_table_compact=auxiliary_uv(layers, dense))
+        write_arrays(expected / name, arrays, {"reversal": selection[0], "scene_light": selection[1]})
         expected_files[name] = {"bytes": (expected / name).stat().st_size}
         print(f"expected values of reversal {selection}: largest setup difference {checks[key]:.3g}", flush=True)
+    for film in sorted(pf.TOPOLOGIES):
+        arrays, info = layers_expected(film)
+        name = f"reversal_layers__{film}.bin"
+        write_arrays(expected / name, arrays, info)
+        expected_files[name] = {"bytes": (expected / name).stat().st_size, **info}
+        print(f"expected values of the layer development of {film}: {info}", flush=True)
     scan_images = {"neutral_ramp": np.outer(0.18 * 2.0 ** np.linspace(-10.0, 10.0, 481), np.ones(3)).astype(np.float32), "random_colours": images["random_colours"][:8].reshape(-1, 3)}
     scan_random = [(rng.choice(sorted(metadata["negatives"])), rng.choice(metadata["scene_lights"])) for _ in range(SCAN_RANDOM_CHECKS)]
     scan_checks = {}
