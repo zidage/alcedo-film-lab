@@ -1,0 +1,20 @@
+[
+ {
+  "path": "build/tmp/p18_astia/sources/astia_100f_datasheet.pdf",
+  "url": "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf",
+  "retrieved": "2026-11-10",
+  "sha256": "a3ed5826d934743b91d750a7ce6c79041c8b3ba0b1afc05ff3cf0b8d175e0809",
+  "edition": "FUJIFILM AF3-149E, EIGI-03.11-HB",
+  "use": "Printed page 7: two non-image auxiliary layers and qualitative MCCL/HTILE description. P18 digitization of page 8 supplies the three main responses and dyes.",
+  "license": "Manufacturer document, no redistribution license stated; PDF and renders stay local."
+ },
+ {
+  "path": "build/tmp/p19_astia_layers/sources/rd049_2004.pdf",
+  "url": "https://asset.fujifilm.com/www/jp/files/2019-10/61683c4eae3b04c00b4e2dfeb4250a1f/rd_report_ff_rd049_all.pdf",
+  "retrieved": "2026-11-10",
+  "sha256": "fbfcea29c69219ebcb233eb26ed06c75bb0577f85e8e1e46055ce75e9442944a",
+  "edition": "FUJIFILM RESEARCH & DEVELOPMENT No.49, 2004; Kuramitsu et al., Development of New Color Reversal Film FUJICHROME Velvia 100F and 100, and ASTIA 100F, printed pages 11-18 (PDF pages 15-22)",
+  "use": "Printed page 15 section 3.2.1 and Fig.10: non-image auxiliary layers and qualitative spectral bands. Printed page 17 section 3.2.3 and Fig.14: red auxiliary increases M/Y and green auxiliary reduces C in low-density skin reproduction. No curve amplitude or chemistry coefficient is copied as a measured value.",
+  "license": "Manufacturer research publication; no code or data redistribution license stated. No source image or PDF is committed. Only mechanism observations and separately identified model inferences are published."
+ }
+]

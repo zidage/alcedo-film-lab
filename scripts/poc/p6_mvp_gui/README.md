@@ -23,6 +23,16 @@ The tables and the sources of P0 to P5 must be present. A first use of a negativ
 
 Step P9 adds the method `light_table`: a reversal film on a light table, with no print (`--method light_table --reversal NAME`; see [the P9 scripts](../p9_reversal_light_table/README.md)).
 
+Step P20 connects the Fuji layer-development model to this same method. Astia
+100F, Velvia 50, Velvia 100 and Provia 100F use their own P20 material structures.
+Select Method **Reversal film on a light table** and the stock. **Layer colour
+strength** in the Reversal group starts at 0.24; the review values are 0, 0.12,
+0.24 and 0.36 (`--fuji-layer-strength`). These are inferred controls, not measured
+film coefficients. The previous Development inhibition control is disabled
+for these four stocks. Scene light, spectral prior and optical controls remain
+active. E100 uses the P9 model. Export JSON records `reversal_rendering` with the
+model and strength. See [P20 commands and GUI checks](../p20_fuji_layers/README.md).
+
 Step P10 adds the method `chart_scan` (ROADMAP U88): the negative scanned with APD and inverted from a chart photographed on the same stock, with a log curve and no ACES output transform (`--method chart_scan`, control `--chart-scan-exposure-stops`; in the window: Method "Scan, chart calibrated (log curve)"; see [the P10 scripts](../p10_chart_scan/README.md)). Setting `--chart-scan-slope` (U89; window: Slope in the group Chart scan): `fixed` (default), one Status M slope for all stocks; `stock`, the slope of the grey scale of each stock (U88). It reads the BabelColor chart of `build/tmp/p10/sources/` (run `scripts/poc/p10_chart_scan/fetch_sources.py` once) and needs `xlrd`.
 
 Step P12 adds control `--stock-character` (window: Stock character, group Negative; ROADMAP section 2, point 7): a creative control k that

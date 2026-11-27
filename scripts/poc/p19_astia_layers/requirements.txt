@@ -1,0 +1,2 @@
+# P19 uses the same environment as P9, plus the existing P18 data.
+-r ../p9_reversal_light_table/requirements.txt

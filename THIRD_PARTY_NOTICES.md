@@ -96,11 +96,15 @@ nanobind (Wenzel Jakob), BSD-3-Clause, <https://github.com/wjakob/nanobind>. P7:
   `6b45c802567ce0dc7b9a68578f2a25ee504a6bf6`. The film profiles are licensed under
   [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); attribution: Fotufilm
   (<https://fotufilm.com>), profiles by MUAStudio Inc. The engine code is Apache-2.0, and no code of it is in this repository.
-- Adapted in `profiles/fuji_astia_100f.json` from `Sources/FotufilmCore/Stocks/astia100f.json`, by
+- Before P18, adapted in `profiles/fuji_astia_100f.json` from `Sources/FotufilmCore/Stocks/astia100f.json`, by
   `scripts/poc/p9_reversal_light_table/import_reversal_profiles.py`. Changes: the exposure axis to
   log10 lux seconds (rule `fotufilm_exposure_axis`), the removal of the 12 extrapolated points at each
   end, resampling, and log10 of the sensitivity. **That file is licensed under CC BY-SA 4.0**, as the
-  ShareAlike term requires; it is not under GPL-3.0.
+  ShareAlike term requires; it is not under GPL-3.0. This statement applies to the earlier
+  file in history. P18 replaces it with a new digitization of the manufacturer PDF, without
+  Fotufilm points, constants, or transformations. Lab-authored extraction and annotations
+  are GPL-3.0-only; manufacturer data rights remain with Fujifilm. The P18 previous-profile
+  comparisons stay attributed to Fotufilm and are not an independent film measurement.
 - Use without reuse: the same script reads the Fotufilm profiles of Velvia 50, Provia 100F, and
   Ektachrome E100 as comparison data only (`results/p9_reversal_light_table/source_checks.json`).
 - One value (step P15): `grainStrength` 0.009 of `Sources/FotufilmCore/Stocks/portra400.json` is the absolute anchor of
@@ -118,6 +122,9 @@ nanobind (Wenzel Jakob), BSD-3-Clause, <https://github.com/wjakob/nanobind>. P7:
 | Data | License | Use |
 | --- | --- | --- |
 | CIE colour-matching functions and illuminants | CC BY-SA 4.0 | downloaded by `fetch_sources.py` |
+| FUJIFILM AF3-149E, ASTIA 100F Professional | no redistribution license stated; PDF not distributed | P18: page 8 vector charts digitized by this lab; source URL, edition and hash in `scripts/poc/p18_astia_digitization/sources.json` |
+| Kuramitsu et al., Development of New Color Reversal Film FUJICHROME Velvia 100F and 100, and ASTIA 100F, FUJIFILM R&D No.49 (2004) | no redistribution license stated; document and images not distributed | P19: auxiliary-layer mechanism, effect directions and conceptual spectral regions only; no code or measured coefficient copied. Inferred model choices are identified separately in the report and parameter evidence. |
+| FUJIFILM AF3-0221E2, AF3-202E and AF3-036E layer diagrams | no redistribution license stated; PDFs and renders not distributed | P20: material structure and CEL roles only. P9/P18 profile licenses remain applicable. P20 donor spectra and coefficients are separate lab inferences, not copied manufacturer measurements. |
 | python-colormath `density_standards.py` (ANSI Status A and M tables) | BSD-3-Clause | downloaded by `fetch_sources.py`, read as data |
 | Kodak data sheets E-4050 and E-4070 | not distributed (ROADMAP U10) | downloaded by `fetch_sources.py`; the digitized values in `profiles/` are made by this lab |
 | KODAK E-4000 (Ektachrome E100) and FUJIFILM bulletins of Velvia 100, Velvia 50, and Provia 100F | not distributed | P9: downloaded by `scripts/poc/p9_reversal_light_table/fetch_sources.py`; the digitized values of E100 and Velvia 100 in `profiles/` are made by this lab |

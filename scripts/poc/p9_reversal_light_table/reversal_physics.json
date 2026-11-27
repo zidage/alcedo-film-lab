@@ -151,32 +151,53 @@
  },
  "fuji_astia_100f": {
   "grey_stops_at_d55_with_chart_level": [
-   -1.027,
-   -1.025,
-   -0.859
+   -24.299,
+   -24.302,
+   -24.15
   ],
-  "relative_sensitivity": true,
+  "relative_sensitivity": false,
   "dye_curve_info": {
-   "largest_solve_residual": 4.440892098500626e-16,
-   "largest_rise_removed": 0.00012652554383718595,
+   "largest_solve_residual": 5.967448757360216e-16,
+   "largest_rise_removed": 0.0007106032621857494,
    "dye_amount_range": [
     [
-     4.1903352994962283e-17,
-     1.0546528674757454e-16,
-     4.552085472037326e-17
+     4.764296445457038e-16,
+     5.96650621971217e-17,
+     5.117622270318571e-17
     ],
     [
-     3.654522205221149,
-     3.609485113211396,
-     3.3391595841847836
+     3.712383581715783,
+     3.5613597011407703,
+     3.2978047436335385
     ]
    ]
   },
   "grey_status_a": [
-   0.849,
-   0.849,
-   0.852
-  ]
+   0.863,
+   0.863,
+   0.866
+  ],
+  "layer_spread_um": [
+   3.98,
+   3.98,
+   3.98
+  ],
+  "inhibition_total_free_fit": [
+   0.3221,
+   0.3639,
+   0.3897
+  ],
+  "inhibition_image": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "boost": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "largest_rms_residual": 0.0454
  },
  "kodak_ektachrome_e100": {
   "grey_stops_at_d55_with_chart_level": [

@@ -478,6 +478,10 @@ class ReferenceModel:
         layers = ("cyan_forming_layer", "magenta_forming_layer", "yellow_forming_layer")
         sens = portra["charts"]["spectral_sensitivity"]["curves"]
         neg_values, neg_support = zip(*(self._sensitivity(sens[k], fwl) for k in layers))
+        # AF3-149E defines reciprocal exposure in J/cm^2. The reference uses erg.
+        # 1 J = 10^7 erg; keep the digitized chart values in their printed units.
+        if portra["charts"]["spectral_sensitivity"]["y_quantity"] == "log10_sensitivity_cm2_per_J":
+            neg_values = tuple(values * 1e-7 for values in neg_values)
         self.w_negative = self.grid.weights(np.stack(neg_values), np.stack(neg_support))
         psens = endura["charts"]["spectral_sensitivity"]["curves"]
         pap_values, pap_support = zip(*(self._sensitivity(psens[k], fwl) for k in layers))

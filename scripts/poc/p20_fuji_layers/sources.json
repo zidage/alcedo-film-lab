@@ -1,0 +1,47 @@
+[
+ {
+  "path": "build/tmp/p9/sources/velvia_100.pdf",
+  "url": "https://asset.fujifilm.com/master/emea/files/2020-10/2f3c7f90a0b0c6e605e84f98b7d489c2/films_velvia-100_datasheet_01.pdf",
+  "retrieved": "2026-11-03",
+  "sha256": "4c57a27b978311ca2ef819f2bf2d74c757639d27f9f0bd94e5f49c4b1c3d5902",
+  "edition": "Ref. No. AF3-202E",
+  "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+  "use": "Page 7 sections 17-2 and 18, CEL role and two non-image CEL locations"
+ },
+ {
+  "path": "build/tmp/p9/sources/velvia_50.pdf",
+  "url": "https://www.ishootfujifilm.com/uploads/VELVIA%2050%20Data%20Guide.pdf",
+  "retrieved": "2026-11-03",
+  "sha256": "bebfb4305fd3edc5e3505a9a0f4a0a1078da1db7672aacb4aa1bac1de3d64cfd",
+  "edition": "Ref. No. AF3-0221E2",
+  "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+  "use": "Page 7 section 16, three image units and interlayers; no named auxiliary layer in this diagram"
+ },
+ {
+  "path": "build/tmp/p9/sources/provia_100f.pdf",
+  "url": "https://asset.fujifilm.com/master/emea/files/2020-10/2c27854d5609945fbe7e48afc61f815d/films_provia-100f_datasheet_01.pdf",
+  "retrieved": "2026-11-03",
+  "sha256": "e28d54e76e8fcdf44c8ffacc930b5b8f2ea54a7cdaeedfcc91790e68eb599de8",
+  "edition": "as retrieved",
+  "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+  "use": "Page 5 section 15, three image units and interlayers"
+ },
+ {
+  "path": "build/tmp/p18_astia/sources/astia_100f_datasheet.pdf",
+  "url": "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf",
+  "retrieved": "2026-11-10",
+  "sha256": "a3ed5826d934743b91d750a7ce6c79041c8b3ba0b1afc05ff3cf0b8d175e0809",
+  "edition": "FUJIFILM AF3-149E, EIGI-03.11-HB",
+  "use": "Printed page 7: two non-image auxiliary layers and qualitative MCCL/HTILE description. P18 digitization of page 8 supplies the three main responses and dyes.",
+  "license": "Manufacturer document, no redistribution license stated; PDF and renders stay local."
+ },
+ {
+  "path": "build/tmp/p19_astia_layers/sources/rd049_2004.pdf",
+  "url": "https://asset.fujifilm.com/www/jp/files/2019-10/61683c4eae3b04c00b4e2dfeb4250a1f/rd_report_ff_rd049_all.pdf",
+  "retrieved": "2026-11-10",
+  "sha256": "fbfcea29c69219ebcb233eb26ed06c75bb0577f85e8e1e46055ce75e9442944a",
+  "edition": "FUJIFILM RESEARCH & DEVELOPMENT No.49, 2004; Kuramitsu et al., Development of New Color Reversal Film FUJICHROME Velvia 100F and 100, and ASTIA 100F, printed pages 11-18 (PDF pages 15-22)",
+  "use": "Printed page 15 section 3.2.1 and Fig.10: non-image auxiliary layers and qualitative spectral bands. Printed page 17 section 3.2.3 and Fig.14: red auxiliary increases M/Y and green auxiliary reduces C in low-density skin reproduction. No curve amplitude or chemistry coefficient is copied as a measured value.",
+  "license": "Manufacturer research publication; no code or data redistribution license stated. No source image or PDF is committed. Only mechanism observations and separately identified model inferences are published."
+ }
+]

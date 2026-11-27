@@ -1,0 +1,1161 @@
+{
+ "method": "P19 five records, P18 three dye spectra and unchanged P9 light table",
+ "raw_directory": "D:\\Projects\\pu-erh_lab\\alcedo_studio\\tests\\resources\\sample_images\\raw\\cc sa 4.0",
+ "extra_grade": "none, same input as P18",
+ "photos": {
+  "ruins": {
+   "file": "2026-06-02_16-20-20_-_Z6P_3536.NEF",
+   "subject": "Daylight ruins, foliage, flowers, blue sky",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "e4ccef8f28bc6807a15d235a078518bd4d7f66c0773d9d379d1cdc80836bb4e8",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111738880
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 81,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.14836028582590352,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 82,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.7819942235946655,
+     "p999_code_difference": 7.184301853179932
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.19608458454457156,
+       0.2158106387717904
+      ],
+      "below_published_endpoint": 81,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.8506602048873901,
+     "p999_code_difference": 17.36055564880371
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.07418014291295176,
+       0.09804229227228578,
+       0.1079053193858952
+      ],
+      "below_published_endpoint": 81,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.23219895362854,
+     "p999_code_difference": 8.520099639892578
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.14836028582590352,
+       0.19608458454457156,
+       0.2158106387717904
+      ],
+      "below_published_endpoint": 82,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.4348456859588623,
+     "p999_code_difference": 17.11650848388672
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.2225404287388553,
+       0.29412687681685734,
+       0.3237159581576856
+      ],
+      "below_published_endpoint": 82,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 3.604893445968628,
+     "p999_code_difference": 25.73025894165039
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 18.93090459999803
+  },
+  "aircraft": {
+   "file": "bazdesh - pixls.us.RAF",
+   "subject": "Red, yellow and blue aircraft, grass and sky",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "5a868bcaf272983c33b591ab38365abe8367862b6e75f05d35a3f530a38e140c",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 125829120
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.15722588747867633,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.6101667284965515,
+     "p999_code_difference": 12.202714920043945
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.19703602107659368,
+       0.22186212904062244
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.0969252586364746,
+     "p999_code_difference": 23.25336456298828
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.07861294373933816,
+       0.09851801053829684,
+       0.11093106452031122
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.2166906595230103,
+     "p999_code_difference": 11.399120330810547
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.15722588747867633,
+       0.19703602107659368,
+       0.22186212904062244
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.4090874195098877,
+     "p999_code_difference": 22.790822982788086
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.23583883121801452,
+       0.2955540316148905,
+       0.3327931935609336
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 3.581315755844116,
+     "p999_code_difference": 34.04636001586914
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 19.3653278999991
+  },
+  "boats": {
+   "file": "IMG_9830.CR2",
+   "subject": "Red and blue boats, white hulls, cyan water",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "823b22a8f995e42b07a3296813df6083d3f07848c33c48f4ad2ce2d551201715",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111738880
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 1,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.14470692049308667,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 2,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.3503453731536865,
+     "p999_code_difference": 13.720093727111816
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.18513428733677786,
+       0.19986717383143718
+      ],
+      "below_published_endpoint": 1,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.7357311248779297,
+     "p999_code_difference": 23.49162483215332
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.07235346024654334,
+       0.09256714366838893,
+       0.09993358691571859
+      ],
+      "below_published_endpoint": 1,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.387686014175415,
+     "p999_code_difference": 11.539420127868652
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.14470692049308667,
+       0.18513428733677786,
+       0.19986717383143718
+      ],
+      "below_published_endpoint": 2,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.7842249870300293,
+     "p999_code_difference": 23.005815505981445
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.21706038073963,
+       0.2777014310051668,
+       0.2998007607471558
+      ],
+      "below_published_endpoint": 3,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 4.195530891418457,
+     "p999_code_difference": 34.397586822509766
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 18.5876103000046
+  },
+  "cat": {
+   "file": "mino - pixls.us - 1.ARW",
+   "subject": "Cat fur and sunlit green foliage",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "c3b081bc41e11c15c7f52cda57f425a870d1d2a18c1cb23a663d2062174b297c",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 112066560
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 1355,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.14359207480956648,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 1355,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.7570755481719971,
+     "p999_code_difference": 6.26772928237915
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.18007674036615529,
+       0.20466974679050584
+      ],
+      "below_published_endpoint": 1358,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.2698673009872437,
+     "p999_code_difference": 8.30526065826416
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.07179603740478324,
+       0.09003837018307764,
+       0.10233487339525292
+      ],
+      "below_published_endpoint": 1357,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.918230414390564,
+     "p999_code_difference": 4.3591742515563965
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.14359207480956648,
+       0.18007674036615529,
+       0.20466974679050584
+      ],
+      "below_published_endpoint": 1358,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.8156118392944336,
+     "p999_code_difference": 8.450560569763184
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.21538811221434975,
+       0.27011511054923293,
+       0.30700462018575875
+      ],
+      "below_published_endpoint": 1361,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.689800977706909,
+     "p999_code_difference": 12.277997016906738
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 17.300843999997596
+  },
+  "mountains": {
+   "file": "mino - pixls.us - 3.ARW",
+   "subject": "Mountains, snow, lake and blue sky",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "a7227f7268d74e86177b69f8a29af9819ab7b7477c8c153f0bb99192f785e925",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 112066560
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.09928653418130905,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.4606090784072876,
+     "p999_code_difference": 6.849626541137695
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.12013959090776141,
+       0.16063120109662685
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 3.467045783996582,
+     "p999_code_difference": 13.055081367492676
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.04964326709065452,
+       0.060069795453880706,
+       0.08031560054831342
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.3090178966522217,
+     "p999_code_difference": 6.512227535247803
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.09928653418130905,
+       0.12013959090776141,
+       0.16063120109662685
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 4.49915885925293,
+     "p999_code_difference": 12.898439407348633
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.1489298012719636,
+       0.18020938636164213,
+       0.24094680164494026
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 6.5799078941345215,
+     "p999_code_difference": 19.14852523803711
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 17.483579700005066
+  },
+  "shop": {
+   "file": "streetfighter - pixls.us.ARW",
+   "subject": "Many colours, flowers and window reflections",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "7392986b2abcdcd035063bce5d4e7108ca7853a182fc5563fa2cd890c0971cce",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111902720
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 8074,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.15082084438020232,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 8075,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.0028516054153442,
+     "p999_code_difference": 16.41766929626465
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.19509353985977862,
+       0.22371857734166276
+      ],
+      "below_published_endpoint": 8075,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.979790210723877,
+     "p999_code_difference": 14.901056289672852
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.07541042219010116,
+       0.09754676992988931,
+       0.11185928867083138
+      ],
+      "below_published_endpoint": 8075,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.3894978761672974,
+     "p999_code_difference": 7.352121353149414
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.15082084438020232,
+       0.19509353985977862,
+       0.22371857734166276
+      ],
+      "below_published_endpoint": 8076,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.734490156173706,
+     "p999_code_difference": 14.811860084533691
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.22623126657030349,
+       0.29264030978966793,
+       0.3355778660124941
+      ],
+      "below_published_endpoint": 8076,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 4.038453102111816,
+     "p999_code_difference": 22.352628707885742
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 17.918179799999052
+  },
+  "red_rock": {
+   "file": "LaurentFromSF - pixls.us.CR2",
+   "subject": "Orange-red rock, pale blue sky and deep shadows",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "cd212c90af4724f594ba4ea23eda8fa7beb39bd3a3d72437b782702d4bccc356",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111738880
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.12994953075866772,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.4060922861099243,
+     "p999_code_difference": 12.305994033813477
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.17366041418424635,
+       0.19937462339535958
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 2.146737575531006,
+     "p999_code_difference": 10.7337064743042
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.06497476537933386,
+       0.08683020709212318,
+       0.09968731169767979
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.702689290046692,
+     "p999_code_difference": 5.710941314697266
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.12994953075866772,
+       0.17366041418424635,
+       0.19937462339535958
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 3.317704916000366,
+     "p999_code_difference": 10.771464347839355
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.19492429613800155,
+       0.26049062127636957,
+       0.29906193509303935
+      ],
+      "below_published_endpoint": 5,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 4.847988605499268,
+     "p999_code_difference": 15.532384872436523
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 18.290726500003075
+  },
+  "forest": {
+   "file": "bestman8 - pixls.us.ARW",
+   "subject": "Forest, backlight and deep shadows",
+   "decode": {
+    "processed_long_edge": 2048,
+    "source": "P18 AP1 cache from the same RAW"
+   },
+   "raw_sha256": "b905efc330f9be3e5df95c81fe3f3b1972b71104dd06f45bb67875f9a0fca7b6",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 112066560
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 327,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.1943699852457161,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 333,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.2495417594909668,
+     "p999_code_difference": 8.5713529586792
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.20903320640688638,
+       0.2322878614756968
+      ],
+      "below_published_endpoint": 328,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.5603867769241333,
+     "p999_code_difference": 20.191131591796875
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.09718499262285805,
+       0.10451660320344319,
+       0.1161439307378484
+      ],
+      "below_published_endpoint": 328,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.38112616539001465,
+     "p999_code_difference": 10.059694290161133
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.1943699852457161,
+       0.20903320640688638,
+       0.2322878614756968
+      ],
+      "below_published_endpoint": 334,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.7528077363967896,
+     "p999_code_difference": 19.646461486816406
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.2915549778685742,
+       0.3135498096103296,
+       0.3484317922135452
+      ],
+      "below_published_endpoint": 339,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 1.114896535873413,
+     "p999_code_difference": 28.82057762145996
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 19.441140399998403
+  },
+  "station": {
+   "file": "aka - pixls.us.CR3",
+   "subject": "Station and people, small skin regions",
+   "decode": {
+    "sensor_long_edge": 6024,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "raw_sha256": "b3f98485f1aae358d2c7ab9b9e3ef0772a88df893614f5407f902a64db774f6c",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111984640
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.12867729245232046,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.24302321672439575,
+     "p999_code_difference": 4.786924362182617
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.17856280152064527,
+       0.20291247521019315
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.447715699672699,
+     "p999_code_difference": 5.886782646179199
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.06433864622616023,
+       0.08928140076032264,
+       0.10145623760509657
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.3331187069416046,
+     "p999_code_difference": 3.4333584308624268
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.12867729245232046,
+       0.17856280152064527,
+       0.20291247521019315
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.6615813970565796,
+     "p999_code_difference": 6.668893814086914
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.19301593867848066,
+       0.2678442022809679,
+       0.3043687128152897
+      ],
+      "below_published_endpoint": 0,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.9855771660804749,
+     "p999_code_difference": 9.752758979797363
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 9.499490261077881e-07,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 16.73737599999731
+  },
+  "night": {
+   "file": "IMG_2026-08-24_20-59_0195.CR3",
+   "subject": "Night light painting",
+   "decode": {
+    "sensor_long_edge": 8222,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "raw_sha256": "84c06291233ae43583289ebd6d680dcf9087cea10af4a04c8bae243cd6e51ce9",
+   "exposure": {
+    "main_moved": 0,
+    "main_nonpositive_luminance": 0,
+    "auxiliary_moved": 0,
+    "auxiliary_nonpositive_luminance": 0,
+    "exposure_dtype": "float64",
+    "exposure_bytes": 111984640
+   },
+   "cases": {
+    "baseline": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 201637,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.0,
+     "p999_code_difference": 0.0
+    },
+    "green_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.18207319826058002,
+       0.0,
+       0.0
+      ],
+      "below_published_endpoint": 201765,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.3336658775806427,
+     "p999_code_difference": 9.99733829498291
+    },
+    "red_only": {
+     "development": {
+      "largest_log_h_change": [
+       0.0,
+       0.2183919490333233,
+       0.23009182965190336
+      ],
+      "below_published_endpoint": 204126,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.37281593680381775,
+     "p999_code_difference": 8.348223686218262
+    },
+    "both_low": {
+     "development": {
+      "largest_log_h_change": [
+       0.09103659913029001,
+       0.10919597451666165,
+       0.11504591482595168
+      ],
+      "below_published_endpoint": 202931,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.3404363691806793,
+     "p999_code_difference": 4.917671203613281
+    },
+    "both_medium": {
+     "development": {
+      "largest_log_h_change": [
+       0.18207319826058002,
+       0.2183919490333233,
+       0.23009182965190336
+      ],
+      "below_published_endpoint": 204254,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.6645327210426331,
+     "p999_code_difference": 9.527115821838379
+    },
+    "both_high": {
+     "development": {
+      "largest_log_h_change": [
+       0.27310979739087005,
+       0.32758792354998495,
+       0.34513774447785506
+      ],
+      "below_published_endpoint": 205639,
+      "above_published_endpoint": 0,
+      "zero_exposures": 0
+     },
+     "finite": true,
+     "mean_absolute_code_difference": 0.9737779498100281,
+     "p999_code_difference": 13.921443939208984
+    }
+   },
+   "baseline_against_p9": {
+    "largest_code": 0.0,
+    "p999_code": 0.0,
+    "within_limit": true
+   },
+   "elapsed_s": 19.21235109999543
+  }
+ },
+ "elapsed_s": 191.69670309999492,
+ "all_baselines_within_limits": true
+}

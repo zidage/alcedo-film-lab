@@ -51,6 +51,7 @@ class RenderWorker(QObject):
             _, ap1, decode = self._source
             image = self.pipeline.render_array(ap1, settings)
             self.finished.emit(image, {"input": str(path), "settings": mp.asdict(settings), **decode,
+                                       **self.pipeline.light_table_record(settings),
                                        "spectral_input": self.pipeline.spectral_input_record(settings)})
         except Exception as error:  # noqa: BLE001 - the window shows the real error of the pipeline and renders no substitute
             self.failed.emit(f"{type(error).__name__}: {error}")
@@ -279,6 +280,10 @@ class MainWindow(QMainWindow):
         scan, light_table, chart_scan = method == "apd", method == "light_table", method == "chart_scan"
         self.negative.setEnabled(not light_table)
         self.reversal.setEnabled(light_table)
+        fuji_layers = light_table and self.reversal.currentData() in mp.FUJI_REVERSAL_LAYERS
+        self.groups["Reversal"].setVisible(fuji_layers)
+        self.controls["fuji_layer_strength"].setEnabled(fuji_layers)
+        self.controls["inhibition_scale"].setEnabled(not fuji_layers)
         self.print_material.setEnabled(method == "print")
         self.spectral_input.setEnabled(scan)
         full_white = scan and self.spectral_input.currentData() != "current"
@@ -326,7 +331,10 @@ class MainWindow(QMainWindow):
         code = (np.clip(image, 0.0, 1.0) * 255.0 + 0.5).astype(np.uint8)
         qimage = QImage(code.tobytes(), code.shape[1], code.shape[0], code.shape[1] * 3, QImage.Format.Format_RGB888)
         self.view.setPixmap(QPixmap.fromImage(qimage).scaled(self.view.size(), Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation))
-        self.status.setText(f"{self.path.name}: {code.shape[1]} x {code.shape[0]}")
+        rendering = record.get("reversal_rendering", {})
+        suffix = (f" | Fuji layer colour {rendering['strength']:.2f}"
+                  if rendering.get("model") == "fuji_layers_p20" else "")
+        self.status.setText(f"{self.path.name}: {code.shape[1]} x {code.shape[0]}{suffix}")
         if self.pending:
             self.pending = False
             self.schedule()

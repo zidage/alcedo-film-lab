@@ -1,0 +1,773 @@
+{
+ "machine": {
+  "system": "Windows-11-10.0.22635-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.14.2",
+  "gpu_used": false
+ },
+ "previous_profile_sha256": "728d136ddc4c37090e6e49e166a64bcef50ffa42817f93811de77af102b3a63b",
+ "limits": {
+  "neutral_ramp_density": 0.01,
+  "clear_film_white": 1e-06,
+  "table_code_largest": 1.0,
+  "table_code_p999": 0.25
+ },
+ "extraction": {
+  "source": {
+   "url": "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf",
+   "file": "astia_100f_datasheet.pdf",
+   "retrieved": "2026-11-10",
+   "sha256": "a3ed5826d934743b91d750a7ce6c79041c8b3ba0b1afc05ff3cf0b8d175e0809",
+   "title": "FUJICHROME ASTIA 100F Professional [RAP100F]",
+   "publisher": "Fuji Photo Film Co., Ltd.",
+   "edition": "Ref. No. AF3-149E (EIGI-03.11-HB)",
+   "license": "Manufacturer technical data; no redistribution license stated. PDF and chart renders stay local.",
+   "use": "Page 8: characteristic (20), spectral sensitivity (21), MTF (22), spectral diffuse dye density (23). Page 7: qualitative MCCL and HTILE descriptions only."
+  },
+  "charts": {
+   "characteristic": {
+    "axis_knot_pdf_difference_pt": 2.2460937486812327e-05,
+    "axis_knot_limit_pt": 0.002,
+    "axes": {
+     "x": [
+      [
+       84.248,
+       -3.5
+      ],
+      [
+       105.784,
+       -3
+      ],
+      [
+       127.675,
+       -2.5
+      ],
+      [
+       149.844,
+       -2
+      ],
+      [
+       171.157,
+       -1.5
+      ],
+      [
+       193.045,
+       -1
+      ],
+      [
+       214.645,
+       -0.5
+      ],
+      [
+       236.532,
+       0
+      ],
+      [
+       258.132,
+       0.5
+      ],
+      [
+       280.008,
+       1
+      ]
+     ],
+     "y": [
+      [
+       370.932,
+       0
+      ],
+      [
+       349.727,
+       0.5
+      ],
+      [
+       328.302,
+       1
+      ],
+      [
+       306.173,
+       1.5
+      ],
+      [
+       284.548,
+       2
+      ],
+      [
+       262.99,
+       2.5
+      ],
+      [
+       241.152,
+       3
+      ],
+      [
+       219.067,
+       3.5
+      ],
+      [
+       197.906,
+       4
+      ]
+     ]
+    },
+    "curves": {
+     "red": {
+      "path_id": 30,
+      "stroke_rgb": [
+       0.9236743450164795,
+       0.1726253181695938,
+       0.17969024181365967
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       -3.399145550040575,
+       1.0034511926776208
+      ],
+      "sampled_domain": [
+       -3.39,
+       1.0
+      ],
+      "cubic_sampling_difference": 0.00013547565975091658,
+      "resampling_difference": 7.921829251689161e-05,
+      "resampling_limit": 0.002
+     },
+     "green": {
+      "path_id": 32,
+      "stroke_rgb": [
+       0.0,
+       0.6658273935317993,
+       0.30890363454818726
+      ],
+      "dashes": "[ 9 1.5 2.5 1.5 ] 0",
+      "drawn_domain": [
+       -3.399145550040575,
+       1.0034511926776208
+      ],
+      "sampled_domain": [
+       -3.39,
+       1.0
+      ],
+      "cubic_sampling_difference": 0.00011418462238999005,
+      "resampling_difference": 0.00010966278238533356,
+      "resampling_limit": 0.002
+     },
+     "blue": {
+      "path_id": 31,
+      "stroke_rgb": [
+       0.19900816679000854,
+       0.23205921053886414,
+       0.5930724143981934
+      ],
+      "dashes": "[ 3 1.5 ] 0",
+      "drawn_domain": [
+       -3.399145550040575,
+       1.0034511926776208
+      ],
+      "sampled_domain": [
+       -3.39,
+       1.0
+      ],
+      "cubic_sampling_difference": 5.3270888038081665e-05,
+      "resampling_difference": 7.734282216453892e-05,
+      "resampling_limit": 0.002
+     }
+    }
+   },
+   "spectral_sensitivity": {
+    "axis_knot_pdf_difference_pt": 3.0273437459982233e-05,
+    "axis_knot_limit_pt": 0.002,
+    "axes": {
+     "x": [
+      [
+       347.992,
+       400
+      ],
+      [
+       407.443,
+       500
+      ],
+      [
+       466.325,
+       600
+      ],
+      [
+       525.181,
+       700
+      ]
+     ],
+     "y": [
+      [
+       344.155,
+       -1
+      ],
+      [
+       286.337,
+       0
+      ],
+      [
+       228.239,
+       1
+      ]
+     ]
+    },
+    "curves": {
+     "cyan_forming_layer": {
+      "path_id": 37,
+      "stroke_rgb": [
+       0.9236743450164795,
+       0.1726253181695938,
+       0.17969024181365967
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       549.381795818199,
+       683.2795753287154
+      ],
+      "sampled_domain": [
+       550.0,
+       683.0
+      ],
+      "cubic_sampling_difference": 1.9612811436253708e-05,
+      "resampling_difference": 0.0008424735293920405,
+      "resampling_limit": 0.01
+     },
+     "magenta_forming_layer": {
+      "path_id": 36,
+      "stroke_rgb": [
+       0.0,
+       0.6658273935317993,
+       0.30890363454818726
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       479.3964781822688,
+       599.7571530110008
+      ],
+      "sampled_domain": [
+       480.0,
+       599.0
+      ],
+      "cubic_sampling_difference": 3.6494207722670424e-05,
+      "resampling_difference": 0.0013535628070198147,
+      "resampling_limit": 0.01
+     },
+     "yellow_forming_layer": {
+      "path_id": 35,
+      "stroke_rgb": [
+       0.19900816679000854,
+       0.23205921053886414,
+       0.5930724143981934
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       395.78644515940647,
+       519.9500737770562
+      ],
+      "sampled_domain": [
+       396.0,
+       519.0
+      ],
+      "cubic_sampling_difference": 3.1819767559726486e-05,
+      "resampling_difference": 0.0021734687995479396,
+      "resampling_limit": 0.01
+     }
+    }
+   },
+   "spectral_dye_density": {
+    "axis_knot_pdf_difference_pt": 2.2460937543655746e-05,
+    "axis_knot_limit_pt": 0.002,
+    "axes": {
+     "x": [
+      [
+       348.573,
+       400
+      ],
+      [
+       408.024,
+       500
+      ],
+      [
+       466.905,
+       600
+      ],
+      [
+       525.763,
+       700
+      ]
+     ],
+     "y": [
+      [
+       619.402,
+       0
+      ],
+      [
+       559.875,
+       0.5
+      ],
+      [
+       500.347,
+       1
+      ]
+     ]
+    },
+    "curves": {
+     "cyan_dye": {
+      "path_id": 47,
+      "stroke_rgb": [
+       0.0,
+       0.6809338331222534,
+       0.9379873275756836
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       394.18851066358746,
+       710.1753613105376
+      ],
+      "sampled_domain": [
+       395.0,
+       710.0
+      ],
+      "cubic_sampling_difference": 1.852510496752613e-05,
+      "resampling_difference": 0.00020941981017019717,
+      "resampling_limit": 0.002
+     },
+     "magenta_dye": {
+      "path_id": 46,
+      "stroke_rgb": [
+       0.9260547757148743,
+       0.0,
+       0.548302412033081
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       394.18851066358746,
+       711.8743656939689
+      ],
+      "sampled_domain": [
+       395.0,
+       711.0
+      ],
+      "cubic_sampling_difference": 2.5522274179623494e-05,
+      "resampling_difference": 0.00020143950952655754,
+      "resampling_limit": 0.002
+     },
+     "yellow_dye": {
+      "path_id": 45,
+      "stroke_rgb": [
+       1.0,
+       0.9487449526786804,
+       0.0
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       396.4306551101433,
+       711.0248635022532
+      ],
+      "sampled_domain": [
+       397.0,
+       711.0
+      ],
+      "cubic_sampling_difference": 2.2949213296041826e-05,
+      "resampling_difference": 0.0001912227336782757,
+      "resampling_limit": 0.002
+     }
+    }
+   },
+   "modulation_transfer": {
+    "axis_knot_pdf_difference_pt": 2.4414062522737368e-05,
+    "axis_knot_limit_pt": 0.002,
+    "axes": {
+     "x": [
+      [
+       89.279,
+       1
+      ],
+      [
+       144.8,
+       5
+      ],
+      [
+       168.092,
+       10
+      ],
+      [
+       192.351,
+       20
+      ],
+      [
+       222.612,
+       50
+      ],
+      [
+       246.154,
+       100
+      ],
+      [
+       270.347,
+       200
+      ]
+     ],
+     "y": [
+      [
+       487.871,
+       100
+      ],
+      [
+       499.657,
+       70
+      ],
+      [
+       511.41,
+       50
+      ],
+      [
+       528.164,
+       30
+      ],
+      [
+       542.383,
+       20
+      ],
+      [
+       566.422,
+       10
+      ],
+      [
+       578.174,
+       7
+      ],
+      [
+       590.177,
+       5
+      ],
+      [
+       606.43,
+       3
+      ],
+      [
+       620.4,
+       2
+      ]
+     ]
+    },
+    "curves": {
+     "all_layers": {
+      "path_id": 42,
+      "stroke_rgb": [
+       0.13669031858444214,
+       0.12195010483264923,
+       0.1252918243408203
+      ],
+      "dashes": "[] 0",
+      "drawn_domain": [
+       0.9975679686614701,
+       100.00001993520436
+      ],
+      "sampled_domain": [
+       1.0,
+       100.0
+      ],
+      "cubic_sampling_difference": 5.136753887691192e-05,
+      "resampling_difference": 0.0012242908260482466,
+      "resampling_limit": 0.002
+     }
+    }
+   }
+  },
+  "label_rule": "Printed red/green/blue strokes and legend; cyan/magenta/yellow dye strokes; one MTF curve.",
+  "float_dtype": "float64",
+  "cubic_samples": 256,
+  "cubic_sampling_limit": 0.001,
+  "inferred_rules": [
+   "running_minimum_curve, largest rise 0.0044",
+   "neutral_from_dyes",
+   "zero_minimum_density",
+   "reference_sensitivity_units: J/cm^2 to erg/cm^2, subtract 7 in log10",
+   "sensitivity_outside_published_domain: zero (existing reference evaluator)",
+   "density_outside_published_domain: existing viewer gaussian_tail rule; reference evaluator hold is a separate explicit option",
+   "characteristic_outside_published_domain: hold nearest endpoint (existing reversal model)",
+   "daylight_reversal_balance: existing D55 grey anchor remains; no chart-based colour correction"
+  ]
+ },
+ "source_comparison": {
+  "characteristic": {
+   "red": {
+    "new_domain": [
+     -3.39,
+     1.0
+    ],
+    "old_domain": [
+     -9.87,
+     8.62
+    ],
+    "difference": {
+     "rms": 0.0076,
+     "largest": 0.0144,
+     "domain": [
+      -3.39,
+      1.0
+     ]
+    }
+   },
+   "green": {
+    "new_domain": [
+     -3.39,
+     1.0
+    ],
+    "old_domain": [
+     -9.87,
+     8.62
+    ],
+    "difference": {
+     "rms": 0.0086,
+     "largest": 0.0144,
+     "domain": [
+      -3.39,
+      1.0
+     ]
+    }
+   },
+   "blue": {
+    "new_domain": [
+     -3.39,
+     1.0
+    ],
+    "old_domain": [
+     -9.87,
+     8.62
+    ],
+    "difference": {
+     "rms": 0.0088,
+     "largest": 0.0145,
+     "domain": [
+      -3.39,
+      1.0
+     ]
+    }
+   }
+  },
+  "spectral_sensitivity": {
+   "cyan_forming_layer": {
+    "new_domain": [
+     550.0,
+     683.0
+    ],
+    "old_domain": [
+     525.0,
+     705.0
+    ],
+    "difference": {
+     "rms": 0.0072,
+     "largest": 0.0144,
+     "domain": [
+      550.0,
+      683.0
+     ]
+    }
+   },
+   "magenta_forming_layer": {
+    "new_domain": [
+     480.0,
+     599.0
+    ],
+    "old_domain": [
+     455.0,
+     625.0
+    ],
+    "difference": {
+     "rms": 0.014,
+     "largest": 0.0357,
+     "domain": [
+      480.0,
+      599.0
+     ]
+    }
+   },
+   "yellow_forming_layer": {
+    "new_domain": [
+     396.0,
+     519.0
+    ],
+    "old_domain": [
+     380.0,
+     545.0
+    ],
+    "difference": {
+     "rms": 0.027,
+     "largest": 0.2104,
+     "domain": [
+      396.0,
+      519.0
+     ]
+    }
+   }
+  },
+  "spectral_dye_density": {
+   "cyan_dye": {
+    "new_domain": [
+     395.0,
+     710.0
+    ],
+    "old_domain": [
+     380.0,
+     780.0
+    ],
+    "difference": {
+     "rms": 0.0007,
+     "largest": 0.0039,
+     "domain": [
+      395.0,
+      710.0
+     ]
+    }
+   },
+   "magenta_dye": {
+    "new_domain": [
+     395.0,
+     711.0
+    ],
+    "old_domain": [
+     380.0,
+     780.0
+    ],
+    "difference": {
+     "rms": 0.0009,
+     "largest": 0.0041,
+     "domain": [
+      395.0,
+      711.0
+     ]
+    }
+   },
+   "yellow_dye": {
+    "new_domain": [
+     397.0,
+     711.0
+    ],
+    "old_domain": [
+     380.0,
+     780.0
+    ],
+    "difference": {
+     "rms": 0.0009,
+     "largest": 0.0075,
+     "domain": [
+      397.0,
+      711.0
+     ]
+    }
+   }
+  },
+  "modulation_transfer": {
+   "all_layers": {
+    "new_domain": [
+     1.0,
+     100.0
+    ]
+   }
+  }
+ },
+ "photos": {
+  "se275": {
+   "ap1_shape": [
+    753,
+    503,
+    3
+   ],
+   "dtype": "float32",
+   "input_sha256": "c10798ba1176b28a3f000f2dbb6c9e0109550da041612a99c4a49411ada60aec",
+   "finite": true,
+   "within_0_1": true,
+   "mean_absolute_code_difference": 1.3592045307159424,
+   "p999_code_difference": 4.840651512145996,
+   "largest_code_difference": 4.907862186431885
+  },
+  "se228": {
+   "ap1_shape": [
+    824,
+    546,
+    3
+   ],
+   "dtype": "float32",
+   "input_sha256": "f68a76c2486f8ba26d924a1ce795ef89581e8db4a8c3217fa0f890e17ed941a6",
+   "finite": true,
+   "within_0_1": true,
+   "mean_absolute_code_difference": 1.2688210010528564,
+   "p999_code_difference": 3.5506234169006348,
+   "largest_code_difference": 4.359217166900635
+  },
+  "leica_m11": {
+   "ap1_shape": [
+    633,
+    953,
+    3
+   ],
+   "dtype": "float32",
+   "input_sha256": "33fbe37eb423ba6740c3e296114d9cb9ea810db83c50269c828546b896e65bad",
+   "finite": true,
+   "within_0_1": true,
+   "mean_absolute_code_difference": 1.1985305547714233,
+   "p999_code_difference": 3.9748923778533936,
+   "largest_code_difference": 4.8799567222595215
+  },
+  "P1031516": {
+   "ap1_shape": [
+    815,
+    543,
+    3
+   ],
+   "dtype": "float32",
+   "input_sha256": "7453acb7b9c9b5b3d00d32b3aeefc623730ef12c539e83cb989f65c8e604cce5",
+   "finite": true,
+   "within_0_1": true,
+   "mean_absolute_code_difference": 1.209884524345398,
+   "p999_code_difference": 4.637637615203857,
+   "largest_code_difference": 4.715790271759033
+  }
+ },
+ "neutral_ramp": {
+  "largest_density_difference": 0.00053,
+  "limit": 0.01,
+  "within_limit": true
+ },
+ "clear_film_white": {
+  "largest_difference": 5.921200019187722e-08,
+  "within_limit": true
+ },
+ "light_table_interpolation": {
+  "largest_code": 0.9221,
+  "p999_code": 0.2374,
+  "limits": [
+   1.0,
+   0.25
+  ],
+  "within_limit": true
+ },
+ "extreme_input": {
+  "finite": true,
+  "inside_0_1": true,
+  "within_limit": true
+ },
+ "dye_curve_info": {
+  "largest_solve_residual": 5.967448757360216e-16,
+  "largest_rise_removed": 0.0007106032621857494,
+  "dye_amount_range": [
+   [
+    4.764296445457038e-16,
+    5.96650621971217e-17,
+    5.117622270318571e-17
+   ],
+   [
+    3.712383581715783,
+    3.5613597011407703,
+    3.2978047436335385
+   ]
+  ]
+ },
+ "sensitivity_unit_conversion": {
+  "relative_difference": 1.0071993675883516e-15,
+  "limit": 1e-12,
+  "within_limit": true
+ },
+ "all_within_limits": true
+}

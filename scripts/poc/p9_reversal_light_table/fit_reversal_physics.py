@@ -12,6 +12,7 @@ Input: profiles/<film>.json and reversal_catalog.json; the model form and the bo
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -30,8 +31,13 @@ BOOST_BOUNDS = (1.0, 2.0)
 
 
 def main() -> int:
-    result = {}
-    for film, entry in rf.CATALOG["films"].items():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--film", choices=tuple(rf.CATALOG["films"]))
+    args = parser.parse_args()
+    result = rf.load_physics() if args.film else {}
+    films = [args.film] if args.film else rf.CATALOG["films"]
+    for film in films:
+        entry = rf.CATALOG["films"][film]
         model = rf.ReversalPreview(rf.reversal_options(film, physics={film: {"grey_anchor": False}}))
         f = model.film
         grey_stops = np.log2(model.c.layer_exposure(0.18 * model.light("D55")) / 10.0 ** (f.options.midscale_log_h - f.negative_criterion_log_h))

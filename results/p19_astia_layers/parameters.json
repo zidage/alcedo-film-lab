@@ -1,0 +1,62 @@
+{
+ "provenance": "Inferred prototype choices; strengths and Gaussian bands are not measured Astia parameters",
+ "candidates": {
+  "baseline": {
+   "green_to_cyan": 0.0,
+   "red_to_magenta": 0.0,
+   "red_to_yellow": 0.0,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  },
+  "green_only": {
+   "green_to_cyan": 0.24,
+   "red_to_magenta": 0.0,
+   "red_to_yellow": 0.0,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  },
+  "red_only": {
+   "green_to_cyan": 0.0,
+   "red_to_magenta": 0.24,
+   "red_to_yellow": 0.24,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  },
+  "both_low": {
+   "green_to_cyan": 0.12,
+   "red_to_magenta": 0.12,
+   "red_to_yellow": 0.12,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  },
+  "both_medium": {
+   "green_to_cyan": 0.24,
+   "red_to_magenta": 0.24,
+   "red_to_yellow": 0.24,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  },
+  "both_high": {
+   "green_to_cyan": 0.36,
+   "red_to_magenta": 0.36,
+   "red_to_yellow": 0.36,
+   "green_peak_nm": 520.0,
+   "green_sigma_nm": 22.0,
+   "red_peak_nm": 665.0,
+   "red_sigma_nm": 25.0
+  }
+ },
+ "auxiliary_sensitometry": "Same-stock normalized removed-dye response as a finite-silver proxy; not a measurement",
+ "spatial_colour_action": "Local; no MTF-derived diffusion coefficient",
+ "source_directions": "RD49 printed page 17 section 3.2.3; schematic spectral bands from printed page 15 Fig.10"
+}

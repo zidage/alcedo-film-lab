@@ -53,14 +53,19 @@
    "manufacturer": "Fujifilm",
    "iso": 100,
    "exposure_kelvin": 5500,
-   "source": "fotufilm",
-   "document": "FUJIFILM AF3-149E (charts by Fotufilm)",
-   "relative_sensitivity": true,
-   "mtf_curves": 0,
+   "source": "lab_astia",
+   "document": "FUJIFILM Product Information Bulletin AF3-149E (EIGI-03.11-HB), page 8",
+   "relative_sensitivity": false,
+   "mtf_curves": 1,
    "inferred_rules": [
+    "running_minimum_curve, largest rise 0.0044",
     "neutral_from_dyes",
     "zero_minimum_density",
-    "relative_sensitivity"
+    "reference_sensitivity_units: J/cm^2 to erg/cm^2, subtract 7 in log10",
+    "sensitivity_outside_published_domain: zero (existing reference evaluator)",
+    "density_outside_published_domain: existing viewer gaussian_tail rule; reference evaluator hold is a separate explicit option",
+    "characteristic_outside_published_domain: hold nearest endpoint (existing reversal model)",
+    "daylight_reversal_balance: existing D55 grey anchor remains; no chart-based colour correction"
    ]
   },
   "kodak_ektachrome_e100": {

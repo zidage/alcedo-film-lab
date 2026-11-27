@@ -2,6 +2,10 @@
 
 Step P9, ROADMAP U86. Scripts: [`scripts/poc/p9_reversal_light_table/`](../../scripts/poc/p9_reversal_light_table/README.md). Results: [`results/p9_reversal_light_table/`](../../results/p9_reversal_light_table/).
 
+Update, 2026-11-10: [P18](p18_astia_digitization.md) replaces the Astia data and
+adds its published MTF. The Astia source, measurements and open items below
+describe the earlier P9 run, not the current profile.
+
 ## 1. Question
 
 The user asked on 2026-11-03 to add colour reversal films (Velvia, E100, and similar) to the model, with the data of Fotufilm and spectral_film_lut, and with the public data sheets that the user supplied. A reversal film has no print film. The user asked for a view "like a light table", with the enlargement only.

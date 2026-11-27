@@ -1,0 +1,162 @@
+{
+ "raw_directory": "D:\\Projects\\pu-erh_lab\\alcedo_studio\\tests\\resources\\sample_images\\raw\\cc sa 4.0",
+ "long_edge": 2048,
+ "scene_light": "reference (D55, white-balanced RAW input)",
+ "grade": "No additional exposure, contrast or saturation adjustment",
+ "method": "light_table",
+ "gpu_used": false,
+ "photos": {
+  "ruins": {
+   "file": "2026-06-02_16-20-20_-_Z6P_3536.NEF",
+   "subject": "Daylight ruins, foliage, flowers, blue sky",
+   "raw_sha256": "e4ccef8f28bc6807a15d235a078518bd4d7f66c0773d9d379d1cdc80836bb4e8",
+   "decode": {
+    "sensor_long_edge": 6064,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1364,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.239404320716858,
+   "p999_code_difference": 3.454129219055176,
+   "largest_code_difference": 5.109673023223877
+  },
+  "aircraft": {
+   "file": "bazdesh - pixls.us.RAF",
+   "subject": "Red, yellow and blue aircraft, grass and sky",
+   "raw_sha256": "5a868bcaf272983c33b591ab38365abe8367862b6e75f05d35a3f530a38e140c",
+   "decode": {
+    "sensor_long_edge": 8280,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    2048,
+    1536,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.2018539905548096,
+   "p999_code_difference": 3.324928045272827,
+   "largest_code_difference": 4.474499225616455
+  },
+  "boats": {
+   "file": "IMG_9830.CR2",
+   "subject": "Red and blue boats, white hulls, cyan water",
+   "raw_sha256": "823b22a8f995e42b07a3296813df6083d3f07848c33c48f4ad2ce2d551201715",
+   "decode": {
+    "sensor_long_edge": 3908,
+    "half_size_decode": false,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1364,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 0.823646605014801,
+   "p999_code_difference": 3.772376775741577,
+   "largest_code_difference": 6.225517749786377
+  },
+  "cat": {
+   "file": "mino - pixls.us - 1.ARW",
+   "subject": "Cat fur and sunlit green foliage",
+   "raw_sha256": "c3b081bc41e11c15c7f52cda57f425a870d1d2a18c1cb23a663d2062174b297c",
+   "decode": {
+    "sensor_long_edge": 6024,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1368,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.1288788318634033,
+   "p999_code_difference": 3.280078887939453,
+   "largest_code_difference": 4.818658351898193
+  },
+  "mountains": {
+   "file": "mino - pixls.us - 3.ARW",
+   "subject": "Mountains, snow, lake and blue sky",
+   "raw_sha256": "a7227f7268d74e86177b69f8a29af9819ab7b7477c8c153f0bb99192f785e925",
+   "decode": {
+    "sensor_long_edge": 6024,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1368,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.2982765436172485,
+   "p999_code_difference": 3.2573275566101074,
+   "largest_code_difference": 4.491150856018066
+  },
+  "shop": {
+   "file": "streetfighter - pixls.us.ARW",
+   "subject": "Many colours, flowers and window reflections",
+   "raw_sha256": "7392986b2abcdcd035063bce5d4e7108ca7853a182fc5563fa2cd890c0971cce",
+   "decode": {
+    "sensor_long_edge": 7028,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1366,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.1819556951522827,
+   "p999_code_difference": 4.415261268615723,
+   "largest_code_difference": 8.703516960144043
+  },
+  "red_rock": {
+   "file": "LaurentFromSF - pixls.us.CR2",
+   "subject": "Orange-red rock, pale blue sky and deep shadows",
+   "raw_sha256": "cd212c90af4724f594ba4ea23eda8fa7beb39bd3a3d72437b782702d4bccc356",
+   "decode": {
+    "sensor_long_edge": 5202,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1364,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.2328248023986816,
+   "p999_code_difference": 3.822458028793335,
+   "largest_code_difference": 4.7468156814575195
+  },
+  "forest": {
+   "file": "bestman8 - pixls.us.ARW",
+   "subject": "Forest, backlight and deep shadows",
+   "raw_sha256": "b905efc330f9be3e5df95c81fe3f3b1972b71104dd06f45bb67875f9a0fca7b6",
+   "decode": {
+    "sensor_long_edge": 6024,
+    "half_size_decode": true,
+    "processed_long_edge": 2048
+   },
+   "ap1_shape": [
+    1368,
+    2048,
+    3
+   ],
+   "finite": true,
+   "mean_absolute_code_difference": 1.3718181848526,
+   "p999_code_difference": 5.811789512634277,
+   "largest_code_difference": 21.42401885986328
+  }
+ }
+}

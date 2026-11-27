@@ -1,0 +1,134 @@
+{
+ "neutral_curve": {
+  "largest_difference": 6.661338147750939e-16,
+  "limit": 1e-10,
+  "within_limit": true
+ },
+ "zero_strength": {
+  "largest_difference": 0.0,
+  "limit": 2e-05,
+  "within_limit": true
+ },
+ "float32_boundary": {
+  "largest_difference": 4.789364609347757e-07,
+  "limit": 2e-05,
+  "note": "Float32 inputs/logarithms/output; NumPy interpolation evaluates in float64. This is not GPU verification.",
+  "within_limit": true
+ },
+ "donor_direction": {
+  "remaining_dye_change_cmy": [
+   -0.021838688146075924,
+   0.03182651649737478,
+   0.1012786904314309
+  ],
+  "within_limit": true
+ },
+ "donor_antagonism": {
+  "removed_dye_change_green_donor": [
+   -0.005368015262964043,
+   0.0,
+   0.0
+  ],
+  "removed_dye_change_red_donor": [
+   0.0,
+   -0.0051075455003286585,
+   -0.004799974747673463
+  ],
+  "within_limit": true
+ },
+ "auxiliary_integral": {
+  "largest_relative_difference": 1.2167131857242923e-15,
+  "limit": 1e-10,
+  "within_limit": true
+ },
+ "zero_light": {
+  "within_limit": true
+ },
+ "invalid_inputs": {
+  "within_limit": true
+ },
+ "all_within_limits": true,
+ "sources": [
+  {
+   "path": "build/tmp/p18_astia/sources/astia_100f_datasheet.pdf",
+   "url": "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf",
+   "retrieved": "2026-11-10",
+   "sha256": "a3ed5826d934743b91d750a7ce6c79041c8b3ba0b1afc05ff3cf0b8d175e0809",
+   "edition": "FUJIFILM AF3-149E, EIGI-03.11-HB",
+   "use": "Printed page 7: two non-image auxiliary layers and qualitative MCCL/HTILE description. P18 digitization of page 8 supplies the three main responses and dyes.",
+   "license": "Manufacturer document, no redistribution license stated; PDF and renders stay local."
+  },
+  {
+   "path": "build/tmp/p19_astia_layers/sources/rd049_2004.pdf",
+   "url": "https://asset.fujifilm.com/www/jp/files/2019-10/61683c4eae3b04c00b4e2dfeb4250a1f/rd_report_ff_rd049_all.pdf",
+   "retrieved": "2026-11-10",
+   "sha256": "fbfcea29c69219ebcb233eb26ed06c75bb0577f85e8e1e46055ce75e9442944a",
+   "edition": "FUJIFILM RESEARCH & DEVELOPMENT No.49, 2004; Kuramitsu et al., Development of New Color Reversal Film FUJICHROME Velvia 100F and 100, and ASTIA 100F, printed pages 11-18 (PDF pages 15-22)",
+   "use": "Printed page 15 section 3.2.1 and Fig.10: non-image auxiliary layers and qualitative spectral bands. Printed page 17 section 3.2.3 and Fig.14: red auxiliary increases M/Y and green auxiliary reduces C in low-density skin reproduction. No curve amplitude or chemistry coefficient is copied as a measured value.",
+   "license": "Manufacturer research publication; no code or data redistribution license stated. No source image or PDF is committed. Only mechanism observations and separately identified model inferences are published."
+  }
+ ],
+ "limits": {
+  "neutral_removed_dye": 1e-10,
+  "baseline_removed_dye": 2e-05,
+  "float32_boundary_removed_dye": 2e-05,
+  "auxiliary_integral_relative": 1e-10,
+  "baseline_photo_largest_code": 1.0,
+  "baseline_photo_p999_code": 0.25,
+  "directional_difference": 1e-05
+ },
+ "input_sha256": {
+  "profiles\\fuji_astia_100f.json": "d9351885ef67e70b6cfe4b8a70226242d096248a7a5be25c2924c7fb9518d5d1",
+  "scripts\\poc\\p9_reversal_light_table\\reversal_physics.json": "e992fcea1e4c76ea9b25c8708f685b3fa02c513b478bc7eb0c7fb0e6338fa0dc"
+ },
+ "machine": {
+  "os": "Windows-11-10.0.22635-SP0",
+  "python": "3.14.2",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "gpu_used": false
+ },
+ "spectral_discrimination": {
+  "centres_nm": [
+   500,
+   520,
+   540,
+   620,
+   650,
+   680
+  ],
+  "sigma_nm": 8.0,
+  "quantity": "Synthetic narrow bands, all Y=0.18; no real-scene claim",
+  "remaining_dye_change": [
+   [
+    0.0,
+    -0.24519210712008066,
+    -0.22182090594846127
+   ],
+   [
+    0.0,
+    -0.21968639641277354,
+    -0.033556571893492315
+   ],
+   [
+    0.0,
+    -0.18087857572515542,
+    0.0
+   ],
+   [
+    -0.14667041847414897,
+    0.0,
+    0.0
+   ],
+   [
+    -0.013341195208328216,
+    0.0,
+    0.0
+   ],
+   [
+    -0.0619957066597685,
+    0.0,
+    0.0
+   ]
+  ]
+ }
+}

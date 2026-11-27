@@ -9,7 +9,7 @@ Values per film:
 - kodak_ektachrome_e100: KODAK E-4000 Revised 8-18, all charts digitized by this lab from the PDF vector paths (pages 3 and 4), with the functions of digitize_kodak_charts.py (P0). No smoothing, no extrapolation.
 - fuji_velvia_100: FUJIFILM AF3-202E, all charts digitized by this lab from the PDF vector paths (page 8). The text of the page is outlined, so each axis is read from the grid lines of the chart.
 - fuji_velvia_50, fuji_provia_100f: the charts of AF3-0221E2 and of the Provia 100F bulletin are raster images, so the values come from spectral_film_lut.
-- fuji_astia_100f: no data sheet was supplied, and spectral_film_lut has no Astia. The values come from the Fotufilm profile astia100f.json (CC BY-SA 4.0, digitized by that project from FUJIFILM AF3-149E).
+- fuji_astia_100f: P18 independently digitizes AF3-149E page 8 from the user-supplied PDF. Fotufilm is comparison data only. Run the P18 fetch command first.
   Rule 'fotufilm_exposure_axis': the exposure coordinate x of a Fotufilm profile is log10 H - log10(10 / ISO) lux seconds, and a reversal profile stores the formed density D-min + D-max - D.
   The rule is measured, not stated by Fotufilm: on Velvia 50, Provia 100F, and E100 it puts the Fotufilm curve on the curve of spectral_film_lut (see source_checks.json). The first and last 12 points of each Fotufilm record are its extrapolation, and this script drops them.
 
@@ -87,9 +87,9 @@ FILMS = {
     "fuji_provia_100f": dict(name="Fujichrome Provia 100F", manufacturer="Fujifilm", iso=100, source="sfl", document="FUJIFILM Product Information Bulletin, PROVIA 100F (charts by spectral_film_lut)", sfl="fuji_provia_100f.py", fotufilm="provia100f.json",
                              conditions=dict(process="E-6/CR-56", exposure="Daylight", densitometry="Fuji FAD-30S (Status A)"),
                              criterion=dict(density=1.0, above_dmin=True, text="1.0 above D-min, stated on the chart"), relative_sensitivity=True),
-    "fuji_astia_100f": dict(name="Fujichrome Astia 100F", manufacturer="Fujifilm", iso=100, source="fotufilm", document="FUJIFILM AF3-149E (charts by Fotufilm)", sfl=None, fotufilm="astia100f.json",
+    "fuji_astia_100f": dict(name="Fujichrome Astia 100F", manufacturer="Fujifilm", iso=100, source="lab_astia", document="FUJIFILM AF3-149E, page 8 (P18 independent digitization)", sfl=None, fotufilm="astia100f.json",
                             conditions=dict(process="E-6", exposure="Daylight", densitometry="Status A (the Fuji bulletins)"),
-                            criterion=dict(density=1.0, above_dmin=True, text="not stated by Fotufilm; the values are relative"), relative_sensitivity=True),
+                            criterion=dict(density=1.0, above_dmin=True, text="1.0 above D-min"), relative_sensitivity=False),
 }
 ORDER = ("fuji_velvia_50", "fuji_velvia_100", "fuji_provia_100f", "fuji_astia_100f", "kodak_ektachrome_e100")
 
@@ -336,7 +336,13 @@ def main() -> int:
     for stem in ORDER:
         film = FILMS[stem]
         record: dict = {}
-        if film["source"] == "lab":
+        if film["source"] == "lab_astia":
+            sys.path.insert(0, str(SCRIPT_DIR.parent / "p18_astia_digitization"))
+            import digitize_astia
+
+            profile, record["digitization"] = digitize_astia.extract_profile()
+            charts = {k: v["curves"] for k, v in profile["charts"].items()}
+        elif film["source"] == "lab":
             specs = E100_CHARTS if stem == "kodak_ektachrome_e100" else VELVIA_100_CHARTS
             charts, record["digitization"] = {}, {}
             for name, spec in specs.items():
@@ -351,7 +357,8 @@ def main() -> int:
             note = (f"This profile is an adaptation of the Fotufilm profile {film['fotufilm']} (SHA-256 {hashlib.sha256(path.read_bytes()).hexdigest()}), by Fotufilm (https://fotufilm.com), "
                     "licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: rule fotufilm_exposure_axis, the removal of the extrapolated points, resampling, log10 of the sensitivity. "
                     "This file is licensed under CC BY-SA 4.0; see THIRD_PARTY_NOTICES.md.")
-        profile = build_profile(stem, film, charts, provenance, note)
+        if film["source"] != "lab_astia":
+            profile = build_profile(stem, film, charts, provenance, note)
         (PROFILE_DIR / f"{stem}.json").write_text(json.dumps(profile, indent=1) + "\n", encoding="utf-8", newline="\n")
         if film["sfl"] and film["source"] != "sfl":
             record["against_spectral_film_lut"] = compare(charts, sfl_charts(sfl_data(sfl_dir / "reversal_film" / film["sfl"])), film["relative_sensitivity"])

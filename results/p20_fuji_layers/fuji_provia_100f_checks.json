@@ -1,0 +1,180 @@
+{
+ "active_records": 3,
+ "topology": {
+  "structure_source": "AF3-036E page 5, section 15: three image-forming colour units and interlayers; no auxiliary correction layer shown",
+  "model": "Three primary silver-response donors; local interimage inhibition independent of the MTF colour fit",
+  "inference": "Six cross-layer links, equal donor shares, normalized finite-reservoir response and strength are inferred. Each donor uses Provia's own response curve. No auxiliary layer or Astia curve is used.",
+  "auxiliary_bands": [],
+  "links": [
+   {
+    "donor": 1,
+    "target": 0,
+    "reservoir_curve": 1,
+    "share": 0.5
+   },
+   {
+    "donor": 2,
+    "target": 0,
+    "reservoir_curve": 2,
+    "share": 0.5
+   },
+   {
+    "donor": 0,
+    "target": 1,
+    "reservoir_curve": 0,
+    "share": 0.5
+   },
+   {
+    "donor": 2,
+    "target": 1,
+    "reservoir_curve": 2,
+    "share": 0.5
+   },
+   {
+    "donor": 0,
+    "target": 2,
+    "reservoir_curve": 0,
+    "share": 0.5
+   },
+   {
+    "donor": 1,
+    "target": 2,
+    "reservoir_curve": 1,
+    "share": 0.5
+   }
+  ]
+ },
+ "neutral": {
+  "largest_difference": 1.3322676295501878e-15,
+  "within_limit": true
+ },
+ "off": {
+  "largest_difference": 8.881784197001252e-16,
+  "within_limit": true
+ },
+ "numpy_reference": {
+  "largest_difference": 1.7417178810319456e-12,
+  "within_limit": true
+ },
+ "float32_boundary": {
+  "largest_difference": 3.8247362471599544e-07,
+  "within_limit": true,
+  "note": "Float32 exposure/logarithm/output boundary; compiled core remains float64"
+ },
+ "donor_directions": {
+  "rows": [
+   {
+    "donor": 0,
+    "targets": [
+     1,
+     2
+    ],
+    "removed_dye_change": [
+     0.06875865848667706,
+     -0.0025124488476859774,
+     -0.002722141168595371
+    ],
+    "within_limit": true
+   },
+   {
+    "donor": 1,
+    "targets": [
+     0,
+     2
+    ],
+    "removed_dye_change": [
+     -0.0028544843115190233,
+     0.047712066607755066,
+     -0.0020927062134354912
+    ],
+    "within_limit": true
+   },
+   {
+    "donor": 2,
+    "targets": [
+     0,
+     1
+    ],
+    "removed_dye_change": [
+     -0.003794468689737318,
+     -0.002567178495066269,
+     0.05028130378559714
+    ],
+    "within_limit": true
+   }
+  ],
+  "within_limit": true
+ },
+ "iteration_bound": {
+  "largest_row_sum": 0.2911402754349184,
+  "within_limit": true
+ },
+ "largest_iteration_count": 14,
+ "invalid_inputs": {
+  "within_limit": true
+ },
+ "all_within_limits": true,
+ "limits": {
+  "neutral_removed_dye": 1e-10,
+  "numpy_reference": 2e-10,
+  "off_removed_dye": 2e-05,
+  "float32_boundary": 2e-05,
+  "astia_p19": 2e-10,
+  "donor_direction": 1e-05,
+  "off_photo_largest_code": 1.0,
+  "off_photo_p999_code": 0.25
+ },
+ "sources": [
+  {
+   "path": "build/tmp/p9/sources/velvia_100.pdf",
+   "url": "https://asset.fujifilm.com/master/emea/files/2020-10/2f3c7f90a0b0c6e605e84f98b7d489c2/films_velvia-100_datasheet_01.pdf",
+   "retrieved": "2026-11-03",
+   "sha256": "4c57a27b978311ca2ef819f2bf2d74c757639d27f9f0bd94e5f49c4b1c3d5902",
+   "edition": "Ref. No. AF3-202E",
+   "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+   "use": "Page 7 sections 17-2 and 18, CEL role and two non-image CEL locations"
+  },
+  {
+   "path": "build/tmp/p9/sources/velvia_50.pdf",
+   "url": "https://www.ishootfujifilm.com/uploads/VELVIA%2050%20Data%20Guide.pdf",
+   "retrieved": "2026-11-03",
+   "sha256": "bebfb4305fd3edc5e3505a9a0f4a0a1078da1db7672aacb4aa1bac1de3d64cfd",
+   "edition": "Ref. No. AF3-0221E2",
+   "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+   "use": "Page 7 section 16, three image units and interlayers; no named auxiliary layer in this diagram"
+  },
+  {
+   "path": "build/tmp/p9/sources/provia_100f.pdf",
+   "url": "https://asset.fujifilm.com/master/emea/files/2020-10/2c27854d5609945fbe7e48afc61f815d/films_provia-100f_datasheet_01.pdf",
+   "retrieved": "2026-11-03",
+   "sha256": "e28d54e76e8fcdf44c8ffacc930b5b8f2ea54a7cdaeedfcc91790e68eb599de8",
+   "edition": "as retrieved",
+   "license": "Manufacturer technical data. No redistribution license is stated. Do not commit the PDF.",
+   "use": "Page 5 section 15, three image units and interlayers"
+  },
+  {
+   "path": "build/tmp/p18_astia/sources/astia_100f_datasheet.pdf",
+   "url": "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf",
+   "retrieved": "2026-11-10",
+   "sha256": "a3ed5826d934743b91d750a7ce6c79041c8b3ba0b1afc05ff3cf0b8d175e0809",
+   "edition": "FUJIFILM AF3-149E, EIGI-03.11-HB",
+   "use": "Printed page 7: two non-image auxiliary layers and qualitative MCCL/HTILE description. P18 digitization of page 8 supplies the three main responses and dyes.",
+   "license": "Manufacturer document, no redistribution license stated; PDF and renders stay local."
+  },
+  {
+   "path": "build/tmp/p19_astia_layers/sources/rd049_2004.pdf",
+   "url": "https://asset.fujifilm.com/www/jp/files/2019-10/61683c4eae3b04c00b4e2dfeb4250a1f/rd_report_ff_rd049_all.pdf",
+   "retrieved": "2026-11-10",
+   "sha256": "fbfcea29c69219ebcb233eb26ed06c75bb0577f85e8e1e46055ce75e9442944a",
+   "edition": "FUJIFILM RESEARCH & DEVELOPMENT No.49, 2004; Kuramitsu et al., Development of New Color Reversal Film FUJICHROME Velvia 100F and 100, and ASTIA 100F, printed pages 11-18 (PDF pages 15-22)",
+   "use": "Printed page 15 section 3.2.1 and Fig.10: non-image auxiliary layers and qualitative spectral bands. Printed page 17 section 3.2.3 and Fig.14: red auxiliary increases M/Y and green auxiliary reduces C in low-density skin reproduction. No curve amplitude or chemistry coefficient is copied as a measured value.",
+   "license": "Manufacturer research publication; no code or data redistribution license stated. No source image or PDF is committed. Only mechanism observations and separately identified model inferences are published."
+  }
+ ],
+ "machine": {
+  "os": "Windows-11-10.0.22635-SP0",
+  "python": "3.14.2",
+  "gpu_used": false
+ },
+ "profile_sha256": "265b220cd78ba5b83976690ee930aaa9ed9d5ffc370c12976033f0829c987847"
+}

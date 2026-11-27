@@ -13,6 +13,12 @@ Scripts of step P9 ([report](../../../docs/exploration/p9_reversal_light_table.m
 
 The tables and the sources of P0 to P2 must be present, as for step P6. A first use of a film builds its model in about 3 seconds, in memory.
 
+P18 replaces the Astia profile with a new digitization of AF3-149E. Before a new
+P9 import, run the [P18 fetch command](../p18_astia_digitization/README.md).
+The importer uses that digitization; Fotufilm is comparison data only for Astia.
+To fit only Astia and preserve the other films, use
+`fit_reversal_physics.py --film fuji_astia_100f`.
+
 ## Commands
 
 ```bash

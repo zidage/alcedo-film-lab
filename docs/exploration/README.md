@@ -1,5 +1,19 @@
 # Film simulation exploration
 
+P20: [Fuji reversal layer development](p20_fuji_layers.md) extends the
+finite-reservoir model to Velvia 50, Velvia 100 and Provia 100F, with an Astia
+regression comparison. Material-specific layer structures and inferred links
+are explicit. Numerical checks pass. The shared Python GUI and CLI use P20
+for the four Fuji reversal stocks; new-stock appearance review remains open.
+
+P19: [Astia auxiliary colour layers](p19_astia_layers.md) implements two non-image
+spectral records and source-directed development effects. Strengths and auxiliary
+responses are inferred; labelled photo candidates remain open for user review.
+
+P18: [Astia 100F source digitization](p18_astia_digitization.md) replaces the
+Fotufilm-derived profile with four AF3-149E vector charts. The main curves are
+close to the earlier data. Photo review uses the RAW directory specified by the user.
+
 P17: [Optical scan colour interpretation](p17_optical_scan.md) implements dye
 separation and a common positive spectral receiver, with hue sweeps and a
 negative-profile data audit. It leaves AP1 and the viewer defaults unchanged.

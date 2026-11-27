@@ -1,0 +1,198 @@
+{
+ "limits": {
+  "standalone_largest_code": 0.02,
+  "standalone_p999_code": 0.005,
+  "repeat_difference": 0.0,
+  "changed_mean_code": 0.001,
+  "neutral_reference": 1e-12
+ },
+ "controls": [
+  {
+   "changes": {
+    "scene_flare": 0.015
+   },
+   "distinct_model": true,
+   "mean_code_difference": 5.676724433898926
+  },
+  {
+   "changes": {
+    "enlarger_flare": 0.015
+   },
+   "distinct_model": true,
+   "mean_code_difference": 0.7746513485908508
+  },
+  {
+   "changes": {
+    "layer_spread_scale": 2.0
+   },
+   "distinct_model": true,
+   "mean_code_difference": 70.02288055419922
+  },
+  {
+   "changes": {
+    "halation_scale": 3.0,
+    "halation_um": 100.0
+   },
+   "distinct_model": true,
+   "mean_code_difference": 10.975863456726074
+  },
+  {
+   "changes": {
+    "spectral_prior": "measured_reflectance"
+   },
+   "distinct_model": true,
+   "mean_code_difference": 10.786431312561035
+  },
+  {
+   "changes": {
+    "gamut_compress": false
+   },
+   "distinct_model": true,
+   "mean_code_difference": 6.160214424133301
+  }
+ ],
+ "phases": [
+  {
+   "phase": 0,
+   "stock": "fuji_astia_100f",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_astia_100f",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ],
+   "standalone_largest_code": 8.359551429748535e-05,
+   "standalone_p999_code": 4.1797757148742676e-05,
+   "export_exact_uint16": true
+  },
+  {
+   "phase": 1,
+   "stock": "fuji_astia_100f",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_astia_100f",
+    "strength": 0.36,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ],
+   "strength_changed_mean_code": 1.413203477859497,
+   "same_model_instance": true
+  },
+  {
+   "phase": 2,
+   "stock": "fuji_velvia_50",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_velvia_50",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ]
+  },
+  {
+   "phase": 3,
+   "stock": "fuji_velvia_100",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_velvia_100",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ]
+  },
+  {
+   "phase": 4,
+   "stock": "fuji_provia_100f",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_provia_100f",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ]
+  },
+  {
+   "phase": 5,
+   "stock": "fuji_astia_100f",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_astia_100f",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "tungsten",
+   "shape": [
+    1364,
+    2048,
+    3
+   ],
+   "D55_neutral_reference_difference": 0.0
+  },
+  {
+   "phase": 6,
+   "stock": "fuji_astia_100f",
+   "rendering": {
+    "model": "fuji_layers_p20",
+    "stock": "fuji_astia_100f",
+    "strength": 0.24,
+    "neutral_reference": "D55",
+    "parameter_provenance": "Inferred layer responses and colour coefficient"
+   },
+   "scene_light": "CCT4563",
+   "shape": [
+    1364,
+    2048,
+    3
+   ],
+   "D55_neutral_reference_difference": 0.0
+  },
+  {
+   "phase": 7,
+   "stock": "kodak_ektachrome_e100",
+   "rendering": {
+    "model": "reversal_light_table_p9",
+    "stock": "kodak_ektachrome_e100"
+   },
+   "scene_light": "reference",
+   "shape": [
+    1364,
+    2048,
+    3
+   ]
+  }
+ ],
+ "errors": [],
+ "all_passed": true
+}

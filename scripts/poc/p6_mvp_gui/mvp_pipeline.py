@@ -14,6 +14,8 @@ Rules of this step:
 - 'negative_show_grade': on for the tungsten stocks on print material cine_look (ROADMAP U82 to U84); see negative_grade.py.
 - 'light_table' (step P9, ROADMAP U86): the method of the reversal films of reversal_catalog.json, with no print. The film is the field 'reversal'; see scripts/poc/p9_reversal_light_table/reversal_film.py.
   The controls of the negative act on the slide, 'Enlarger flare' is the flare of the loupe, and the print controls do not act.
+  P20 uses own-stock layer development for the four Fuji stocks, with fuji_layer_strength initially 0.24. It replaces the
+  old MTF colour term; optical controls remain active. E100 keeps the P9 model. Export records identify the actual model.
 - 'chart_scan' (step P10, ROADMAP U88): the negative of the stock read with Status M densitometry, inverted from a chart and a grey scale photographed
   on the same stock (scripts/poc/p10_chart_scan/chart_scan.py, SELECTED_FORM): the straight line of the grey scale per channel, the sensitivity
   matrix of the stock, the scan timing of option print_timing, the display compression on Rec. 709, and a log curve per channel. No ACES
@@ -70,6 +72,9 @@ import scene_input  # noqa: E402  step P13
 
 sys.path.insert(0, str(REPO_ROOT / "scripts" / "poc" / "p14_negative_scan"))
 import negative_scan  # noqa: E402  step P14
+
+sys.path.insert(0, str(REPO_ROOT / "scripts" / "poc" / "p20_fuji_layers"))
+from fuji_layers import FujiLayers, TOPOLOGIES as FUJI_REVERSAL_LAYERS  # noqa: E402
 
 CATALOG = json.loads((SCRIPT_DIR / "stock_catalog.json").read_text(encoding="utf-8"))
 # Print material 'cine_look' (ROADMAP U83): the data of Kodak 2383, with rules 'print_cinema_look' and 'negative_show_grade'. Print material kodak_2383 has neither of them.
@@ -131,6 +136,8 @@ class Control:
 
 
 CONTROLS = (
+    Control("fuji_layer_strength", "Layer colour strength", "Reversal", 0.0, 0.36, 0.12, 2, LIGHT_TABLE,
+            "Fuji reversal layer colour: 0 off, 0.12 low, 0.24 medium, 0.36 high. Keeps the stock's neutral curve. These strengths are inferred, not manufacturer measurements."),
     Control("stock_character", "Stock character", "Negative", 0.0, 3.0, 0.25, 2, (*PRINT, *SCAN, *CHART_SCAN, *NEG_SCAN), "Rule stock_character (P12): how much the sensitivities and the curves of this stock differ from the average negative of its medium, times the data. 1: the data. 0: the average. 2: each difference doubled. A creative control."),
     Control("overexposure_stops", "Overexposure (stops)", "Negative", -2.0, 4.0, 0.25, 2, (*PRINT, *SCAN, *CHART_SCAN, *NEG_SCAN), "Rule overexposed_negative: the negative takes more light, and the printer lights take it back. It moves the shadows off the toe."),
     Control("inhibition_scale", "Development inhibition", "Negative", 0.0, 1.5, 0.1, 2, BOTH, "Scale of the inhibition from the modulation transfer curves. 0: off. A stock with no curve has no inhibition."),
@@ -168,6 +175,7 @@ class RenderSettings:
     negative: str = "kodak_5207"
     method: str = "print"
     reversal: str = "kodak_ektachrome_e100"
+    fuji_layer_strength: float = 0.24
     print_material: str = "kodak_endura_premier"
     scene_light: str = REFERENCE_LIGHT
     spectral_prior: str = "light_like"
@@ -610,8 +618,33 @@ class Pipeline:
         model.set_rendering(self.negative_scan_rendering(settings))
         return model
 
-    def light_table_model(self, settings: RenderSettings) -> rf.ReversalPreview:
+    def light_table_model(self, settings: RenderSettings) -> rf.ReversalPreview | FujiLayers:
+        if settings.reversal in FUJI_REVERSAL_LAYERS:
+            # Colour strength changes development only. Retain the spectral and
+            # optical model in the worker, as with the negative-scan controls.
+            values = tuple(getattr(settings, c.name) for c in CONTROLS
+                           if "light_table" in c.methods
+                           and c.name not in ("fuji_layer_strength", "inhibition_scale"))
+            model = self._model(("fuji_light_table", settings.reversal, settings.scene_light,
+                                 settings.spectral_prior, settings.foliage, settings.gamut_compress, values),
+                                lambda: FujiLayers(settings.reversal, light_table_options(settings),
+                                                   settings.fuji_layer_strength))
+            model.strength = settings.fuji_layer_strength
+            return model
         return self._model(("light_table", settings.reversal, settings.scene_light, settings.spectral_prior, control_values(settings, "light_table")), lambda: rf.ReversalPreview(light_table_options(settings)))
+
+    @staticmethod
+    def light_table_record(settings: RenderSettings) -> dict:
+        """Record the actual reversal model and its applied colour coefficient."""
+        if settings.method != "light_table":
+            return {}
+        if settings.reversal in FUJI_REVERSAL_LAYERS:
+            model = dict(model="fuji_layers_p20", stock=settings.reversal,
+                         strength=settings.fuji_layer_strength, neutral_reference="D55",
+                         parameter_provenance="Inferred layer responses and colour coefficient")
+        else:
+            model = dict(model="reversal_light_table_p9", stock=settings.reversal)
+        return {"reversal_rendering": model}
 
     def colorimetry(self, settings: RenderSettings):
         if settings.method == "light_table":
@@ -652,6 +685,7 @@ class Pipeline:
         start = time.perf_counter()
         image = self.render_array(ap1, settings)
         record = {"input": str(path), "settings": asdict(settings), **decode,
+                  **self.light_table_record(settings),
                   "spectral_input": self.spectral_input_record(settings),
                   "model_load_s": round(load, 2), "decode_s": round(decoded, 2), "render_s": round(time.perf_counter() - start, 2)}
         return image, record

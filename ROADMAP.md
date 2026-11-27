@@ -107,6 +107,34 @@ replace them.
    dye separation and a shared positive spectral decoder, with a data-availability audit. This is a prototype for review; the user
    has not selected it as the product rendering. See [P17](docs/exploration/p17_optical_scan.md).
 
+15. **Astia source data (2026-11-10).** The user reports that the Astia 100F result is far from real film and supplies the
+   FUJIFILM AF3-149E sheet for a new digitization. P18 replaces the Fotufilm-derived profile with the four vector charts on
+   page 8 and fits the existing optical model from the published MTF. The user asks for photo comparisons from the
+   `cc sa 4.0` RAW sample directory of Alcedo Studio. This changes lab data; it does not select a new look or complete a
+   production port. See [P18](docs/exploration/p18_astia_digitization.md).
+
+16. **Astia auxiliary-layer prototype (2026-11-10).** The user asks to model the extra Astia layer information. P19 adds
+   green and red non-image spectral records and directed development effects, separate from the MTF fit. The manufacturer
+   sheet and the original development report constrain the layer roles and effect directions, but do not supply the needed
+   numerical coefficients. The band shapes, auxiliary sensitometry and three candidate strengths are explicit inferences.
+   The existing neutral ramp and its cast remain. Photo review uses the user's `cc sa 4.0` RAW directory. No new viewer
+   default is selected. User review: after the medium-candidate panels and strength comparison were shown, the user reports
+   that the changed version looks much better. The exact strength remains unselected. See [P19](docs/exploration/p19_astia_layers.md).
+
+17. **Fuji reversal model extension (2026-11-10).** After the positive P19 review, the user asks to extend the model to the
+   other Fuji films. P20 covers the existing Fuji reversal stocks: Velvia 50, Velvia 100, Provia 100F and Astia 100F. Each
+   stock uses its own material data. The material diagrams determine whether the prototype has three image records or
+   additional non-image records; unknown donor spectra, links and strengths remain explicit inferences. The new colour
+   calculation is separate from the MTF fit, with the P19 Astia result retained by comparison. The other stocks and exact
+   strengths remain open for user review. See [P20](docs/exploration/p20_fuji_layers.md).
+
+18. **Fuji model in the Python viewer (2026-11-10).** The user asks to connect the new model to the GUI. The shared P6
+   light-table pipeline now uses P20 for Astia 100F, Velvia 50, Velvia 100 and Provia 100F. The new Layer colour strength
+   control starts at the medium review value, 0.24, as an implementation choice for this integration. It remains an
+   inferred control, not a measured coefficient or separate user acceptance of that exact strength. E100 keeps its P9
+   model. The neutral compensation uses D55 when scene light changes, so scene casts are retained. This decision connects
+   the Python viewer and CLI; it does not select a production GPU implementation. See [P20](docs/exploration/p20_fuji_layers.md).
+
 The target source license is GPL-3.0-only. Third-party code, measurements, profiles, and derived
 tables retain their applicable license terms.
 

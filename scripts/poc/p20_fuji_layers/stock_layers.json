@@ -1,0 +1,57 @@
+{
+ "fuji_velvia_50": {
+  "structure_source": "AF3-0221E2 page 7, section 16: three image-forming colour units; no auxiliary correction layer shown",
+  "model": "Three primary silver-response donors; local interimage inhibition independent of the MTF colour fit",
+  "inference": "Six cross-layer links, equal donor shares, normalized finite-reservoir response and strength are inferred. The structure diagram does not measure these coefficients. No auxiliary layer is invented.",
+  "auxiliary_bands": [],
+  "links": [
+   {"donor": 1, "target": 0, "reservoir_curve": 1, "share": 0.5},
+   {"donor": 2, "target": 0, "reservoir_curve": 2, "share": 0.5},
+   {"donor": 0, "target": 1, "reservoir_curve": 0, "share": 0.5},
+   {"donor": 2, "target": 1, "reservoir_curve": 2, "share": 0.5},
+   {"donor": 0, "target": 2, "reservoir_curve": 0, "share": 0.5},
+   {"donor": 1, "target": 2, "reservoir_curve": 1, "share": 0.5}
+  ]
+ },
+ "fuji_velvia_100": {
+  "structure_source": "AF3-202E page 7, sections 17-2 and 18: two non-image CEL positions. R&D49 printed page 17, section 3.2.2: fourth record used for green saturation enhancement",
+  "model": "Three image records plus two CEL donor records",
+  "inference": "The blue-band assignment to the CEL above the yellow filter, its target, and all band shapes and coefficients are inferred. The green donor follows the published green-enhancement role; its exact target coefficient is not measured. No Astia red-to-M/Y link is used.",
+  "auxiliary_bands": [
+   {"name": "green_CEL", "centre_nm": 520.0, "sigma_nm": 22.0, "provenance": "Inferred spectral band; green enhancement role stated in R&D49; not a measured Velvia 100 sensitivity"},
+   {"name": "blue_CEL", "centre_nm": 430.0, "sigma_nm": 22.0, "provenance": "Inferred from the non-image CEL position above the yellow filter and the R&D49 conceptual blue band; not a measured Velvia 100 sensitivity"}
+  ],
+  "links": [
+   {"donor": 3, "target": 0, "reservoir_curve": 1, "share": 1.0},
+   {"donor": 4, "target": 1, "reservoir_curve": 2, "share": 1.0}
+  ]
+ },
+ "fuji_provia_100f": {
+  "structure_source": "AF3-036E page 5, section 15: three image-forming colour units and interlayers; no auxiliary correction layer shown",
+  "model": "Three primary silver-response donors; local interimage inhibition independent of the MTF colour fit",
+  "inference": "Six cross-layer links, equal donor shares, normalized finite-reservoir response and strength are inferred. Each donor uses Provia's own response curve. No auxiliary layer or Astia curve is used.",
+  "auxiliary_bands": [],
+  "links": [
+   {"donor": 1, "target": 0, "reservoir_curve": 1, "share": 0.5},
+   {"donor": 2, "target": 0, "reservoir_curve": 2, "share": 0.5},
+   {"donor": 0, "target": 1, "reservoir_curve": 0, "share": 0.5},
+   {"donor": 2, "target": 1, "reservoir_curve": 2, "share": 0.5},
+   {"donor": 0, "target": 2, "reservoir_curve": 0, "share": 0.5},
+   {"donor": 1, "target": 2, "reservoir_curve": 1, "share": 0.5}
+  ]
+ },
+ "fuji_astia_100f": {
+  "structure_source": "AF3-149E page 7; R&D49 printed pages 15 and 17, sections 3.2.1 and 3.2.3; P19",
+  "model": "Three image records plus green and red correction donors, identical to P19",
+  "inference": "P19 inferred bands, own-stock reservoir proxies and source-directed links retained. Strength remains an explicit exploratory control.",
+  "auxiliary_bands": [
+   {"name": "green_correction", "centre_nm": 520.0, "sigma_nm": 22.0, "provenance": "P19 inference from R&D49 conceptual short-green band"},
+   {"name": "red_correction", "centre_nm": 665.0, "sigma_nm": 25.0, "provenance": "P19 inference from R&D49 conceptual long-red band"}
+  ],
+  "links": [
+   {"donor": 3, "target": 0, "reservoir_curve": 1, "share": 1.0},
+   {"donor": 4, "target": 1, "reservoir_curve": 0, "share": 1.0},
+   {"donor": 4, "target": 2, "reservoir_curve": 0, "share": 1.0}
+  ]
+ }
+}
