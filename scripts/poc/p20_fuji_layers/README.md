@@ -67,6 +67,22 @@ checks the optical, prior and display controls. Local evidence is written
 under `build/tmp/p20_gui/`; the small summary is also written to
 `results/p20_fuji_layers/gui_checks.json`.
 
+## Product form of Alcedo Studio
+
+`product_form.py` defines the form that the Alcedo Studio kernels evaluate
+(report section 9). `step_study.py` measures its step count and its band
+support against the converged float64 evaluator; the P7 resource builder
+stores its values in schema 12 and checks it against this viewer.
+
+```powershell
+& $P -I scripts/poc/p20_fuji_layers/step_study.py
+& $P -I scripts/poc/p7_spectral_acceleration/build_product_resources.py
+```
+
+The step study writes `results/p20_fuji_layers/product_steps.json` and fails
+when a limit is not met. Use `--support-sigma` to measure another band support.
+The resource build takes about 31 minutes on the CPU.
+
 Outputs:
 
 - `results/p20_fuji_layers/STOCK_checks.json`: numerical evidence and source hashes.

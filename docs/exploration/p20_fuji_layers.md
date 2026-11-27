@@ -1,6 +1,6 @@
 # P20: Fuji reversal layer development
 
-Date: 2026-11-10. User decisions: ROADMAP section 2, points 17 and 18.
+Date: 2026-11-10; section 9: 2026-11-27. User decisions: ROADMAP section 2, points 17 to 19.
 Scripts: [P20 commands](../../scripts/poc/p20_fuji_layers/README.md).
 
 ## 1. Question and result
@@ -260,3 +260,106 @@ model and changes the output by more than the declared 0.001-code mean limit.
 All outputs are finite and within 0-1. These spatial probes test control
 operation, not photo quality or real-film accuracy. Parsing, undefined-name
 checks and LF line-ending checks pass for the integration files.
+
+## 9. Product form and resource schema 12
+
+User decision, 2026-11-27 (ROADMAP section 2, point 19): port P20 to Alcedo
+Studio, with a fixed strength and no new control. Alcedo Studio issue 1198
+records the product work. This section defines the form that the CUDA, Metal
+and OpenCL kernels evaluate and the resources that they read.
+Scripts: [product_form.py](../../scripts/poc/p20_fuji_layers/product_form.py),
+[step_study.py](../../scripts/poc/p20_fuji_layers/step_study.py) and
+[build_product_resources.py](../../scripts/poc/p7_spectral_acceleration/build_product_resources.py).
+
+### 9.1 Rules
+
+| Rule | Definition | Reason |
+| --- | --- | --- |
+| product_layer_strength | k = 0.24 for all four materials | The medium review value and the start value of the P6 viewer; the product has no strength control |
+| auxiliary_band_support | Each inferred band is zero outside centre +- 5 sigma on the 0.1 nm grid, then normalized to the 18 % D55 grey | The compact reflectance table needs a finite wavelength range; the Astia red band has 5.3 % of its mass above 705 nm, the end of the schema 11 table |
+| d55_neutral_reference | One neutral log H per record and material, from the 18 % D55 grey | Section 8; one value set per material for all scene lights |
+| fixed_development_steps | Start at s_i(h_i), then a fixed count of map steps with no convergence test: 1 with auxiliary donors only (the delta is constant, so one step is exact), 6 with image-record donors | GPU kernels have no per-pixel convergence branch |
+| float32_kernel | Exposures, logarithms, curve reads and sums in float32 | The precision of the kernels |
+
+The log exposure is offset + log10(max(Q, 1e-30)). P20 writes -300 + offset
+for Q = 0. Both values are below every curve domain, so the endpoint rule
+gives the same reads. The reservoir top of curve c is dye_max[c]; the builder
+checks this equality to a relative 1e-12.
+
+### 9.2 Step study
+
+Run: `step_study.py`. Evidence: [product_steps.json](../../results/p20_fuji_layers/product_steps.json).
+Inputs: the P20 random set (10,000 exposures, seed 20, +-8 decades around the
+neutral) and the 1,001-point neutral ramp. Limits, declared before the run:
+2e-5 removed dye against the converged float64 evaluator (the float32 limit of
+section 5); 1e-3 removed dye for the band support; 2e-5 removed dye on the
+neutral ramp against strength 0.
+
+| Steps | Velvia 50 | Provia 100F |
+| --- | --- | --- |
+| 1 | 0.0269 | 0.0165 |
+| 2 | 0.00217 | 0.00130 |
+| 3 | 2.38e-4 | 9.45e-5 |
+| 4 | 1.89e-5 | 8.51e-6 |
+| 5 | 2.33e-6 | 9.79e-7 |
+| 6 | 7.66e-7 | 9.32e-7 |
+
+Four steps are the first count within the limit for both materials. The
+margin of Velvia 50 at four steps is only 5 %, and the study inputs do not
+cover every image. The selection rule therefore adds two steps (each step
+reduces the difference about ten times): six steps. At six steps the
+difference is at the float32 level and does not decrease with more steps.
+Astia and Velvia 100 take one step: 1.11e-6 and 1.39e-6.
+
+| Material | Band support difference at 5 sigma | Neutral ramp difference |
+| --- | --- | --- |
+| Velvia 50 | 0, no auxiliary band | 5.23e-7 |
+| Velvia 100 | 3.02e-6 | 1.11e-6 |
+| Provia 100F | 0, no auxiliary band | 6.96e-7 |
+| Astia 100F | 1.22e-4 | 7.99e-7 |
+
+The band support comparison uses the 18 % D55 grey and 4,096 random AP1
+colours, both converged float64, cut bands against full bands. The first run
+used 4 sigma; on Astia it gave 1.66e-3 removed dye, above the 1e-3 limit, so
+the support is 5 sigma. 6 sigma gives 4.06e-6 on Astia, at a longer table.
+
+### 9.3 Resource schema 12
+
+The group `reversal/<film>/layers/` holds the record count, the auxiliary
+exposure weights (Q_aux = radiance @ weights^T, no layer gain), the record
+offsets, the neutral log H, the links (donor, target, curve, coefficient =
+strength times share), the strength and the step count. These four materials
+have no `inhibition_*` arrays: the P20 path replaces the MTF-derived colour
+term (section 4). Layer spread and halation still act on the image
+exposures; the auxiliary exposures have no image plane. Astia has the P18
+data. E100 is unchanged. The builder docstring lists every array.
+
+Run: `build_product_resources.py` at lab commit `d018a10` (manifest
+`lab_commit`; 1,872 s, CPU only). Evidence:
+[product_resources.json](../../results/p7_spectral_acceleration/product_resources.json).
+The shipped files and the expected values stay under
+`build/tmp/p7/product_resources/`; their hashes are in the manifest. All
+checks pass:
+
+| Check | Result | Limit |
+| --- | --- | --- |
+| Setup, P20 layer values of each checked selection (7 P20 selections under 7 scene lights) | 0 | 1e-9 |
+| Layers, auxiliary u'v' from the compact form (Astia, Velvia 100) | largest 1.03e-4 relative | 2e-4 |
+| Layers, display: product form against the P20 viewer, five images | largest 0.030 code (Astia, random colours) | 0.5 code |
+| Layers, expected values against the converged evaluator | largest 1.02e-6 removed dye | 2e-5 |
+
+The compact reflectance table now has 431 wavelengths, 360-790 nm (346,
+360-705 nm, in schema 11). The file grows from 25.1 MB to 31.3 MB; the stock
+bundle is 3.44 MB, the setup 1.68 MB. Expected values: one
+`reversal_layers__<film>.bin` per material (512 random exposures and 63 ramp
+exposures, the product-form record and the converged record) and
+`reversal__fuji_astia_100f__tungsten.bin` with the auxiliary u'v' table,
+complete and compact.
+
+### 9.4 Open items
+
+The CUDA, Metal and OpenCL kernels and their comparison with these expected
+values are Alcedo Studio work (issue 1198). The resource release and its
+hashes in the Alcedo Studio CI follow that port. The appearance of Velvia 50,
+Velvia 100 and Provia 100F at 0.24 has no separate user review yet; the
+review value is the same as for Astia.

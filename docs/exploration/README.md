@@ -5,6 +5,8 @@ finite-reservoir model to Velvia 50, Velvia 100 and Provia 100F, with an Astia
 regression comparison. Material-specific layer structures and inferred links
 are explicit. Numerical checks pass. The shared Python GUI and CLI use P20
 for the four Fuji reversal stocks; new-stock appearance review remains open.
+Section 9 defines the product form of Alcedo Studio (fixed strength 0.24, a
+fixed step count, bands cut at 5 sigma) and resource schema 12; all checks pass.
 
 P19: [Astia auxiliary colour layers](p19_astia_layers.md) implements two non-image
 spectral records and source-directed development effects. Strengths and auxiliary

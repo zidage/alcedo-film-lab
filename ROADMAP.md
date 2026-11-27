@@ -135,6 +135,12 @@ replace them.
    model. The neutral compensation uses D55 when scene light changes, so scene casts are retained. This decision connects
    the Python viewer and CLI; it does not select a production GPU implementation. See [P20](docs/exploration/p20_fuji_layers.md).
 
+19. **Fuji model in Alcedo Studio (2026-11-27).** The user asks to port P20 to Alcedo Studio (issue 1198) and accepts the
+   proposed form: a fixed strength of 0.24 with no product control, so the project format of Alcedo Studio stays the same.
+   The lab defines the product form (inferred bands cut at 5 sigma, D55 neutral reference, a fixed step count, float32)
+   and resource schema 12, which also carries the P18 Astia data. The four Fuji stocks lose the MTF-derived inhibition in
+   the product; E100 is unchanged. The GPU kernels are Alcedo Studio work. See [P20 section 9](docs/exploration/p20_fuji_layers.md#9-product-form-and-resource-schema-12).
+
 The target source license is GPL-3.0-only. Third-party code, measurements, profiles, and derived
 tables retain their applicable license terms.
 

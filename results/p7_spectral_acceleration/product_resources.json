@@ -1,23 +1,23 @@
 {
- "schema_version": 11,
+ "schema_version": 12,
  "manifest": {
-  "schema_version": 11,
-  "lab_commit": "d98712fdce2b27081899e86f95fa83feca3faaaf",
+  "schema_version": 12,
+  "lab_commit": "d018a1065429c5c7128f8bf085aa2f372985d849",
   "resources": {
    "stock_bundle": {
     "file": "film_stock_bundle.bin",
-    "bytes": 3510824,
-    "sha256": "1edff3a9fdc4603adbaf4eea2361b5e1900396fb843e1bdb781e1337b7257a81"
+    "bytes": 3437072,
+    "sha256": "9861edc87355ffd591e2e0e24d09925026fe31299debfe5740b1af4f852e25ea"
    },
    "print_setup": {
     "file": "film_print_setup.bin",
     "bytes": 1681936,
-    "sha256": "3cb09cc05843e808bba6b9288343425558297cc37a66d097e3cdacc92e0e6bc8"
+    "sha256": "8716fc1aa0ea966aac30af876ef8426e42d9a43d68161aff6ca5472c98ac4b7a"
    },
    "reflectance_table": {
     "file": "film_reflectance_table.bin",
-    "bytes": 25127352,
-    "sha256": "f364a60c8581f14abc72259dfa24109a1ae40d94ed2bc805979660dfb1533071"
+    "bytes": 31282376,
+    "sha256": "e0f01074cf3f249488cdf2903feb8d2e71e6a11dfff637f71f4bc44ad0bac409"
    }
   }
  },
@@ -48,7 +48,8 @@
   "reversal fuji_velvia_100 under CCT2500": 0.0,
   "reversal fuji_velvia_50 under reference": 0.0,
   "reversal kodak_ektachrome_e100 under daylight": 0.0,
-  "reversal fuji_provia_100f under street_mixed": 0.0
+  "reversal fuji_provia_100f under street_mixed": 0.0,
+  "reversal fuji_astia_100f under tungsten": 0.0
  },
  "scan_point_limit_relative": 1e-09,
  "scan": {
@@ -225,7 +226,7 @@
  "compact_table": {
   "mantissa_bits": 12,
   "first_wavelength_nm": 360.0,
-  "wavelength_count": 346,
+  "wavelength_count": 431,
   "nodes_kept": 18103,
   "nodes": 36864,
   "uv_relative_limit": 0.0002,
@@ -327,39 +328,84 @@
     }
    },
    "reversal fuji_astia_100f under CCT4167": {
-    "uv_relative": 9.233349555051811e-05,
+    "uv_relative": 0.00010520734074423831,
     "display_largest_code": {
-     "se188": 0.001869499683380127,
-     "_DSC8148": 0.00194549560546875,
-     "digital_ap1": 0.001223534345626831,
+     "se188": 0.0018998980522155762,
+     "_DSC8148": 0.0019606947898864746,
+     "digital_ap1": 0.0011627376079559326,
      "neutral_ramp": 0.00022038817405700684,
-     "random_colours": 0.0029106438159942627
+     "random_colours": 0.0034046173095703125
+    },
+    "layers": {
+     "steps": 1,
+     "records": 5,
+     "auxiliary_uv_relative": 8.56911599100969e-05,
+     "display_largest_code": {
+      "se188": 0.002021491527557373,
+      "_DSC8148": 0.0020822882652282715,
+      "digital_ap1": 0.0012767314910888672,
+      "neutral_ramp": 0.00022038817405700684,
+      "random_colours": 0.029896795749664307
+     }
     }
    },
    "reversal fuji_astia_100f under CCT2273": {
-    "uv_relative": 9.233349555075486e-05,
+    "uv_relative": 0.00010520814704102149,
     "display_largest_code": {
-     "se188": 0.0017023086547851562,
-     "_DSC8148": 0.0018846988677978516,
-     "digital_ap1": 0.001048743724822998,
+     "se188": 0.0017251074314117432,
+     "_DSC8148": 0.001869499683380127,
+     "digital_ap1": 0.0010943412780761719,
      "neutral_ramp": 0.00024318695068359375,
-     "random_colours": 0.0025610625743865967
+     "random_colours": 0.0027054548263549805
+    },
+    "layers": {
+     "steps": 1,
+     "records": 5,
+     "auxiliary_uv_relative": 8.569115990999837e-05,
+     "display_largest_code": {
+      "se188": 0.0019302964210510254,
+      "_DSC8148": 0.0019758939743041992,
+      "digital_ap1": 0.0011095404624938965,
+      "neutral_ramp": 0.00027358531951904297,
+      "random_colours": 0.015404373407363892
+     }
     }
    },
    "reversal fuji_astia_100f under CCT6452": {
-    "uv_relative": 9.233349555069575e-05
+    "uv_relative": 0.00010520693332123766,
+    "layers": {
+     "steps": 1,
+     "records": 5,
+     "auxiliary_uv_relative": 8.569115991000511e-05
+    }
    },
    "reversal fuji_velvia_100 under CCT2500": {
-    "uv_relative": 0.00011089331799830081
+    "uv_relative": 0.00011089331799830081,
+    "layers": {
+     "steps": 1,
+     "records": 5,
+     "auxiliary_uv_relative": 0.00010342252092279135
+    }
    },
    "reversal fuji_velvia_50 under reference": {
     "uv_relative": 0.00010651760849394032,
     "display_largest_code": {
-     "se188": 0.0025382637977600098,
-     "_DSC8148": 0.002614259719848633,
-     "digital_ap1": 0.001519918441772461,
-     "neutral_ramp": 0.0003191828727722168,
-     "random_colours": 0.0031006336212158203
+     "se188": 0.0021886825561523438,
+     "_DSC8148": 0.0022038817405700684,
+     "digital_ap1": 0.0010411441326141357,
+     "neutral_ramp": 0.00027358531951904297,
+     "random_colours": 0.0027130544185638428
+    },
+    "layers": {
+     "steps": 6,
+     "records": 3,
+     "display_largest_code": {
+      "se188": 0.0023254752159118652,
+      "_DSC8148": 0.0022798776626586914,
+      "digital_ap1": 0.001124739646911621,
+      "neutral_ramp": 0.0003191828727722168,
+      "random_colours": 0.002872645854949951
+     }
     }
    },
    "reversal kodak_ektachrome_e100 under daylight": {
@@ -375,11 +421,44 @@
    "reversal fuji_provia_100f under street_mixed": {
     "uv_relative": 0.00010998817079329741,
     "display_largest_code": {
-     "se188": 0.002842247486114502,
-     "_DSC8148": 0.002842247486114502,
-     "digital_ap1": 0.0013299286365509033,
+     "se188": 0.0025534629821777344,
+     "_DSC8148": 0.0025078654289245605,
+     "digital_ap1": 0.0010335445404052734,
+     "neutral_ramp": 0.00019758939743041992,
+     "random_colours": 0.0025762617588043213
+    },
+    "layers": {
+     "steps": 6,
+     "records": 3,
+     "display_largest_code": {
+      "se188": 0.002766251564025879,
+      "_DSC8148": 0.002720654010772705,
+      "digital_ap1": 0.001147538423538208,
+      "neutral_ramp": 0.00021278858184814453,
+      "random_colours": 0.0030854344367980957
+     }
+    }
+   },
+   "reversal fuji_astia_100f under tungsten": {
+    "uv_relative": 0.00010520765308637035,
+    "display_largest_code": {
+     "se188": 0.0018087029457092285,
+     "_DSC8148": 0.0018998980522155762,
+     "digital_ap1": 0.0010791420936584473,
      "neutral_ramp": 0.00022798776626586914,
-     "random_colours": 0.0030854344367980957
+     "random_colours": 0.0029562413692474365
+    },
+    "layers": {
+     "steps": 1,
+     "records": 5,
+     "auxiliary_uv_relative": 8.56911599097409e-05,
+     "display_largest_code": {
+      "se188": 0.0018846988677978516,
+      "_DSC8148": 0.00204429030418396,
+      "digital_ap1": 0.0011931359767913818,
+      "neutral_ramp": 0.00025078654289245605,
+      "random_colours": 0.022730380296707153
+     }
     }
    }
   }
@@ -438,6 +517,33 @@
   },
   "reversal__fuji_provia_100f__street_mixed.bin": {
    "bytes": 8397712
+  },
+  "reversal__fuji_astia_100f__tungsten.bin": {
+   "bytes": 9577512
+  },
+  "reversal_layers__fuji_astia_100f.bin": {
+   "bytes": 50928,
+   "reversal": "fuji_astia_100f",
+   "largest_difference": 9.890195484807407e-07,
+   "limit": 2e-05
+  },
+  "reversal_layers__fuji_provia_100f.bin": {
+   "bytes": 41728,
+   "reversal": "fuji_provia_100f",
+   "largest_difference": 6.958647431609677e-07,
+   "limit": 2e-05
+  },
+  "reversal_layers__fuji_velvia_100.bin": {
+   "bytes": 50928,
+   "reversal": "fuji_velvia_100",
+   "largest_difference": 1.0215481154318695e-06,
+   "limit": 2e-05
+  },
+  "reversal_layers__fuji_velvia_50.bin": {
+   "bytes": 41728,
+   "reversal": "fuji_velvia_50",
+   "largest_difference": 6.066975184459977e-07,
+   "limit": 2e-05
   },
   "scan__kodak_5207__reference.bin": {
    "bytes": 6600176
@@ -898,5 +1004,5 @@
    }
   }
  },
- "seconds": 1349.9
+ "seconds": 1872.3
 }
