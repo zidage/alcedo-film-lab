@@ -1,5 +1,5 @@
 // Copyright 2026 Yurun Zi
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: MIT
 //
 // Construction of the spectral tables of the film model (step P7, ROADMAP U68). This library has no dependency on
 // Python or Qt: the same source is a Python module for the lab (python_bindings.cpp) and a static library for the product.

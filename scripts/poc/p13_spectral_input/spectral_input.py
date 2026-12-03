@@ -3,7 +3,7 @@
 Inputs: existing P1 tables, CIE tables, RAW metadata, graded linear AP1.
 Outputs: float64 illuminants and streamed film-layer exposures on 360--840 nm
 at 1 nm, with the existing projected integration weights. No scan is fitted.
-Project-authored code: GPL-3.0-only.
+Project-authored code: MIT.
 """
 from __future__ import annotations
 

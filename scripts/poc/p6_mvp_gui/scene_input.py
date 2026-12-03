@@ -3,7 +3,7 @@
 Input: the complete estimated RAW white and the graded AP1 image. Output:
 matched-white spectral families and optional constrained film-layer exposures.
 The tested P13 spectral solver is reused. No full spectral image is retained.
-Project-authored code: GPL-3.0-only.
+Project-authored code: MIT.
 """
 from __future__ import annotations
 

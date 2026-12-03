@@ -1,5 +1,5 @@
 // Copyright 2026 Yurun Zi
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: MIT
 #include "film_tables.hpp"
 
 #include <algorithm>

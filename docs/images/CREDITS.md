@@ -1,6 +1,6 @@
 # Credits of the figures
 
-The GPL-3.0 license of this repository does not apply to the photos in these figures. This repository holds
+The MIT license of this repository does not apply to the photos in these figures. This repository holds
 processed versions only. The RAW files are not redistributed.
 
 Two photos are by Yurun Zi, the owner of this project (ROADMAP U66). They are street scenes in Hong Kong, and

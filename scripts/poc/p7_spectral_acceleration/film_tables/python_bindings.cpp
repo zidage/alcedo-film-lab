@@ -1,5 +1,5 @@
 // Copyright 2026 Yurun Zi
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: MIT
 //
 // The Python form of film_tables.hpp, for the lab. This file only checks and converts arrays; it has no part of the model.
 #include <nanobind/nanobind.h>

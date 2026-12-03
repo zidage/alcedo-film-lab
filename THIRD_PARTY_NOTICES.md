@@ -1,7 +1,11 @@
 # Third-party notices
 
-Project-authored material is GPL-3.0-only (see [LICENSE](LICENSE)). This file lists third-party
-code and data that the repository contains or reuses, with their notices.
+Project-authored material is under the MIT license (see [LICENSE](LICENSE)). Before 2026-12-03 it
+was GPL-3.0-only; copies received under that license keep it. Notes written before the change in
+reports, results, and profiles (for example "GPL-3.0-only" in `profiles/fuji_astia_100f.json`) are
+not edited, so that their recorded hashes stay valid; the MIT license applies to the
+project-authored material in them. This file lists third-party code and data that the repository
+contains or reuses, with their notices.
 
 ## spectral_film_lut
 
@@ -100,10 +104,10 @@ nanobind (Wenzel Jakob), BSD-3-Clause, <https://github.com/wjakob/nanobind>. P7:
   `scripts/poc/p9_reversal_light_table/import_reversal_profiles.py`. Changes: the exposure axis to
   log10 lux seconds (rule `fotufilm_exposure_axis`), the removal of the 12 extrapolated points at each
   end, resampling, and log10 of the sensitivity. **That file is licensed under CC BY-SA 4.0**, as the
-  ShareAlike term requires; it is not under GPL-3.0. This statement applies to the earlier
+  ShareAlike term requires; it is not under the project license. This statement applies to the earlier
   file in history. P18 replaces it with a new digitization of the manufacturer PDF, without
   Fotufilm points, constants, or transformations. Lab-authored extraction and annotations
-  are GPL-3.0-only; manufacturer data rights remain with Fujifilm. The P18 previous-profile
+  are MIT-licensed; manufacturer data rights remain with Fujifilm. The P18 previous-profile
   comparisons stay attributed to Fotufilm and are not an independent film measurement.
 - Use without reuse: the same script reads the Fotufilm profiles of Velvia 50, Provia 100F, and
   Ektachrome E100 as comparison data only (`results/p9_reversal_light_table/source_checks.json`).
@@ -148,10 +152,10 @@ algorithm 16.3). The brightness normalization 2 max(rgb) of the sigmoid follows 
 the Fotufilm third-party notices (reference, ROADMAP U12).
 
 P5 reuses, with a label, the method of the uncalibrated Auto Invert of [NexFilm](https://github.com/BillyDu-TJ/NexFilm)
-(commit `fbd7113f4b0d34c0fa84fc8601b6c5a13a742df1`, GPL-3.0-only, the license of this project) in
+(commit `fbd7113f4b0d34c0fa84fc8601b6c5a13a742df1`, GPL-3.0-only) in
 `scripts/poc/p5_film_and_print_combinations/render_density_window.py`: the order of the steps, the
 endpoints from the same pixels, and the tail of 2% on a grid of 512. The code is written for this
-lab, and the repository contains no NexFilm source file. The user also ran NexFilm as an external
+lab, and the repository contains no NexFilm source file or translation of one; only the method is shared. The user also ran NexFilm as an external
 program on local files.
 
 P2 runs spektrafilm (`3bb2c2d2`, GPLv3; profiles CC BY-SA 4.0) and the Fotufilm engine (v1.14.1,
@@ -165,7 +169,7 @@ output; and rule `development_inhibition`, whose first step is the method of spe
 [Signature Edits](https://www.signatureedits.com/free-raw-photos/) under its
 [license](https://www.signatureedits.com/free-raw-license-terms/). The RAW files stay local and are not
 redistributed here; each photo stays the work of its photographer. The figures in `docs/images/` are
-processed versions of four of these photos and of two photos of the project owner and are not under GPL-3.0; see `docs/images/CREDITS.md`. They also
+processed versions of four of these photos and of two photos of the project owner and are not under the MIT license; see `docs/images/CREDITS.md`. They also
 show the output of spektrafilm on those photos as an external comparison.
 
 ## Oklab equations (P16)

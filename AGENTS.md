@@ -92,7 +92,7 @@ The decisions in [ROADMAP.md](ROADMAP.md) bind every proposal and prototype. The
   spektrafilm: avoid as a reference for new work as far as possible. Label each reuse in the code
   and the report, and add its notice to [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Do not
   call a result independent when it reuses upstream constants, tables, or code.
-- **Licenses.** Project-authored material is GPL-3.0-only. Record the license of each data source
+- **Licenses.** Project-authored material is MIT-licensed (since 2026-12-03; before, GPL-3.0-only). Record the license of each data source
   and each piece of reused code. Do not commit a manufacturer document or a downloaded dataset
   unless its terms permit redistribution.
 - The model must fit the scene-referred architecture of Alcedo Studio (linear AP1 input to the

@@ -141,8 +141,14 @@ replace them.
    and resource schema 12, which also carries the P18 Astia data. The four Fuji stocks lose the MTF-derived inhibition in
    the product; E100 is unchanged. The GPU kernels are Alcedo Studio work. See [P20 section 9](docs/exploration/p20_fuji_layers.md#9-product-form-and-resource-schema-12).
 
-The target source license is GPL-3.0-only. Third-party code, measurements, profiles, and derived
-tables retain their applicable license terms.
+20. **License changed to MIT (2026-12-03).** The user, the only author of the project-authored material, changes its
+   license from GPL-3.0-only to MIT. The README states that the code is written for this project, that it contains no
+   spektrafilm code, and that the spektrafilm README sentence about work "directly inspired by its methods" is not part of
+   the spektrafilm license and is not necessarily supported by copyright law. Notes written before the change in reports,
+   results, and profiles are not edited.
+
+The source license is MIT. Third-party code, measurements, profiles, and derived tables retain their applicable
+license terms.
 
 ## 3. Initial findings from the reference projects
 
@@ -457,7 +463,7 @@ Useful independent data starting points:
 
 ## License
 
-Project-authored material is licensed under **GPL-3.0-only**. See [LICENSE](LICENSE).
+Project-authored material is licensed under the **MIT license** (decision 20; GPL-3.0-only before 2026-12-03). See [LICENSE](LICENSE).
 Third-party materials keep their own terms. No upstream film profiles, LUTs, grain code, or
 manufacturer documents are included. Most profiles use data of spectral_film_lut (MIT, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). The `profiles/` files contain values digitized from Kodak
 data sheets; they can be published (U10). The Kodak PDFs are not in the repository

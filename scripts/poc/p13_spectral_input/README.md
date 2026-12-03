@@ -7,7 +7,7 @@ light and an explicit colourimetric white-adaptation model.
 
 The stock character control stays at 1. Scan numbers, curves, development, and
 the display transform are unchanged. The experiment does not fit a colour chart
-or the output of a stock. Project-authored code is GPL-3.0-only. Existing material
+or the output of a stock. Project-authored code is MIT-licensed. Existing material
 profiles, CIE tables and P1 caches retain their source provenance and licences.
 
 Use the existing P6 environment. From the repository root:

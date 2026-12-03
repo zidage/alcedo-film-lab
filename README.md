@@ -197,6 +197,10 @@ Negative: overexposure, development inhibition, light spread, halation amount an
 
 The chain from spectrum to negative to print is a concept that both projects share.
 
+**Independent implementation.** The code of this project is written for this project. It contains no spektrafilm code, no translation of spektrafilm code, and no spektrafilm profile or LUT. The research read the spektrafilm source, so this is not a clean-room implementation; the links above are stated for this reason.
+
+**The spektrafilm statement about methods.** The spektrafilm README (at `3bb2c2d2`) says that a derivative work "includes any software, plugin, or tool that incorporates spektrafilm code or is directly inspired by its methods". This sentence is in the README. It is not in the spektrafilm license: the LICENSE file of spektrafilm is the unchanged text of GPLv3. GPLv3 applies to a work that copies or adapts the program "in a fashion requiring copyright permission" (section 0). Copyright protects expression. It does not protect an idea, a procedure, a method of operation, or a mathematical concept (17 U.S.C. 102(b); TRIPS article 9(2); WIPO Copyright Treaty article 2; in China, article 6 of the Regulations on Computer Software Protection). Thus the part "directly inspired by its methods" is not necessarily supported by law, and this project does not treat it as a license term. The part "incorporates spektrafilm code" is the part that GPLv3 controls, and this project contains no such code. This paragraph is the view of the author, not legal advice.
+
 ## Limits
 
 - **The look evidence is the judgement of one person.** The owner ran the program on their own photos, and judged the look very good. There is no measured reference for most stocks, so this project makes no claim that it is the best or the most accurate. The only real film in the work is one set of 5207 strips, and only one scene has a digital pair.
@@ -214,8 +218,8 @@ The chain from spectrum to negative to print is a concept that both projects sha
 
 ## Credits and licenses
 
-Code and documents: [GPL-3.0](LICENSE). Data sources and their terms: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Main sources: spectral_film_lut (MIT), Kodak data sheets (not distributed), aces-dev, and ISSA reflectance data.
+Code and documents: [MIT](LICENSE). Before 2026-12-03 the project was GPL-3.0-only, and copies received under that license keep it. Data sources and their terms: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Main sources: spectral_film_lut (MIT), Kodak data sheets (not distributed), aces-dev, and ISSA reflectance data.
 
-The photos are not under GPL-3.0. See [docs/images/CREDITS.md](docs/images/CREDITS.md).
+The photos are not under the MIT license. See [docs/images/CREDITS.md](docs/images/CREDITS.md).
 
 Kodak, Vision3, Portra, Ektar, Gold, Endura, Fujifilm, and Eterna are trademarks of their owners. This project has no link with these companies, and no endorsement from them.

@@ -1,7 +1,7 @@
 """P11: transfer spectral print XYZ to display XYZ under stated CAM16 conditions.
 
 Input is XYZ with perfect diffuser Y=100. Output is linear Rec.709 and
-appearance diagnostics. This code is GPL-3.0-only; it reuses the lab CAM16.
+appearance diagnostics. This code is MIT-licensed; it reuses the lab CAM16.
 """
 
 from __future__ import annotations

@@ -5,7 +5,7 @@ from a spectral reflection print to a display. It does not fit a stock or a char
 The source and display conditions are explicit scenarios. They are not measured
 conditions of the user's monitor or of a physical print.
 
-Code written for P11 is GPL-3.0-only. Existing lab modules and material profiles
+Code written for P11 is MIT-licensed. Existing lab modules and material profiles
 retain their licenses and provenance. No external code or new material curves
 are copied. The prototype uses the lab CAM16 module.
 

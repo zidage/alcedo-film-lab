@@ -7,7 +7,7 @@ name = "alcedo-film-tables"
 version = "0.1.0"
 description = "Construction of the spectral tables of the Alcedo film model (step P7)"
 requires-python = ">=3.10"
-license = { text = "GPL-3.0-only" }
+license = { text = "MIT" }
 
 [tool.scikit-build]
 minimum-version = "0.10"
